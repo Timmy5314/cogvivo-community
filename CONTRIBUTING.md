@@ -23,6 +23,10 @@ The code you can work on is in [`packages/camera-games/`](packages/camera-games/
 
 After review and merge, your change is brought into the Cogvivo app automatically and goes live with the next update. The rest of the app's code is private. If you keep helping, you can be invited to work on more of it.
 
+## Lenses
+
+Make a face lens or lens game for the Cogvivo camera in [Lens Studio](https://ar.snap.com/lens-studio), which is free. Open the empty lens in [`lenses/starter/`](lenses/starter/), build on it, and send it as a pull request in `lenses/community/<your-lens>/`. [How it works, and what makes a lens good enough](lenses/README.md).
+
 ## Translating
 
 1. Improve an existing file in [`translations/app/`](translations/app/) or [`translations/challenges/`](translations/challenges/), or copy `en.json` to `<code>.json` for a new language, for example `ko.json`.

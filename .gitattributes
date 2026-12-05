@@ -6,3 +6,5 @@ countries/** linguist-generated
 landmarks/** linguist-generated
 translations/** linguist-generated=false
 play/** linguist-generated
+lenses/starter/** linguist-generated
+media/** linguist-generated
