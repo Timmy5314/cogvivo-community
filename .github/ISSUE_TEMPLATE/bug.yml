@@ -6,6 +6,17 @@ body:
     attributes:
       value: |
         **Security problem?** Do not post it here. Report it privately via *Security → Report a vulnerability*.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - A camera game (packages/camera-games)
+        - The app (cogvivo.com or the phone app)
+        - A translation
+        - Something else
+    validations:
+      required: true
   - type: textarea
     id: what
     attributes:

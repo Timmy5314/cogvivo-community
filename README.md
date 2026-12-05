@@ -6,62 +6,74 @@
 
 **Stop scrolling. Collect the world for real.**
 
-A free social app for real-life photo and video challenges, travel badges for 198 countries, 150 famous landmarks and monuments around the world. In 24 languages.
+A free social app for real-life photo and video challenges, camera games you play with your face, and travel badges for 198 countries and 150 famous landmarks. In 24 languages.
 
 [![Play free at cogvivo.com](https://img.shields.io/badge/Play_free-cogvivo.com-FF3B5C?style=for-the-badge)](https://cogvivo.com)
-[![24 languages](https://img.shields.io/badge/languages-24-2EC4B6?style=for-the-badge)](translations/)
-[![Translators welcome](https://img.shields.io/badge/translators-welcome-8B7CFF?style=for-the-badge)](translations/)
+[![Try the camera games](https://img.shields.io/badge/Try-the_camera_games-8B7CFF?style=for-the-badge)](https://timmy5314.github.io/cogvivo-community/play/)
+[![Good first issues](https://img.shields.io/github/issues/Timmy5314/cogvivo-community/good%20first%20issue?style=for-the-badge&label=good%20first%20issues&color=2EC4B6)](https://github.com/Timmy5314/cogvivo-community/labels/good%20first%20issue)
 
-<a href="https://timmy5314.github.io/cogvivo-community/"><img src="badges/star.png" width="64" alt="Star badge"> <img src="badges/monument-gold.png" width="64" alt="Gold monument badge"> <img src="badges/countries/japan.png" width="64" alt="Japan country badge"> <img src="badges/countries/netherlands-superbadge.png" width="64" alt="Netherlands superbadge"> <img src="badges/landmarks/eiffel-tower.png" width="64" alt="Eiffel Tower landmark badge"> <img src="badges/daily-streak-gold.png" width="64" alt="7-day streak badge"></a>
-
-**[Open the badge gallery →](https://timmy5314.github.io/cogvivo-community/)**
+[![Camera games tests](https://github.com/Timmy5314/cogvivo-community/actions/workflows/camera-games.yml/badge.svg)](https://github.com/Timmy5314/cogvivo-community/actions/workflows/camera-games.yml)
+[![24 languages](https://img.shields.io/badge/languages-24-2EC4B6)](translations/)
 
 </div>
+
+## Build Cogvivo with us
+
+This is the public home of Cogvivo: the code you can work on, every text in 24 languages, every challenge and badge, and the place for bugs and ideas. **Whatever is merged here goes into the app**, and you can be credited on Cogvivo's thank-you page.
+
+| | What | Start here |
+|---|---|---|
+| 🎮 | **Code: the camera games.** 13 party games you play with your face (TypeScript, canvas and MediaPipe, all in the browser). Make a game smoother, funnier or harder, fix a bug, or build a new one. | [Play them](https://timmy5314.github.io/cogvivo-community/play/) · [Run the code in 2 minutes](packages/camera-games/README.md#run-it-in-2-minutes) |
+| 🌍 | **Translate.** Improve your language or add a new one. No coding needed. | [`translations/`](translations/README.md) |
+| 🐞 | **Bugs.** Something in the app or a game doesn't work right. | [Open an issue](https://github.com/Timmy5314/cogvivo-community/issues/new/choose) |
+| 💡 | **Ideas.** A challenge, a place, a game or a feature. | [Discussions](https://github.com/Timmy5314/cogvivo-community/discussions) |
+| 🔒 | **Security.** Report it privately, never in a public issue. | [SECURITY.md](SECURITY.md) |
+
+New here? Pick an issue labelled [`good first issue`](https://github.com/Timmy5314/cogvivo-community/labels/good%20first%20issue) and read [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### The camera games in 30 seconds
+
+```sh
+git clone https://github.com/Timmy5314/cogvivo-community.git
+cd cogvivo-community/packages/camera-games
+npm install
+npm run dev
+```
+
+Pick a game and play it with your camera, or with your mouse if you have no camera. Change a game in `src/games/`, and the playground reloads. `npm test` plays every game from start to finish. [How the games work →](packages/camera-games/README.md#how-it-works)
 
 ## What is Cogvivo?
 
 Cogvivo is a free social app where you **do** things instead of only watching them.
 
 - **Real-life challenges.** Film yourself doing a challenge and post it. Other players give your attempt 0 to 5 stars. Challenge a friend, or a random player, to a duel.
+- **Camera games.** Duel with your face: catch sweets with your mouth, fly with your eyebrows, dodge lasers, play Red light, green light. Live or against a recording.
 - **Monuments and places.** Visit a monument and add it to your collection. Add a place that is not on the map yet and it says *discovered by you*.
-- **Country badges.** Every country has its own badge and five lifelong challenges. Finish all five and it turns into a superbadge.
-- **Landmark badges.** The Eiffel Tower, the Great Wall of China, Machu Picchu and 147 more famous places each have a unique badge.
-- **Your own buddy.** Every player gets a unique little creature that nobody else has. It eats, sleeps, plays and grows when you come back, and joins in with everything you do.
-- **Buddies leaderboard.** Compete in your area, your city, your country and the world. Every Sunday there is a final, and the winners get a crown badge.
-- **Neighborhood.** Alerts from your own neighborhood in one place: outages reported by neighbors, weather warnings, police, earthquakes and news. In the Netherlands you can also chat with your neighbors.
-- **Everywhere.** Free on [cogvivo.com](https://cogvivo.com) and installable as an app on any phone. Your buddy can also live on your [Windows or Linux desktop](https://cogvivo.com/pc). In 24 languages.
+- **Country and landmark badges.** Every country has its own badge and five lifelong challenges. The Eiffel Tower, the Great Wall of China, Machu Picchu and 147 more places each have a unique badge.
+- **Your own buddy.** Every player gets a unique little creature. It eats, sleeps, plays and grows when you come back, and joins in with everything you do.
+- **Everywhere.** Free on [cogvivo.com](https://cogvivo.com), installable as an app on any phone, and on your [Windows or Linux desktop](https://cogvivo.com/pc). In 24 languages.
 
-## Explore
+## What is in this repository
 
-| | |
-|---|---|
-| 🎯 [**93 challenges**](challenges/README.md) | Everything you can do, with a link to each one in the app |
-| ⚔️ [**Duels**](challenges/duels.md) | Do the same thing as someone else and let viewers decide |
-| 🌍 [**198 countries**](challenges/countries/README.md) | Five challenges per country, by continent |
-| 🏅 [**Badge gallery**](https://timmy5314.github.io/cogvivo-community/) | [Achievements](https://timmy5314.github.io/cogvivo-community/badges/), [countries](https://timmy5314.github.io/cogvivo-community/countries/) and [landmarks](https://timmy5314.github.io/cogvivo-community/landmarks/) |
-| 🗣️ [**Translations**](translations/README.md) | Every app text in 24 languages |
-| 🛠️ [**How it is built**](HOW-IT-WORKS.md) | SvelteKit on Cloudflare Workers, Supabase, 24 languages |
+Everything public about Cogvivo lives here, in one place.
 
-## Help make Cogvivo
+| Folder | What | Updated |
+|---|---|---|
+| [`packages/camera-games/`](packages/camera-games/) | The camera games: code, tests and the playground | By you (pull requests) and from the app |
+| [`play/`](https://timmy5314.github.io/cogvivo-community/play/) | The playground, built and online | Automatically |
+| [`translations/`](translations/README.md) | Every app text in 24 languages | By you and from the app |
+| [`challenges/`](challenges/README.md) | [93 challenges](challenges/README.md), [duels](challenges/duels.md) and [198 countries](challenges/countries/README.md) | From the app |
+| [`badges/`](https://timmy5314.github.io/cogvivo-community/) | The badge gallery: [achievements](https://timmy5314.github.io/cogvivo-community/badges/), [countries](https://timmy5314.github.io/cogvivo-community/countries/), [landmarks](https://timmy5314.github.io/cogvivo-community/landmarks/) | From the app |
+| [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md) | How Cogvivo is built | |
 
-This repository is the public place to help. The source code of the app itself is private.
-
-| What | How |
-|---|---|
-| 🌍 **Translate** | Improve your language or add a new one in [`translations/`](translations/). No coding needed. Start with a [`good first issue`](https://github.com/Timmy5314/cogvivo-community/labels/good%20first%20issue). |
-| 💡 **Ideas** | Suggest a challenge, a place or a feature in [Discussions](https://github.com/Timmy5314/cogvivo-community/discussions). |
-| 🐞 **Bugs** | [Open an issue](https://github.com/Timmy5314/cogvivo-community/issues/new/choose). |
-| 🔒 **Security** | Report it privately via [*Security → Report a vulnerability*](https://github.com/Timmy5314/cogvivo-community/security/advisories/new), never in a public issue. See [SECURITY.md](SECURITY.md). |
-| 🧑‍💻 **Build along** | [Tell us what you would like to work on](https://github.com/Timmy5314/cogvivo-community/issues/new/choose). People who help actively can be invited to the private code. |
-
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before you start. Everything in `translations/`, `challenges/` and `badges/` is updated automatically from the app.
+The rest of the app (server, database, accounts, moderation and the place catalogue) stays private. That keeps players' data safe, and it is why you can't copy the whole app from here.
 
 ## Play in your language
 
-[English](https://cogvivo.com/en) · [Nederlands](https://cogvivo.com/nl) · [Deutsch](https://cogvivo.com/de) · [Français](https://cogvivo.com/fr) · [Español](https://cogvivo.com/es) · [Português](https://cogvivo.com/pt) · [Italiano](https://cogvivo.com/it) · [Polski](https://cogvivo.com/pl) · [Türkçe](https://cogvivo.com/tr) · [العربية](https://cogvivo.com/ar) · [Bahasa Indonesia](https://cogvivo.com/id) · [日本語](https://cogvivo.com/ja)
+[English](https://cogvivo.com/en) · [Nederlands](https://cogvivo.com/nl) · [Deutsch](https://cogvivo.com/de) · [Français](https://cogvivo.com/fr) · [Español](https://cogvivo.com/es) · [Português](https://cogvivo.com/pt) · [Italiano](https://cogvivo.com/it) · [Polski](https://cogvivo.com/pl) · [Türkçe](https://cogvivo.com/tr) · [العربية](https://cogvivo.com/ar) · [Bahasa Indonesia](https://cogvivo.com/id) · [日本語](https://cogvivo.com/ja) · [and 12 more](translations/README.md)
 
 ---
 
 **Created by [Tim Wijnands](https://github.com/Timmy5314).** See [AUTHORSHIP.md](AUTHORSHIP.md) for the dated proof.
 
-© 2026 Tim Wijnands. Cogvivo™ and all names, texts, challenges, badges and designs here are protected. Public to view and to help with, **not** to copy or reuse; see [LICENSE](LICENSE). Flags: [flag-icons](https://github.com/lipis/flag-icons) (MIT).
+© 2026 Tim Wijnands. Cogvivo™ and all names, texts, code, challenges, badges and designs here are protected. You can view them, run them and improve them here, but you can't copy or reuse them elsewhere. The code is **source-available, not open source**. See [LICENSE](LICENSE). Third-party parts keep their own licence: [MediaPipe](https://github.com/google-ai-edge/mediapipe) (Apache 2.0) and [flag-icons](https://github.com/lipis/flag-icons) (MIT).

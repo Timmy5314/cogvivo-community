@@ -1,0 +1,46 @@
+name: 🎮 Camera game idea or improvement
+description: A new face game, or a way to make an existing one better
+labels: [camera-games, enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Try the games first in the [playground](https://timmy5314.github.io/cogvivo-community/play/).
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game?
+      options:
+        - A new game
+        - Mouth catch
+        - Header
+        - Eyebrow flyer
+        - Head steer
+        - Balloon puff
+        - Emoji copycat
+        - Don't blink
+        - Laser dodge
+        - Balance on your head
+        - Red light, green light
+        - Snake race
+        - Space battle
+        - Header pong
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is the idea?
+      description: How do you control it with your face, and what makes it fun in a duel?
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Do you want to build it yourself?
+      options:
+        - Yes, I'd like to build it
+        - Maybe, with some help
+        - No, just an idea
+  - type: markdown
+    attributes:
+      value: By submitting you agree to [CONTRIBUTING.md](https://github.com/Timmy5314/cogvivo-community/blob/main/CONTRIBUTING.md).

@@ -4,28 +4,52 @@ Cogvivo(TM) is a brand name of Tim Wijnands.
 ENGLISH
 
 This repository is public so people can follow along and help. Public does not mean
-free to use. All texts, translations, names, badges, icons and designs are protected by
-copyright. They may not be copied, reproduced, distributed, adapted or used outside
-this repository, including in any product or service or for training AI models,
-without prior written permission from Tim Wijnands.
+free to use. All code, texts, translations, names, badges, icons and designs are
+protected by copyright. They may not be copied, reproduced, distributed, adapted or
+used outside this repository, including in any product or service or for training AI
+models, without prior written permission from Tim Wijnands.
 
 Allowed:
 - viewing the repository and forking it on GitHub to propose a contribution;
+- downloading the code in packages/ and running it on your own device, and changing
+  it there, only to try it out, to find and fix problems, and to propose changes to
+  this repository;
 - submitting a contribution under CONTRIBUTING.md.
 
+Not allowed, among other things:
+- using the code, the games or parts of them in another app, website, game, product
+  or service, also free or non-commercial ones;
+- publishing or distributing the code or a changed version outside this repository
+  and its GitHub forks;
+- using anything in this repository to train or improve AI models.
+
 No licence is granted: no open-source licence and no Creative Commons licence.
+Third-party components keep their own licences: MediaPipe (Apache License 2.0,
+loaded from its official sources) and flag-icons (MIT).
 
 NEDERLANDS
 
 Deze repository is openbaar zodat mensen kunnen meelezen en meehelpen. Openbaar is niet
-vrij te gebruiken. Teksten, vertalingen, namen, badges, iconen en andere ontwerpen zijn
-beschermd door het auteursrecht. Je mag ze niet kopiëren, verveelvoudigen, verspreiden,
-bewerken of gebruiken buiten deze repository zonder voorafgaande schriftelijke
-toestemming van Tim Wijnands. Dat geldt ook voor een eigen product of dienst, en voor
-het trainen van AI-modellen.
+vrij te gebruiken. Code, teksten, vertalingen, namen, badges, iconen en andere
+ontwerpen zijn beschermd door het auteursrecht. Je mag ze niet kopiëren,
+verveelvoudigen, verspreiden, bewerken of gebruiken buiten deze repository zonder
+voorafgaande schriftelijke toestemming van Tim Wijnands. Dat geldt ook voor een eigen
+product of dienst, en voor het trainen van AI-modellen.
 
 Wel toegestaan:
 - de repository bekijken en binnen GitHub forken om een bijdrage voor te stellen;
+- de code in packages/ downloaden, op je eigen apparaat draaien en daar aanpassen,
+  alleen om hem uit te proberen, problemen te zoeken en op te lossen, en om
+  wijzigingen voor te stellen aan deze repository;
 - een bijdrage insturen volgens CONTRIBUTING.md.
 
-Er wordt geen licentie verleend: geen open-sourcelicentie en geen Creative Commons-licentie.
+Niet toegestaan, onder meer:
+- de code, de spellen of delen ervan gebruiken in een andere app, website, game,
+  product of dienst, ook als die gratis of niet-commercieel is;
+- de code of een aangepaste versie publiceren of verspreiden buiten deze repository
+  en de GitHub-forks ervan;
+- iets uit deze repository gebruiken om AI-modellen te trainen of te verbeteren.
+
+Er wordt geen licentie verleend: geen open-sourcelicentie en geen Creative
+Commons-licentie. Onderdelen van anderen houden hun eigen licentie: MediaPipe
+(Apache License 2.0, geladen van de officiële bronnen) en flag-icons (MIT).

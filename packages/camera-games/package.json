@@ -1,0 +1,33 @@
+{
+	"name": "@cogvivo/camera-games",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Party games you play with your face, in the browser: the camera games of Cogvivo (Svelte-free TypeScript + MediaPipe Face Landmarker).",
+	"license": "SEE LICENSE IN LICENSE",
+	"author": "Tim Wijnands (https://github.com/Timmy5314)",
+	"homepage": "https://timmy5314.github.io/cogvivo-community/play/",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Timmy5314/cogvivo-community.git",
+		"directory": "packages/camera-games"
+	},
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"dev": "vite --config playground/vite.config.ts",
+		"build": "vite build --config playground/vite.config.ts",
+		"preview": "vite preview --config playground/vite.config.ts",
+		"test": "vitest run",
+		"check": "tsc -p tsconfig.json && svelte-check --workspace playground --tsconfig ./tsconfig.json --threshold error"
+	},
+	"devDependencies": {
+		"@sveltejs/vite-plugin-svelte": "^7.2.0",
+		"svelte": "^5.57.1",
+		"svelte-check": "^4.6.0",
+		"typescript": "^6.0.3",
+		"vite": "^8.3.0",
+		"vitest": "^5.1.2"
+	}
+}

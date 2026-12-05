@@ -7,6 +7,22 @@ Thanks for helping! Cogvivo was conceived and is made by **Tim Wijnands** ([Timm
 3. **No payment.** Contributing is voluntary and unpaid, unless something else was agreed in writing beforehand.
 4. **Credit.** If you want, your name or username appears on Cogvivo's thank-you page.
 
+## Code: the camera games
+
+The code you can work on is in [`packages/camera-games/`](packages/camera-games/): 13 games you play with your face, written in TypeScript and running in the browser. [Try them in the playground first](https://timmy5314.github.io/cogvivo-community/play/).
+
+1. **Set up.** Fork this repository, then run `cd packages/camera-games`, `npm install` and `npm run dev`. No camera? Play with the mouse. The [README](packages/camera-games/README.md) explains how the games work.
+2. **Pick something.** Take an issue labelled [`good first issue`](https://github.com/Timmy5314/cogvivo-community/labels/good%20first%20issue) or [`camera-games`](https://github.com/Timmy5314/cogvivo-community/labels/camera-games), or open one to say what you want to do. For a big change or a new game, ask first in the issue so nobody does the same work twice.
+3. **Keep duels fair.**
+   - For anything that matters to the game, use `this.rand()`, not `Math.random()`.
+   - Don't change the order of random numbers in an existing game unless you mean to change the game.
+   - Use `this.unit` for sizes.
+   - Keep the keys of messages between phones as they are.
+4. **Check.** `npm test` and `npm run check` must pass. The same checks run automatically on your pull request.
+5. **Open a pull request.** Describe what changed and why. A screenshot or a short clip from the playground helps a lot.
+
+After review and merge, your change is brought into the Cogvivo app automatically and goes live with the next update. The rest of the app's code is private. If you keep helping, you can be invited to work on more of it.
+
 ## Translating
 
 1. Improve an existing file in [`translations/app/`](translations/app/) or [`translations/challenges/`](translations/challenges/), or copy `en.json` to `<code>.json` for a new language, for example `ko.json`.
