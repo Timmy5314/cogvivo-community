@@ -48,9 +48,8 @@ A lens can also be a duel game, as long as there is a score: who catches the mos
    - `Assets/`
    - `Project.esproj`
    - `.gitignore`
-   - `.gitattributes`
 
-   Lens Studio's `.gitignore` already leaves out `Cache/`, `Support/` and `Workspaces/`.
+   Lens Studio's `.gitignore` already leaves out `Cache/`, `Support/` and `Workspaces/`. Leave out the `.gitattributes` that Lens Studio makes: it would put your files in Git LFS, and this repository stores lenses as normal files.
 2. Add a screenshot or a short screen recording from the Preview panel to the pull request.
 3. Open a pull request titled `Lens: <name>`.
 

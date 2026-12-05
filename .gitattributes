@@ -8,3 +8,5 @@ translations/** linguist-generated=false
 play/** linguist-generated
 lenses/starter/** linguist-generated
 media/** linguist-generated
+# Lens Studio projects: stored as normal files (no Git LFS), so "Download ZIP" gives a complete lens.
+lenses/** -filter -diff -merge
