@@ -148,6 +148,8 @@ export class RedLightGame extends FaceGame {
 		if (!face) {
 			this.missingMs += dt;
 			this.lastFace = null;
+			// A lost face is not moving; forget momentum before it returns.
+			this.motion *= Math.exp(-Math.max(0, dt) / 150);
 		} else this.missingMs = 0;
 		// A new measurement of the face: how far did the head move?
 		if (face && face !== this.lastFace) {
