@@ -5,17 +5,20 @@
  * pass one of the two posts drawn left and right of your face (a fifth of your face width away from your own center,
  * which slowly follows you). The first to reach the finish (SNAKE_GOAL steps) wins; if nobody gets there in time, the
  * one who got furthest wins. The opponent's snake (a recording of their run, or the computer) wriggles along as a
- * ghost in the lane above yours, so you see straight away who is ahead.
+ * ghost in the lane above yours, so you see straight away who is ahead. The race is short (SNAKE_DURATION): wiggling
+ * your head is funny at first, but makes you dizzy if it goes on for too long.
  *
- * Scoring: every step is one point time (the server accepts at most 60, at most 6 per second; with equal points,
- * whoever got there first wins).
+ * Scoring: every step is one point time (the server accepts at most SNAKE_GOAL, at most 7 per second; with equal
+ * points, whoever got there first wins).
  */
 import { FaceGame } from '../game.js';
 import type { Face } from '../face.js';
 import { Particles, Shake, smoothstep, glow, bigText, clamp, tone } from '../fx.js';
 
-/** steps to the finish */
-export const SNAKE_GOAL = 60;
+/** steps to the finish (about 2 swings a second gets you there just in time) */
+export const SNAKE_GOAL = 30;
+/** how long a race lasts (ms): kept short, or wiggling your head makes you dizzy */
+export const SNAKE_DURATION = 15000;
 /** how far (fraction of the face width) your nose has to move away from your center to reach a post */
 const SWING_THRESHOLD = 0.2;
 /** how slowly your center follows you (time constant in ms) */
@@ -51,6 +54,7 @@ export class SnakeGame extends FaceGame {
 	constructor(seed: number, W: number, H: number) {
 		super(seed, W, H);
 		this.ending = 'finish';
+		this.duration = SNAKE_DURATION;
 	}
 	hint() {
 		return 'snake';

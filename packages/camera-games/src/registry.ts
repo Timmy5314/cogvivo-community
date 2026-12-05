@@ -16,7 +16,7 @@ import { BlinkGame } from './games/blink.js';
 import { LaserGame } from './games/laser.js';
 import { BalanceGame } from './games/balance.js';
 import { RedLightGame, RED_LIGHT_DURATION } from './games/red-light.js';
-import { SnakeGame } from './games/snake.js';
+import { SnakeGame, SNAKE_DURATION } from './games/snake.js';
 import { SpaceGame, SPACE_DURATION } from './games/space.js';
 import { PongGame } from './games/pong.js';
 
@@ -37,7 +37,8 @@ export const isRace = (s: unknown) => (RACE_GAME_IDS as readonly unknown[]).incl
 export const usesMicrophone = (s: unknown) => s === 'space';
 
 /** How long a game lasts (ms). */
-export const gameDuration = (id: GameId) => (id === 'space' ? SPACE_DURATION : id === 'red-light' ? RED_LIGHT_DURATION : DEFAULT_DURATION);
+export const gameDuration = (id: GameId) =>
+	id === 'space' ? SPACE_DURATION : id === 'red-light' ? RED_LIGHT_DURATION : id === 'snake' ? SNAKE_DURATION : DEFAULT_DURATION;
 
 const SOLO: Record<SoloGameId, new (seed: number, W: number, H: number) => FaceGame> = {
 	catch: CatchGame,

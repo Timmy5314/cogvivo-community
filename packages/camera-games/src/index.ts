@@ -51,6 +51,6 @@ export { BlinkGame } from './games/blink.js';
 export { LaserGame } from './games/laser.js';
 export { BalanceGame } from './games/balance.js';
 export { RedLightGame, RED_LIGHT_DURATION, RED_LIGHT_GOAL } from './games/red-light.js';
-export { SnakeGame, SNAKE_GOAL } from './games/snake.js';
+export { SnakeGame, SNAKE_GOAL, SNAKE_DURATION } from './games/snake.js';
 export { SpaceGame, SPACE_DURATION } from './games/space.js';
 export { PongGame } from './games/pong.js';
