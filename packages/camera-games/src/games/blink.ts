@@ -24,7 +24,6 @@ export class BlinkGame extends FaceGame {
 	/** when the game ended (blinked or looked away) */
 	private outAt: number | null = null;
 	private flyers: Flyer[] = [];
-	private eyesOpen = 0;
 	private previousFace: Face | null = null;
 	constructor(seed: number, W: number, H: number) {
 		super(seed, W, H);
@@ -37,7 +36,6 @@ export class BlinkGame extends FaceGame {
 	step(t: number, dt: number, face: Face | null) {
 		if (this.done) return;
 		const closed = face ? blend(face.blendshapes, 'eyeBlinkLeft', 'eyeBlinkRight') : 1;
-		this.eyesOpen = 1 - closed;
 		if (t < CALIBRATION_TIME) {
 			if (face) this.baseline.push(closed);
 			return;

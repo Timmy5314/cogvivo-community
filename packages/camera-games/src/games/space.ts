@@ -105,10 +105,6 @@ export class SpaceGame extends FaceGame {
 	private get isPlayerA() {
 		return this.net.role === 'a';
 	}
-	/** is y beyond the opponent's edge of the shared field (a plays at the bottom, b at the top)? */
-	private isTowardsThem(y: number) {
-		return this.isPlayerA ? y < 0 : y > FIELD_HEIGHT;
-	}
 	opponentScore() {
 		return this.hitBy.size;
 	}
@@ -519,7 +515,7 @@ export class SpaceGame extends FaceGame {
 		// ships (an exploded one is gone)
 		const myFlashAmount = Math.max(0, 1 - (t - this.myFlash) / 220);
 		const theirFlashAmount = Math.max(0, 1 - (t - this.theirFlash) / 160);
-		const myRotation = this.isPlayerA ? 0 : 0; // on my own screen my nose always points up
+		const myRotation = 0; // on my own screen my nose always points up
 		if (this.destroyed?.who !== 'them') this.drawShip(c, this.screenX(this.theirX), this.screenY(this.theirY), Math.PI, false, theirFlashAmount * 0.6, t, null);
 		if (this.destroyed?.who !== 'me') this.drawShip(c, this.screenX(this.myX), this.screenY(this.myY), myRotation, true, myFlashAmount * 0.7, t, face);
 		this.sparks.draw(c, t);
