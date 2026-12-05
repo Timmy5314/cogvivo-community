@@ -33,7 +33,8 @@ jobs:
           node-version: 24
           cache: npm
           cache-dependency-path: packages/camera-games/package-lock.json
-      - run: npm ci --no-audit --no-fund
+      - name: Install (no install scripts, so a dependency cannot run code while installing)
+        run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Play every game from start to finish
         run: npm test
       - name: Type check
