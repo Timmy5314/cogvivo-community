@@ -57,6 +57,14 @@
 	let raf = 0;
 	let video: HTMLVideoElement | null = null;
 	const mouse = new MouseFace();
+	const TOUCH_KEYS: [string, string][] = [
+		['😮', ' '],
+		['🤨', 'e'],
+		['😗', 'p'],
+		['🐡', 'c'],
+		['😉', 'w'],
+		['😑', 'b']
+	];
 
 	function stop() {
 		cancelAnimationFrame(raf);
@@ -245,6 +253,19 @@
 				</div>
 			{/if}
 		</div>
+		{#if input === 'mouse'}
+			<div class="touch-controls" aria-label="Mouse face expressions">
+				{#each TOUCH_KEYS as [label, key] (key)}
+					<button
+						type="button"
+						aria-label={`Hold ${label}`}
+						onpointerdown={(event) => { event.preventDefault(); mouse.setKey(key, true); }}
+						onpointerup={() => mouse.setKey(key, false)}
+						onpointercancel={() => mouse.setKey(key, false)}
+						onpointerleave={() => mouse.setKey(key, false)}>{label}</button>
+				{/each}
+			</div>
+		{/if}
 
 		<div class="controls">
 			<fieldset>
@@ -537,6 +558,26 @@
 		margin: 0;
 		color: var(--muted);
 		font-size: 13px;
+	}
+	.touch-controls {
+		display: flex;
+		justify-content: center;
+		gap: 8px;
+		width: min(100%, 360px);
+	}
+	.touch-controls button {
+		min-width: 42px;
+		min-height: 42px;
+		padding: 6px;
+		border: 1px solid var(--line);
+		border-radius: 10px;
+		background: var(--panel);
+		font-size: 21px;
+		touch-action: none;
+		user-select: none;
+	}
+	.touch-controls button:active {
+		background: var(--accent);
 	}
 	.keys div {
 		display: flex;
