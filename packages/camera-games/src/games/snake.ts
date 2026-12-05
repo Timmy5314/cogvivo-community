@@ -59,6 +59,8 @@ export class SnakeGame extends FaceGame {
 	step(t: number, dt: number, face: Face | null) {
 		if (!face) {
 			this.nose = null;
+			// Relax the visual body motion without changing step detection or score.
+			this.swing *= Math.exp(-Math.max(0, dt) / 500);
 			return;
 		}
 		const n = face.point(1); // landmark 1: the tip of the nose
