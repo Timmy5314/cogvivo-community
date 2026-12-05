@@ -40,6 +40,9 @@ export class HeaderGame extends FaceGame {
 			headRadius = face.width * (0.3 - 0.06 * progress); // shrinks from 0.3 to 0.24 of the face width
 			if (this.prevHead && s > 0) headVelocity = { x: (head.x - this.prevHead.x) / s, y: (head.y - this.prevHead.y) / s };
 			this.prevHead = head;
+		} else {
+			// Do not turn a period without a detected face into a large hit velocity.
+			this.prevHead = null;
 		}
 		this.balls.forEach((b) => {
 			if (!b.active) {
