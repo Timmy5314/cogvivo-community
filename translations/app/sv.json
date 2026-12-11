@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Titta lågt åt norr, bort från gatlyktor.",
 	"bu_k_lucht": "Dålig luftkvalitet i närheten (index {lki} av 11)",
 	"bu_k_lucht_tip": "Bäst att inte träna hårt utomhus.",
+	"bu_k_type_wegafsluiting": "Vägavstängning",
+	"bu_k_type_buurtmelding": "Felanmälan till staden",
 	"bu_niveau_2": "Kod gul",
 	"bu_niveau_3": "Kod orange",
 	"bu_niveau_4": "Kod röd",

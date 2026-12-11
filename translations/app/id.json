@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Lihat rendah ke arah utara, jauh dari lampu jalan.",
 	"bu_k_lucht": "Kualitas udara buruk di dekatmu (indeks {lki} dari 11)",
 	"bu_k_lucht_tip": "Sebaiknya jangan olahraga berat di luar.",
+	"bu_k_type_wegafsluiting": "Penutupan jalan",
+	"bu_k_type_buurtmelding": "Laporan ke pemerintah kota",
 	"bu_niveau_2": "Siaga kuning",
 	"bu_niveau_3": "Siaga oranye",
 	"bu_niveau_4": "Siaga merah",

@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Uită-te jos spre nord, departe de luminile străzii.",
 	"bu_k_lucht": "Calitate slabă a aerului în apropiere (indice {lki} din 11)",
 	"bu_k_lucht_tip": "Mai bine nu face efort intens afară.",
+	"bu_k_type_wegafsluiting": "Drum închis",
+	"bu_k_type_buurtmelding": "Sesizare către primărie",
 	"bu_niveau_2": "Cod galben",
 	"bu_niveau_3": "Cod portocaliu",
 	"bu_niveau_4": "Cod roșu",

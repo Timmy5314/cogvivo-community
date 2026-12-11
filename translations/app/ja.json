@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "街灯から離れて、北の低い空を見てください。",
 	"bu_k_lucht": "近くの空気の質が悪いです（指数 {lki}/11）",
 	"bu_k_lucht_tip": "屋外での激しい運動は控えましょう。",
+	"bu_k_type_wegafsluiting": "通行止め",
+	"bu_k_type_buurtmelding": "市への通報",
 	"bu_niveau_2": "黄色警報",
 	"bu_niveau_3": "オレンジ警報",
 	"bu_niveau_4": "赤色警報",

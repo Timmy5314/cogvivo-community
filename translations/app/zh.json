@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "远离路灯，朝北方低空看。",
 	"bu_k_lucht": "附近空气质量较差（指数 {lki}，满分 11）",
 	"bu_k_lucht_tip": "最好不要在户外剧烈运动。",
+	"bu_k_type_wegafsluiting": "道路封闭",
+	"bu_k_type_buurtmelding": "市政报修",
 	"bu_niveau_2": "黄色预警",
 	"bu_niveau_3": "橙色预警",
 	"bu_niveau_4": "红色预警",

@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "가로등 불빛이 없는 곳에서 북쪽 낮은 하늘을 보세요.",
 	"bu_k_lucht": "근처 대기질이 나빠요 (지수 11 중 {lki})",
 	"bu_k_lucht_tip": "야외에서 격한 운동은 피하는 게 좋아요.",
+	"bu_k_type_wegafsluiting": "도로 통제",
+	"bu_k_type_buurtmelding": "시에 접수된 신고",
 	"bu_niveau_2": "노란색 경보",
 	"bu_niveau_3": "주황색 경보",
 	"bu_niveau_4": "빨간색 경보",

@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Nézz alacsonyan északra, az utcai lámpáktól távol.",
 	"bu_k_lucht": "Rossz levegőminőség a közelben (index: {lki} a 11-ből)",
 	"bu_k_lucht_tip": "Jobb, ha nem sportolsz intenzíven a szabadban.",
+	"bu_k_type_wegafsluiting": "Útlezárás",
+	"bu_k_type_buurtmelding": "Bejelentés a városnak",
 	"bu_niveau_2": "Sárga kód",
 	"bu_niveau_3": "Narancs kód",
 	"bu_niveau_4": "Piros kód",

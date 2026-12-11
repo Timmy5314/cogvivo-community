@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Guarda in basso verso nord, lontano dai lampioni.",
 	"bu_k_lucht": "Qualità dell’aria scarsa qui vicino (indice {lki} su 11)",
 	"bu_k_lucht_tip": "Meglio evitare sport intensi all’aperto.",
+	"bu_k_type_wegafsluiting": "Chiusura stradale",
+	"bu_k_type_buurtmelding": "Segnalazione al comune",
 	"bu_niveau_2": "Allerta gialla",
 	"bu_niveau_3": "Allerta arancione",
 	"bu_niveau_4": "Allerta rossa",

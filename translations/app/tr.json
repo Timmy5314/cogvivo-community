@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Kuzeye, ufka yakın bak; sokak lambalarından uzak dur.",
 	"bu_k_lucht": "Yakında kötü hava kalitesi (endeks {lki}/11)",
 	"bu_k_lucht_tip": "Dışarıda yoğun spor yapmamak daha iyi.",
+	"bu_k_type_wegafsluiting": "Yol kapanışı",
+	"bu_k_type_buurtmelding": "Belediyeye bildirim",
 	"bu_niveau_2": "Sarı uyarı",
 	"bu_niveau_3": "Turuncu uyarı",
 	"bu_niveau_4": "Kırmızı uyarı",

@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Kijk laag naar het noorden, ver van straatlantaarns.",
 	"bu_k_lucht": "Slechte luchtkwaliteit in de buurt (index {lki} van 11)",
 	"bu_k_lucht_tip": "Liever niet hard sporten buiten.",
+	"bu_k_type_wegafsluiting": "Wegafsluiting",
+	"bu_k_type_buurtmelding": "Melding bij de gemeente",
 	"bu_niveau_2": "Code geel",
 	"bu_niveau_3": "Code oranje",
 	"bu_niveau_4": "Code rood",

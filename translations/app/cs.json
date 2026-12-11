@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Dívej se nízko k severu, pryč od pouličních světel.",
 	"bu_k_lucht": "Poblíž je špatná kvalita ovzduší (index {lki} z 11)",
 	"bu_k_lucht_tip": "Venku raději nesportuj naplno.",
+	"bu_k_type_wegafsluiting": "Uzavírka silnice",
+	"bu_k_type_buurtmelding": "Hlášení městu",
 	"bu_niveau_2": "Žlutá výstraha",
 	"bu_niveau_3": "Oranžová výstraha",
 	"bu_niveau_4": "Červená výstraha",

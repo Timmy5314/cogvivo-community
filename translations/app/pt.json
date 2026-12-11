@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Olha baixo para norte, longe dos candeeiros.",
 	"bu_k_lucht": "Má qualidade do ar por perto (índice {lki} de 11)",
 	"bu_k_lucht_tip": "Melhor não fazer exercício intenso na rua.",
+	"bu_k_type_wegafsluiting": "Interdição de estrada",
+	"bu_k_type_buurtmelding": "Ocorrência comunicada à cidade",
 	"bu_niveau_2": "Aviso amarelo",
 	"bu_niveau_3": "Aviso laranja",
 	"bu_niveau_4": "Aviso vermelho",

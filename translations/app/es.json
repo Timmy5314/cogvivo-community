@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Mira bajo hacia el norte, lejos de las farolas.",
 	"bu_k_lucht": "Mala calidad del aire cerca (índice {lki} de 11)",
 	"bu_k_lucht_tip": "Mejor no hacer deporte intenso al aire libre.",
+	"bu_k_type_wegafsluiting": "Corte de carretera",
+	"bu_k_type_buurtmelding": "Aviso a la ciudad",
 	"bu_niveau_2": "Aviso amarillo",
 	"bu_niveau_3": "Aviso naranja",
 	"bu_niveau_4": "Aviso rojo",

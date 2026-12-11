@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Look low to the north, away from street lights.",
 	"bu_k_lucht": "Poor air quality nearby (index {lki} of 11)",
 	"bu_k_lucht_tip": "Better not to exercise hard outdoors.",
+	"bu_k_type_wegafsluiting": "Road closure",
+	"bu_k_type_buurtmelding": "Reported to the city",
 	"bu_niveau_2": "Code yellow",
 	"bu_niveau_3": "Code orange",
 	"bu_niveau_4": "Code red",

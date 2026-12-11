@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Patrz nisko na północ, z dala od latarni.",
 	"bu_k_lucht": "Zła jakość powietrza w pobliżu (indeks {lki} z 11)",
 	"bu_k_lucht_tip": "Lepiej nie ćwiczyć intensywnie na zewnątrz.",
+	"bu_k_type_wegafsluiting": "Zamknięcie drogi",
+	"bu_k_type_buurtmelding": "Zgłoszenie do miasta",
 	"bu_niveau_2": "Ostrzeżenie żółte",
 	"bu_niveau_3": "Ostrzeżenie pomarańczowe",
 	"bu_niveau_4": "Ostrzeżenie czerwone",

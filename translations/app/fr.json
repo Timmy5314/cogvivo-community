@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Regarde bas vers le nord, loin des lampadaires.",
 	"bu_k_lucht": "Mauvaise qualité de l’air à proximité (indice {lki} sur 11)",
 	"bu_k_lucht_tip": "Mieux vaut éviter le sport intense dehors.",
+	"bu_k_type_wegafsluiting": "Fermeture de route",
+	"bu_k_type_buurtmelding": "Signalement à la ville",
 	"bu_niveau_2": "Vigilance jaune",
 	"bu_niveau_3": "Vigilance orange",
 	"bu_niveau_4": "Vigilance rouge",

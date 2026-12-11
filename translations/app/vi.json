@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Hãy nhìn thấp về phía bắc, tránh xa đèn đường.",
 	"bu_k_lucht": "Chất lượng không khí kém gần bạn (chỉ số {lki}/11)",
 	"bu_k_lucht_tip": "Tốt hơn là không nên tập thể dục nặng ngoài trời.",
+	"bu_k_type_wegafsluiting": "Đóng đường",
+	"bu_k_type_buurtmelding": "Phản ánh gửi thành phố",
 	"bu_niveau_2": "Mã vàng",
 	"bu_niveau_3": "Mã cam",
 	"bu_niveau_4": "Mã đỏ",

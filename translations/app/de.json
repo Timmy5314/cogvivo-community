@@ -1324,6 +1324,8 @@
 	"bu_k_noorderlicht_tip": "Schau tief nach Norden, weit weg von Straßenlaternen.",
 	"bu_k_lucht": "Schlechte Luftqualität in der Nähe (Index {lki} von 11)",
 	"bu_k_lucht_tip": "Besser keinen anstrengenden Sport draußen.",
+	"bu_k_type_wegafsluiting": "Straßensperrung",
+	"bu_k_type_buurtmelding": "Meldung an die Stadt",
 	"bu_niveau_2": "Warnstufe gelb",
 	"bu_niveau_3": "Warnstufe orange",
 	"bu_niveau_4": "Warnstufe rot",
