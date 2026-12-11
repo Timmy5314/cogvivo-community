@@ -174,7 +174,24 @@ export class LaserGame extends FaceGame {
 		}
 	}
 
+	/** Trigger one-shot audio and shake events from simulation time, not render timing. */
+	private playAttackEffects(t: number) {
+		for (const a of this.attacks) {
+			if (!a.chargeFxPlayed && t >= a.t) {
+				a.chargeFxPlayed = true;
+				tone(160, 520, (a.fire - a.t) / 1000, { wave: 'sawtooth', volume: 0.025 });
+			}
+			if (!a.fireFxPlayed && t >= a.fire) {
+				a.fireFxPlayed = true;
+				this.shake.hit(t, this.unit * 0.012, 220);
+				tone(1300, 140, 0.28, { wave: 'sawtooth', volume: 0.06 });
+				noiseBurst(0.22, { freq: 3200, dropTo: 400, volume: 0.12 });
+			}
+		}
+	}
+
 	step(t: number, _dt: number, face: Face | null) {
+		this.playAttackEffects(t);
 		for (const a of this.attacks) {
 			if (a.settled || t < a.fire) continue;
 			if (t <= a.end && !a.hit && (!face || this.hits(a, face, t))) {
@@ -183,6 +200,11 @@ export class LaserGame extends FaceGame {
 				const head = face ? this.head(face) : { cx: this.W / 2, cy: this.H / 2 };
 				this.hitPos = { x: head.cx, y: head.cy };
 				this.streak = 0;
+				this.shake.hit(t, this.unit * 0.035, 420);
+				this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 26, this.unit * 1.6, 'rgba(120,220,255,1)', { kind: 'shard', size: this.unit * 0.018, life: 700, gravity: this.unit * 1.5 });
+				this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 18, this.unit * 2.2, 'rgba(255,90,90,1)', { size: this.unit * 0.008, life: 450 });
+				noiseBurst(0.35, { freq: 1600, dropTo: 200, volume: 0.3 });
+				tone(220, 70, 0.35, { wave: 'square', volume: 0.05 });
 			}
 			if (t > a.end) {
 				a.settled = true;
@@ -190,6 +212,8 @@ export class LaserGame extends FaceGame {
 					this.streak++;
 					this.streakAt = t;
 					this.dodgedAt = t;
+					tone(880 + Math.min(10, this.streak) * 60, 1760, 0.14, { volume: 0.05 });
+					if (this.streak >= 3 && this.streak % 5 === 0) this.sparks.burst(t, this.W * 0.86, this.H * 0.1, 30, this.unit * 1.2, 'rgba(255,176,46,1)', { size: this.unit * 0.008, life: 600 });
 					const head = face ? this.head(face) : { cx: this.W / 2, cy: this.H / 2, ry: 0 };
 					this.score(t, head.cx, head.cy - (face ? this.head(face).ry : 0) - this.unit * 0.04, '+1', this.streak >= 5 ? '#ffb02e' : '#7df9ff');
 				}
@@ -572,32 +596,6 @@ export class LaserGame extends FaceGame {
 		this.lastDraw = t;
 		const W = this.W, H = this.H, u = this.unit;
 
-		// sound and shake when charging starts and when a laser fires (done here, because it belongs to what you see)
-		for (const a of this.attacks) {
-			if (!a.chargeFxPlayed && t >= a.t && t < a.fire) {
-				a.chargeFxPlayed = true;
-				tone(160, 520, (a.fire - a.t) / 1000, { wave: 'sawtooth', volume: 0.025 });
-			}
-			if (!a.fireFxPlayed && t >= a.fire && t <= a.end) {
-				a.fireFxPlayed = true;
-				this.shake.hit(t, u * 0.012, 220);
-				tone(1300, 140, 0.28, { wave: 'sawtooth', volume: 0.06 });
-				noiseBurst(0.22, { freq: 3200, dropTo: 400, volume: 0.12 });
-			}
-		}
-		if (t - this.hitAt >= 0 && t - this.hitAt < 20) {
-			// just hit: shards, a hard shake and a crack
-			this.shake.hit(t, u * 0.035, 420);
-			this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 26, u * 1.6, 'rgba(120,220,255,1)', { kind: 'shard', size: u * 0.018, life: 700, gravity: u * 1.5 });
-			this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 18, u * 2.2, 'rgba(255,90,90,1)', { size: u * 0.008, life: 450 });
-			noiseBurst(0.35, { freq: 1600, dropTo: 200, volume: 0.3 });
-			tone(220, 70, 0.35, { wave: 'square', volume: 0.05 });
-		}
-		if (t - this.streakAt >= 0 && t - this.streakAt < 20 && this.streak >= 3) {
-			// a streak sound that rises with the streak, and a burst every 5 in a row
-			tone(880 + Math.min(10, this.streak) * 60, 1760, 0.14, { volume: 0.05 });
-			if (this.streak % 5 === 0) this.sparks.burst(t, W * 0.86, H * 0.1, 30, u * 1.2, 'rgba(255,176,46,1)', { size: u * 0.008, life: 600 });
-		}
 		this.sparks.step(t, dt);
 
 		const [sx, sy] = this.shake.offset(t);
