@@ -212,7 +212,7 @@ export class LaserGame extends FaceGame {
 					this.streak++;
 					this.streakAt = t;
 					this.dodgedAt = t;
-					tone(880 + Math.min(10, this.streak) * 60, 1760, 0.14, { volume: 0.05 });
+					if (this.streak >= 3) tone(880 + Math.min(10, this.streak) * 60, 1760, 0.14, { volume: 0.05 });
 					if (this.streak >= 3 && this.streak % 5 === 0) this.sparks.burst(t, this.W * 0.86, this.H * 0.1, 30, this.unit * 1.2, 'rgba(255,176,46,1)', { size: this.unit * 0.008, life: 600 });
 					const head = face ? this.head(face) : { cx: this.W / 2, cy: this.H / 2, ry: 0 };
 					this.score(t, head.cx, head.cy - (face ? this.head(face).ry : 0) - this.unit * 0.04, '+1', this.streak >= 5 ? '#ffb02e' : '#7df9ff');
