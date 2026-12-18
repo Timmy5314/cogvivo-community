@@ -9,6 +9,7 @@
 		ENGLISH_TEXTS,
 		ENGLISH_UI,
 		FaceReader,
+		advanceGame,
 		SpaceGame,
 		createGame,
 		gameDuration,
@@ -127,6 +128,7 @@
 		const duration = gameDuration(id);
 		const start = performance.now() + 3000; // 3 s countdown
 		let last = performance.now();
+		let previousT = -Infinity; // game time of the previous frame
 		let face: Face | null = null;
 		let missing = 0;
 		let doneAt = -1;
@@ -155,10 +157,11 @@
 			countdown = t < 0 ? Math.ceil(-t / 1000) : 0;
 			if (t >= 0 && phase === 'countdown') phase = 'playing';
 			if (t >= 0 && phase === 'playing') {
-				// small steps, so a slow frame does not let a ball fly through a wall
-				const steps = Math.max(1, Math.ceil(dt / 17));
-				for (let i = steps - 1; i >= 0 && !game.done; i--) game.step(Math.min(t - (i * dt) / steps, duration), dt / steps, face);
+				// small steps, so a slow frame does not let a ball fly through a wall; a long gap (the tab was hidden) is
+				// played without a face
+				advanceGame(game, previousT, t, face);
 			}
+			previousT = t;
 			hint = ENGLISH_HINTS[game.hint(Math.max(0, t))] ?? '';
 			const c = canvas.getContext('2d')!;
 			c.setTransform(dpr, 0, 0, dpr, 0, 0);

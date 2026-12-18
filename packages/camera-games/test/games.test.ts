@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ENGLISH_HINTS, ENGLISH_TEXTS, GAME_IDS, GAME_INFO, FaceGame, createGame, gameDuration, isGameId, type GameId } from '../src/index.js';
+import { ENGLISH_HINTS, ENGLISH_TEXTS, GAME_IDS, GAME_INFO, FaceGame, advanceGame, createGame, gameDuration, isGameId, type GameId } from '../src/index.js';
 import { fakeContext } from './setup.js';
 import { scriptedFace } from './helpers.js';
 
@@ -18,10 +18,7 @@ function play(id: GameId, seed: number, style: 'busy' | 'still') {
 		t += dt;
 		const face = scriptedFace(t, W, H, style);
 		game.opponent = Math.floor(t / 1000);
-		if (!game.done) {
-			const steps = Math.max(1, Math.ceil(dt / 17));
-			for (let i = steps - 1; i >= 0 && !game.done; i--) game.step(Math.min(t - (i * dt) / steps, duration), dt / steps, face);
-		}
+		advanceGame(game, t - dt, t, face);
 		game.draw(c, Math.min(t, duration), face);
 		hints.add(game.hint(t));
 		if (id === 'space' && t % 500 < dt) game.tap();

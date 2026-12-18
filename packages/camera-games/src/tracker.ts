@@ -66,10 +66,14 @@ const cpuFirst = () => {
 
 let landmarkerLoading: Promise<Landmarker | null> | null = null;
 let visionLoading: Promise<{ vision: VisionModule; fileset: unknown }> | null = null;
+let visionAttempts = 0;
 const loadVision = () =>
 	(visionLoading ??= (async () => {
 		const c = config();
-		const vision = (await import(/* @vite-ignore */ c.visionBundle)) as VisionModule;
+		// A failed import() of a URL can stay failed for as long as the page lives. A fragment makes the next try a new
+		// module for the browser, while the server still gets the same request.
+		const url = visionAttempts++ ? `${c.visionBundle}#retry${visionAttempts}` : c.visionBundle;
+		const vision = (await import(/* @vite-ignore */ url)) as VisionModule;
 		const fileset = await vision.FilesetResolver.forVisionTasks(c.wasmBase);
 		return { vision, fileset };
 	})().catch((e) => {
@@ -206,7 +210,11 @@ export function preloadFaceModel() {
 	void loadLandmarker();
 }
 
-/** Turn on the front camera and the model, together (once; after that it resolves immediately). null: no camera or no model. */
+/**
+ * Turn on the front camera and the model, together (once; after that it resolves immediately). null: no camera or no
+ * model. When the camera picture is there (`cameraPreview()` gave a video) and this still returns null, the model
+ * failed to load: call it again to retry, the camera stays on.
+ */
 export function startFaceCamera(): Promise<FaceCamera | null> {
 	const mine = generation;
 	return (cameraLoading ??= (async () => {

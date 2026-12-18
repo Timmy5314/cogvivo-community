@@ -12,6 +12,9 @@ type Flyer = { t: number; emoji: string; y: number; fromLeft: boolean };
  * point. A blink (two camera frames in a row with closed eyes) or looking away for more than 1.2 s ends the game.
  *
  * The first 1.5 s measure how open your eyes normally are, which sets the blink threshold.
+ *
+ * A second only counts when your face is in view as it ends, and until the first face is seen nobody is out: on a
+ * slow connection the face model can arrive after the game has started, and that is not looking away.
  */
 export class BlinkGame extends FaceGame {
 	private baseline: number[] = [];
@@ -25,6 +28,10 @@ export class BlinkGame extends FaceGame {
 	private outAt: number | null = null;
 	private flyers: Flyer[] = [];
 	private previousFace: Face | null = null;
+	/** a face has been in view at least once */
+	private seen = false;
+	/** the last whole second that was handled (counted, or skipped because no face was in view) */
+	private handled = 0;
 	constructor(seed: number, W: number, H: number) {
 		super(seed, W, H);
 		for (let t = 2500; t < DEFAULT_DURATION; t += 1800 + Math.floor(this.rand() * 1400))
@@ -46,21 +53,30 @@ export class BlinkGame extends FaceGame {
 			this.threshold = Math.min(0.8, Math.max(0.6, b + 0.35));
 			this.baseline = [];
 		}
+		if (face) this.seen = true;
 		// looking away counts as blinking after a short search (otherwise you could dodge the game)
-		this.lostFor = face ? 0 : this.lostFor + dt;
+		this.lostFor = face || !this.seen ? 0 : this.lostFor + dt;
 		// only count on a new camera frame (step runs more often than frames arrive): two real frames closed = blinked
+		// a blink is quicker than two frames on a slow camera: one frame that is clearly closed counts on its own
+		let clearlyClosed = false;
 		if (face !== this.previousFace) {
 			this.previousFace = face;
 			this.closedFrames = face && closed > this.threshold ? this.closedFrames + 1 : 0;
+			clearlyClosed = !!face && closed > Math.min(0.92, this.threshold + 0.15);
 		}
-		if (this.closedFrames >= 2 || this.lostFor > 1200) {
+		// looking away for 0.8 s is out (was 1.2 s: long enough to look away, blink and come back for free)
+		if (this.closedFrames >= 2 || clearlyClosed || this.lostFor > 800) {
 			this.outAt = t;
 			this.done = true;
 			return;
 		}
 		const sec = Math.floor((t - CALIBRATION_TIME) / 1000);
-		// a point every second; the clock already shows the score, so only sparks around it (no "+1" label)
-		while (this.points.length < sec) this.score(CALIBRATION_TIME + (this.points.length + 1) * 1000, this.W / 2, this.H * 0.2, '', '#8b7cff');
+		// a point for every second that ends with the face in view; the clock already shows the score, so only sparks
+		// around it (no "+1" label)
+		while (this.handled < sec) {
+			this.handled++;
+			if (face) this.score(CALIBRATION_TIME + this.handled * 1000, this.W / 2, this.H * 0.2, '', '#8b7cff');
+		}
 	}
 	draw(c: CanvasRenderingContext2D, t: number) {
 		for (const f of this.flyers) {

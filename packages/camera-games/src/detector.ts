@@ -95,19 +95,30 @@ export class FrameDetector {
 	}
 }
 
+/** Without a new reading for this long (ms) the last face no longer counts: the camera froze or the page was hidden. */
+export const FACE_MAX_AGE = 500;
+
 /**
  * Gives the Face for a play area of W x H pixels, every frame. Between detections it keeps returning the last face,
- * so the game can step and draw at full frame rate.
+ * so the game can step and draw at full frame rate. But only for half a second: when the camera stops giving
+ * pictures (the page is in the background, the camera froze) nobody knows where the face is or whether the eyes are
+ * open, so the reader says "no face". Otherwise a player could cover the camera or leave and keep the last face.
  */
 export class FaceReader {
 	readonly detector: FrameDetector;
 	private face: Face | null = null;
+	private readAt = -Infinity;
 	constructor(camera: FaceCamera) {
 		this.detector = new FrameDetector(camera);
 	}
-	read(W: number, H: number): Face | null {
+	/** `now` is performance.now(); only tests pass their own clock. */
+	read(W: number, H: number, now = performance.now()): Face | null {
 		const result = this.detector.detect();
-		if (result === undefined) return this.face;
+		if (result === undefined) {
+			if (now - this.readAt > FACE_MAX_AGE) this.face = null;
+			return this.face;
+		}
+		this.readAt = now;
 		const v = this.detector.camera.video;
 		this.face = faceFromLandmarks(result, v.videoWidth, v.videoHeight, W, H);
 		return this.face;
