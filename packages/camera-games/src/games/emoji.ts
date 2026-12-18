@@ -28,6 +28,8 @@ export class EmojiGame extends FaceGame {
 	private holdingSince: number | null = null;
 	/** the slots that were already scored */
 	private completed = new Set<number>();
+	/** slot for which holdingSince currently applies */
+	private holdingSlot = -1;
 	constructor(seed: number, W: number, H: number) {
 		super(seed, W, H);
 		let previous = -1;
@@ -43,6 +45,10 @@ export class EmojiGame extends FaceGame {
 	}
 	step(t: number, _dt: number, face: Face | null) {
 		const i = Math.floor(t / SLOT_DURATION);
+		if (i !== this.holdingSlot) {
+			this.holdingSlot = i;
+			this.holdingSince = null;
+		}
 		if (i >= this.sequence.length || this.completed.has(i)) return;
 		if (face && this.sequence[i].matches(face.blendshapes)) {
 			this.holdingSince ??= t;

@@ -9,6 +9,7 @@
 		ENGLISH_TEXTS,
 		ENGLISH_UI,
 		FaceReader,
+		advanceGame,
 		SpaceGame,
 		createGame,
 		gameDuration,
@@ -57,6 +58,14 @@
 	let raf = 0;
 	let video: HTMLVideoElement | null = null;
 	const mouse = new MouseFace();
+	const TOUCH_KEYS: [string, string][] = [
+		['😮', ' '],
+		['🤨', 'e'],
+		['😗', 'p'],
+		['🐡', 'c'],
+		['😉', 'w'],
+		['😑', 'b']
+	];
 
 	function stop() {
 		cancelAnimationFrame(raf);
@@ -119,6 +128,7 @@
 		const duration = gameDuration(id);
 		const start = performance.now() + 3000; // 3 s countdown
 		let last = performance.now();
+		let previousT = -Infinity; // game time of the previous frame
 		let face: Face | null = null;
 		let missing = 0;
 		let doneAt = -1;
@@ -147,10 +157,11 @@
 			countdown = t < 0 ? Math.ceil(-t / 1000) : 0;
 			if (t >= 0 && phase === 'countdown') phase = 'playing';
 			if (t >= 0 && phase === 'playing') {
-				// small steps, so a slow frame does not let a ball fly through a wall
-				const steps = Math.max(1, Math.ceil(dt / 17));
-				for (let i = steps - 1; i >= 0 && !game.done; i--) game.step(Math.min(t - (i * dt) / steps, duration), dt / steps, face);
+				// small steps, so a slow frame does not let a ball fly through a wall; a long gap (the tab was hidden) is
+				// played without a face
+				advanceGame(game, previousT, t, face);
 			}
+			previousT = t;
 			hint = ENGLISH_HINTS[game.hint(Math.max(0, t))] ?? '';
 			const c = canvas.getContext('2d')!;
 			c.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -245,6 +256,19 @@
 				</div>
 			{/if}
 		</div>
+		{#if input === 'mouse'}
+			<div class="touch-controls" aria-label="Mouse face expressions">
+				{#each TOUCH_KEYS as [label, key] (key)}
+					<button
+						type="button"
+						aria-label={`Hold ${label}`}
+						onpointerdown={(event) => { event.preventDefault(); mouse.setKey(key, true); }}
+						onpointerup={() => mouse.setKey(key, false)}
+						onpointercancel={() => mouse.setKey(key, false)}
+						onpointerleave={() => mouse.setKey(key, false)}>{label}</button>
+				{/each}
+			</div>
+		{/if}
 
 		<div class="controls">
 			<fieldset>
@@ -537,6 +561,26 @@
 		margin: 0;
 		color: var(--muted);
 		font-size: 13px;
+	}
+	.touch-controls {
+		display: flex;
+		justify-content: center;
+		gap: 8px;
+		width: min(100%, 360px);
+	}
+	.touch-controls button {
+		min-width: 42px;
+		min-height: 42px;
+		padding: 6px;
+		border: 1px solid var(--line);
+		border-radius: 10px;
+		background: var(--panel);
+		font-size: 21px;
+		touch-action: none;
+		user-select: none;
+	}
+	.touch-controls button:active {
+		background: var(--accent);
 	}
 	.keys div {
 		display: flex;

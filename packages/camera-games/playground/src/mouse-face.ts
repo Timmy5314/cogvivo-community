@@ -31,6 +31,12 @@ export class MouseFace {
 	private keys = new Set<string>();
 	private cleanup: (() => void) | null = null;
 
+	/** Press or release one of the expression controls (used by keyboard and touch UI). */
+	setKey(key: string, pressed: boolean) {
+		if (pressed) this.keys.add(key);
+		else this.keys.delete(key);
+	}
+
 	attach(area: HTMLElement) {
 		const move = (e: PointerEvent) => {
 			const r = area.getBoundingClientRect();

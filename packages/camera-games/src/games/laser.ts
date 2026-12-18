@@ -179,10 +179,14 @@ export class LaserGame extends FaceGame {
 		for (const a of this.attacks) {
 			if (!a.chargeFxPlayed && t >= a.t) {
 				a.chargeFxPlayed = true;
-				tone(160, 520, (a.fire - a.t) / 1000, { wave: 'sawtooth', volume: 0.025 });
+				// only the part of the charge that is still to come (a slow frame may land halfway, or past it)
+				const left = (a.fire - t) / 1000;
+				if (left > 0.05 && !this.catchingUp) tone(160, 520, left, { wave: 'sawtooth', volume: 0.025 });
 			}
 			if (!a.fireFxPlayed && t >= a.fire) {
 				a.fireFxPlayed = true;
+				// a gap the player did not see (app switched away) stays quiet: otherwise every laser in it fires at once
+				if (this.catchingUp) continue;
 				this.shake.hit(t, this.unit * 0.012, 220);
 				tone(1300, 140, 0.28, { wave: 'sawtooth', volume: 0.06 });
 				noiseBurst(0.22, { freq: 3200, dropTo: 400, volume: 0.12 });
@@ -200,11 +204,13 @@ export class LaserGame extends FaceGame {
 				const head = face ? this.head(face) : { cx: this.W / 2, cy: this.H / 2 };
 				this.hitPos = { x: head.cx, y: head.cy };
 				this.streak = 0;
-				this.shake.hit(t, this.unit * 0.035, 420);
-				this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 26, this.unit * 1.6, 'rgba(120,220,255,1)', { kind: 'shard', size: this.unit * 0.018, life: 700, gravity: this.unit * 1.5 });
-				this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 18, this.unit * 2.2, 'rgba(255,90,90,1)', { size: this.unit * 0.008, life: 450 });
-				noiseBurst(0.35, { freq: 1600, dropTo: 200, volume: 0.3 });
-				tone(220, 70, 0.35, { wave: 'square', volume: 0.05 });
+				if (!this.catchingUp) {
+					this.shake.hit(t, this.unit * 0.035, 420);
+					this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 26, this.unit * 1.6, 'rgba(120,220,255,1)', { kind: 'shard', size: this.unit * 0.018, life: 700, gravity: this.unit * 1.5 });
+					this.sparks.burst(t, this.hitPos.x, this.hitPos.y, 18, this.unit * 2.2, 'rgba(255,90,90,1)', { size: this.unit * 0.008, life: 450 });
+					noiseBurst(0.35, { freq: 1600, dropTo: 200, volume: 0.3 });
+					tone(220, 70, 0.35, { wave: 'square', volume: 0.05 });
+				}
 			}
 			if (t > a.end) {
 				a.settled = true;
@@ -212,7 +218,7 @@ export class LaserGame extends FaceGame {
 					this.streak++;
 					this.streakAt = t;
 					this.dodgedAt = t;
-					if (this.streak >= 3) tone(880 + Math.min(10, this.streak) * 60, 1760, 0.14, { volume: 0.05 });
+					if (this.streak >= 3 && !this.catchingUp) tone(880 + Math.min(10, this.streak) * 60, 1760, 0.14, { volume: 0.05 });
 					if (this.streak >= 3 && this.streak % 5 === 0) this.sparks.burst(t, this.W * 0.86, this.H * 0.1, 30, this.unit * 1.2, 'rgba(255,176,46,1)', { size: this.unit * 0.008, life: 600 });
 					const head = face ? this.head(face) : { cx: this.W / 2, cy: this.H / 2, ry: 0 };
 					this.score(t, head.cx, head.cy - (face ? this.head(face).ry : 0) - this.unit * 0.04, '+1', this.streak >= 5 ? '#ffb02e' : '#7df9ff');

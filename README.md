@@ -15,6 +15,17 @@ A free social app for real-life photo and video challenges, camera games you pla
 [![Camera games tests](https://github.com/Timmy5314/cogvivo-community/actions/workflows/camera-games.yml/badge.svg)](https://github.com/Timmy5314/cogvivo-community/actions/workflows/camera-games.yml)
 [![24 languages](https://img.shields.io/badge/languages-24-2EC4B6)](translations/)
 
+<a href="https://timmy5314.github.io/cogvivo-community/play/"><img src="media/camera-games-demo.gif" width="300" alt="Camera games: catching sweets with your mouth, dodging lasers, blowing up a balloon with your cheeks and a space battle"></a>
+
+*Real camera games from the app, playable in your browser. [Try them →](https://timmy5314.github.io/cogvivo-community/play/)*
+
+**Get Cogvivo**
+
+<a href="https://cogvivo.com"><img src="https://img.shields.io/badge/Android_%26_iPhone-install_from_cogvivo.com-FF3B5C?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Android and iPhone: install from cogvivo.com"></a>
+<a href="https://apps.microsoft.com/detail/9NDCGQZWL7PB"><img src="https://get.microsoft.com/images/en-us%20dark.svg" height="40" alt="Get it from Microsoft (Windows)"></a>
+<a href="https://snapcraft.io/cogvivo"><img src="https://snapcraft.io/en/dark/install.svg" height="40" alt="Get it from the Snap Store (Linux)"></a>
+<a href="https://appimage.github.io/Cogvivo/"><img src="https://docs.appimage.org/_images/download-appimage-banner.svg" height="40" alt="Download as an AppImage (Linux)"></a>
+
 </div>
 
 ## Build Cogvivo with us
@@ -24,6 +35,7 @@ This is the public home of Cogvivo: the code you can work on, every text in 24 l
 | | What | Start here |
 |---|---|---|
 | 🎮 | **Code: the camera games.** 13 party games you play with your face (TypeScript, canvas and MediaPipe, all in the browser). Make a game smoother, funnier or harder, fix a bug, or build a new one. | [Play them](https://timmy5314.github.io/cogvivo-community/play/) · [Run the code in 2 minutes](packages/camera-games/README.md#run-it-in-2-minutes) |
+| 🎭 | **Lenses.** Make a face lens or lens game for the Cogvivo camera in Lens Studio (free). An empty lens is ready to open. | [Build a lens](lenses/README.md) |
 | 🌍 | **Translate.** Improve your language or add a new one. No coding needed. | [`translations/`](translations/README.md) |
 | 🐞 | **Bugs.** Something in the app or a game doesn't work right. | [Open an issue](https://github.com/Timmy5314/cogvivo-community/issues/new/choose) |
 | 💡 | **Ideas.** A challenge, a place, a game or a feature. | [Discussions](https://github.com/Timmy5314/cogvivo-community/discussions) |
@@ -61,6 +73,7 @@ Everything public about Cogvivo lives here, in one place.
 |---|---|---|
 | [`packages/camera-games/`](packages/camera-games/) | The camera games: code, tests and the playground | By you (pull requests) and from the app |
 | [`play/`](https://timmy5314.github.io/cogvivo-community/play/) | The playground, built and online | Automatically |
+| [`lenses/`](lenses/README.md) | An empty starter lens for Lens Studio, and lenses from the community | By you (pull requests) |
 | [`translations/`](translations/README.md) | Every app text in 24 languages | By you and from the app |
 | [`challenges/`](challenges/README.md) | [93 challenges](challenges/README.md), [duels](challenges/duels.md) and [198 countries](challenges/countries/README.md) | From the app |
 | [`badges/`](https://timmy5314.github.io/cogvivo-community/) | The badge gallery: [achievements](https://timmy5314.github.io/cogvivo-community/badges/), [countries](https://timmy5314.github.io/cogvivo-community/countries/), [landmarks](https://timmy5314.github.io/cogvivo-community/landmarks/) | From the app |

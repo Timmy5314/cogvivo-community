@@ -4,9 +4,11 @@
  * A game is drawn on a 2D canvas on top of the player's own (mirrored) camera image. The host calls, every frame:
  *
  *   game.resize(W, H);              // play-area size in CSS pixels (always 3:4 in Cogvivo)
- *   game.step(t, dt, face);         // t = ms since the start, dt = ms since the last step, face = Face or null
+ *   advanceGame(game, previousT, t, face); // t = ms since the start, face = Face or null; see advanceGame below
  *   game.draw(ctx, t, face);
  *   hintText = myTranslations[game.hint(t)];
+ *
+ * advanceGame() calls `game.step(t, dt, face)` in small steps (dt = ms since the last step).
  *
  * A game scores by calling `this.score(t, x, y)`: that stores the time of the point in `points` (ms since the start,
  * never decreasing). In a duel only those times are sent to the server, which checks them; the player with the most
@@ -80,9 +82,40 @@ export function tintedEmojiSprite(e: string, size: number, hue: number): HTMLCan
 	return c;
 }
 
+/** A gap between two frames longer than this (ms) was not played: the page was hidden or the phone froze. */
+export const AWAY_AFTER = 400;
+/** The longest step a game gets (ms): one frame at 60 Hz. */
+const MAX_STEP = 17;
+
+/**
+ * Moves a game from the previous frame to this one. `from` and `to` are ms since the start of the game; before the
+ * first frame, pass `-Infinity` as `from`.
+ *
+ * The time in between is played in steps of at most 17 ms, so the game runs the same on every screen and nothing is
+ * skipped when a frame comes late. A long gap (the player switched apps, a notification covered the page, the phone
+ * froze) is played without a face: obstacles that came by in that time count as missed. Jumping over the gap in one
+ * step would hand out all its points at the same moment, which looks like cheating to a server that checks the
+ * point times, and stepping it with the last face seen would let a player score while away.
+ */
+export function advanceGame(game: FaceGame, from: number, to: number, face: Face | null) {
+	const end = Math.min(to, game.duration);
+	let t = Math.max(0, Math.min(from, end));
+	const seen = to - from > AWAY_AFTER ? null : face;
+	while (t < end && !game.done) {
+		const dt = Math.min(MAX_STEP, end - t);
+		t += dt;
+		// sounds belong to what the player sees: while a long gap is played back, only its last moments make noise
+		game.catchingUp = seen === null && end - t > AWAY_AFTER;
+		game.step(t, dt, seen);
+	}
+	game.catchingUp = false;
+}
+
 export abstract class FaceGame {
 	/** the time of every point, in ms since the start */
 	points: number[] = [];
+	/** true while advanceGame() plays back a long gap the player did not see: games make no sound then */
+	catchingUp = false;
 	/** the game ended early (crashed, blinked, finished) */
 	done = false;
 	/** how long this game lasts (ms) */

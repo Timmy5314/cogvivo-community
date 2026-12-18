@@ -4,7 +4,7 @@
  * Start with the playground (playground/) to see how a host uses this package, and with game.ts to see how a game
  * is built. See README.md.
  */
-export { FaceGame, DEFAULT_DURATION, emojiSprite, tintedEmojiSprite, type NetLink, type Ending } from './game.js';
+export { FaceGame, DEFAULT_DURATION, AWAY_AFTER, advanceGame, emojiSprite, tintedEmojiSprite, type NetLink, type Ending } from './game.js';
 export { faceFromLandmarks, blend, type Face, type FaceResult, type XY } from './face.js';
 export { createRandom } from './random.js';
 export { setAudioProvider, gameAudio, type AudioProvider } from './audio.js';
@@ -23,7 +23,7 @@ export {
 	type Landmarker,
 	type TrackerConfig
 } from './tracker.js';
-export { FrameDetector, FaceReader, createEyeReader, type DetectorStats, type EyeReading } from './detector.js';
+export { FrameDetector, FaceReader, FACE_MAX_AGE, createEyeReader, type DetectorStats, type EyeReading } from './detector.js';
 export { Microphone, openMicrophone, closeMicrophone, microphoneAllowed } from './microphone.js';
 export {
 	GAME_IDS,
@@ -51,6 +51,6 @@ export { BlinkGame } from './games/blink.js';
 export { LaserGame } from './games/laser.js';
 export { BalanceGame } from './games/balance.js';
 export { RedLightGame, RED_LIGHT_DURATION, RED_LIGHT_GOAL } from './games/red-light.js';
-export { SnakeGame, SNAKE_GOAL } from './games/snake.js';
+export { SnakeGame, SNAKE_GOAL, SNAKE_DURATION } from './games/snake.js';
 export { SpaceGame, SPACE_DURATION } from './games/space.js';
 export { PongGame } from './games/pong.js';
