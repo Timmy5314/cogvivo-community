@@ -2,7 +2,7 @@
  * English texts for the camera games.
  *
  * The games themselves only return keys (`game.hint(t)`) and read in-game words from `game.texts`. The host app
- * translates them: Cogvivo has every text in 24 languages (see translations/ in this repository). These English
+ * translates them: Cogvivo has every text in 30+ languages (see translations/ in this repository). These English
  * versions are the defaults, used by the playground and as the reference for translators.
  */
 import type { GameId } from './registry.js';

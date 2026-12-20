@@ -1,0 +1,1113 @@
+{
+	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c002": [
+		"Muka Poker Lemon",
+		"Gigit seiris limau dan kekalkan muka selamba selama 10 saat. Sekali berkerut, anda kalah.",
+		""
+	],
+	"c004": [
+		"Muka Emoji",
+		"Tiru lima emoji ini dengan muka anda sahaja, dua saat setiap satu: 😱 🤨 😴 🤢 😍",
+		""
+	],
+	"c007": [
+		"Gerak Perlahan",
+		"Buat sesuatu yang sangat biasa, seperti menyikat rambut atau menuang segelas air, dalam gerak ultra perlahan selama 20 saat, termasuk muka anda.",
+		""
+	],
+	"c008": [
+		"Teka Ayat",
+		"Seseorang menyebut satu ayat tanpa suara. Anda teka apa yang dikatakannya.",
+		""
+	],
+	"c010": [
+		"Putar Balik",
+		"Rakam sesuatu secara terbalik, seperti menanggalkan kot, dan mainkan ke belakang supaya nampak hampir biasa. Makin nampak asli, makin bagus.",
+		""
+	],
+	"c014": [
+		"Cerita Boneka Stoking",
+		"Buat boneka stoking dan ceritakan satu kisah dengannya.",
+		""
+	],
+	"c016": [
+		"Apa Fikiran Haiwan Peliharaan Anda?",
+		"Rakam haiwan peliharaan, patung atau pokok hiasan anda dan suarakan 20 saat apa yang bermain dalam kepalanya.",
+		""
+	],
+	"c018": [
+		"Ulasan Sukan Langsung",
+		"Beri ulasan sukan langsung sementara seseorang melakukan sesuatu yang biasa.",
+		""
+	],
+	"c027": [
+		"Benda Berwajah",
+		"Ambil gambar sebuah benda yang kelihatan seperti ada muka.",
+		""
+	],
+	"c028": [
+		"Pegang Bulan",
+		"Ambil gambar di mana anda memegang bulan di antara dua jari.",
+		""
+	],
+	"c029": [
+		"Teka Apa Ini",
+		"Ambil gambar sesuatu di rumah dari jarak begitu dekat sehingga tiada siapa tahu apa itu, dan biar penonton meneka.",
+		""
+	],
+	"c033": [
+		"Stop Motion",
+		"Gunakan sekurang-kurangnya 30 gambar untuk membuat klip stop-motion di mana barang di atas meja anda hidup dengan sendirinya.",
+		""
+	],
+	"c039": [
+		"Teka Filem",
+		"Lakonkan sebuah filem. Penonton meneka filem apa itu.",
+		""
+	],
+	"c046": [
+		"Swafoto Paling Hodoh",
+		"Hantar swafoto paling hodoh anda kepada seseorang yang anda kenal.",
+		""
+	],
+	"c047": [
+		"Nyanyi Sebuah Lagu",
+		"Nyanyikan sebuah lagu.",
+		""
+	],
+	"c049": [
+		"Pakaian Orang Lain",
+		"Pakai pakaian milik orang lain.",
+		""
+	],
+	"c050": [
+		"Teka Siapa Saya",
+		"Tiru tiga orang yang anda kenal, seperti cara mereka ketawa atau bercakap, dan biar mereka teka siapa yang mana.",
+		"Biar mesra, bukan mengejek."
+	],
+	"c051": [
+		"Lambai Orang Asing",
+		"Lambai kepada orang yang tidak dikenali dan lihat sama ada dia melambai balik.",
+		""
+	],
+	"c061": [
+		"Nota Manis",
+		"Tulis nota manis untuk seseorang.",
+		""
+	],
+	"c062": [
+		"Mesej Terima Kasih",
+		"Hantar mesej kepada seseorang untuk berterima kasih. Satu ketik untuk kongsi di WhatsApp.",
+		""
+	],
+	"c063": [
+		"Lama Tak Bersembang",
+		"Hantar mesej kepada seseorang yang sudah lama tidak anda hubungi. Satu ketik untuk kongsi di WhatsApp.",
+		""
+	],
+	"c064": [
+		"Kerja Rumah Rahsia",
+		"Diam-diam lakukan kerja rumah yang biasanya dibuat orang lain di rumah, dan rakam reaksi mereka bila tahu.",
+		""
+	],
+	"c077": [
+		"Sudu di Hidung",
+		"Gantung sebatang sudu pada hujung hidung anda. Berapa saat ia bertahan?",
+		""
+	],
+	"c080": [
+		"Pusing Botol",
+		"Pusingkan botol plastik berisi sedikit air supaya mendarat tegak. Berapa kali berturut-turut anda berjaya?",
+		""
+	],
+	"c094": [
+		"Cermin Saya",
+		"Selama 30 saat, tiru semua yang dilakukan orang di hadapan anda seperti cermin, sementara dia terus menyukarkannya.",
+		""
+	],
+	"c098": [
+		"Menari Tanpa Segan",
+		"Menari seolah-olah tiada siapa yang melihat.",
+		""
+	],
+	"c099": [
+		"Menari Bersama Kawan",
+		"Menari bersama kawan-kawan anda.",
+		""
+	],
+	"c101": [
+		"Swafoto Paling Lucu",
+		"Ambil swafoto paling lucu yang anda boleh.",
+		""
+	],
+	"c102": [
+		"Tiru Selebriti",
+		"Tiru seorang yang terkenal.",
+		""
+	],
+	"c103": [
+		"Gambar Zaman Kecil",
+		"Kongsi gambar anda semasa kecil.",
+		""
+	],
+	"c104": [
+		"Dagu Berlapis",
+		"Ambil swafoto dengan dagu berlapis yang paling besar yang anda boleh buat.",
+		""
+	],
+	"c105": [
+		"Swafoto Lubang Hidung",
+		"Ambil swafoto dari bawah, tepat ke dalam lubang hidung anda.",
+		""
+	],
+	"c106": [
+		"Muka di Tingkap",
+		"Tekan muka anda rata pada tingkap dan minta seseorang mengambil gambar dari sebelah sana.",
+		""
+	],
+	"c107": [
+		"Muka Pita",
+		"Lekatkan pita pada hidung dan pipi anda dan ambil swafoto.",
+		""
+	],
+	"c108": [
+		"Misai Jari",
+		"Lukis misai pada jari anda dan pegang di bawah hidung.",
+		""
+	],
+	"c109": [
+		"Janggut Krim Putar",
+		"Semburkan krim putar pada dagu anda seperti janggut dan ambil swafoto.",
+		""
+	],
+	"c110": [
+		"Swafoto Keluarga Kelakar",
+		"Ambil swafoto bersama keluarga di mana semua orang membuat muka lucu.",
+		""
+	],
+	"c111": [
+		"Gambar Memalukan",
+		"Tunjukkan gambar paling memalukan anda dari masa lalu.",
+		""
+	],
+	"c112": [
+		"Tiru Gambar Bayi Anda",
+		"Tiru semula gambar bayi anda setepat yang boleh.",
+		""
+	],
+	"c113": [
+		"Gambar Haiwan Peliharaan",
+		"Ambil gambar haiwan peliharaan anda yang paling lucu.",
+		""
+	],
+	"c114": [
+		"Pose Tidur Pelik",
+		"Ambil gambar haiwan peliharaan anda dalam posisi tidur yang paling pelik.",
+		""
+	],
+	"c115": [
+		"Swafoto Bersama Haiwan Peliharaan",
+		"Ambil swafoto bersama haiwan peliharaan anda.",
+		""
+	],
+	"c116": [
+		"Selamat Pulang",
+		"Rakam haiwan peliharaan anda apabila anda pulang ke rumah.",
+		""
+	],
+	"c117": [
+		"Helah Haiwan Peliharaan",
+		"Tunjukkan helah yang boleh dilakukan haiwan peliharaan anda.",
+		""
+	],
+	"c118": [
+		"Mainan Baharu",
+		"Beri haiwan peliharaan anda mainan baharu dan rakam apa yang dilakukannya.",
+		""
+	],
+	"c119": [
+		"Buat Terkejut",
+		"Bersembunyi dan kejutkan kawan atau teman serumah. Bukan semasa mereka di tangga.",
+		""
+	],
+	"c120": [
+		"Pencuri Handal",
+		"Diam-diam ambil sesuatu daripada kawan tanpa disedari, kemudian pulangkan.",
+		""
+	],
+	"c121": [
+		"Tatu Palsu",
+		"Lukis tatu palsu dan buat seseorang percaya ia betul.",
+		""
+	],
+	"c122": [
+		"Kenapa?",
+		"Jawab semua yang dikatakan seseorang dengan \"kenapa?\" dan rakamkannya.",
+		""
+	],
+	"c123": [
+		"Hari Jadi Palsu",
+		"Apabila makan di luar, beritahu restoran bahawa hari jadi seseorang walaupun bukan.",
+		""
+	],
+	"c124": [
+		"Skrin Retak",
+		"Jadikan gambar skrin retak sebagai kertas dinding telefon seseorang di rumah.",
+		""
+	],
+	"c125": [
+		"Nota di Belakang",
+		"Diam-diam lekatkan nota lucu pada belakang kawan. Berapa lama dia berjalan dengannya?",
+		""
+	],
+	"c126": [
+		"Tetikus Rosak",
+		"Lekatkan nota di bawah tetikus komputer seseorang supaya ia tidak berfungsi.",
+		""
+	],
+	"c127": [
+		"Bingkai Gambar",
+		"Letakkan gambar anda dalam bingkai gambar di rumah dan tunggu sehingga ada yang perasan.",
+		""
+	],
+	"c128": [
+		"Si Peniru",
+		"Selama seminit, ulang semua yang dikatakan abang, kakak atau kawan anda.",
+		""
+	],
+	"c129": [
+		"Teka Lagu",
+		"Gerak bibir sebahagian lagu terkenal tanpa suara. Penonton meneka lagu apa itu.",
+		""
+	],
+	"c130": [
+		"Ujian Rasa Mata Tertutup",
+		"Dengan mata tertutup, rasa apa yang diberikan seseorang dan teka apa itu.",
+		"Beritahu dahulu jika anda alah kepada apa-apa."
+	],
+	"c131": [
+		"Siapa Saya?",
+		"Lekatkan nota nama terkenal pada dahi anda dan tanya soalan untuk meneka siapa anda.",
+		""
+	],
+	"c132": [
+		"Lukisan Pantas",
+		"Lukis sesuatu dalam 10 saat. Penonton meneka apa itu.",
+		""
+	],
+	"c133": [
+		"Disolek Kawan",
+		"Biar kawan menyolek muka anda.",
+		""
+	],
+	"c134": [
+		"Mulut Penuh Air",
+		"Simpan seteguk air dalam mulut semasa seseorang bercerita lawak. Kalau tersembur, anda tersingkir.",
+		""
+	],
+	"c135": [
+		"Lidah Terjelir",
+		"Baca satu ayat dengan kuat sambil lidah terjelir.",
+		""
+	],
+	"c136": [
+		"Ketawa Paling Gila",
+		"Lepaskan ketawa paling gila anda.",
+		""
+	],
+	"c137": [
+		"Muka Makanan",
+		"Buat muka daripada makanan di atas pinggan anda.",
+		""
+	],
+	"c138": [
+		"Gaya Rambut Gila",
+		"Biar seseorang menyikat rambut anda dengan gaya paling gila.",
+		""
+	],
+	"c139": [
+		"Makanan Kegemaran",
+		"Kongsi gambar makanan kegemaran anda.",
+		""
+	],
+	"c140": [
+		"Minuman Pagi",
+		"Kongsi gambar minuman pagi anda.",
+		""
+	],
+	"c141": [
+		"Makanan yang Anda Benci",
+		"Kongsi gambar sesuatu yang anda tidak suka makan.",
+		""
+	],
+	"c142": [
+		"Makanan Murah Sedap",
+		"Ambil gambar makanan yang murah tetapi sedap.",
+		""
+	],
+	"c143": [
+		"Gambar Alam Terbaik",
+		"Ambil gambar alam anda yang paling cantik.",
+		""
+	],
+	"c144": [
+		"Gambar Hujan Terbaik",
+		"Ambil gambar hujan yang terbaik.",
+		""
+	],
+	"c145": [
+		"Gambar Awan Terbaik",
+		"Ambil gambar awan yang paling cantik.",
+		""
+	],
+	"c146": [
+		"Jumpaan Kelakar di Jalan",
+		"Ambil gambar sesuatu yang kelakar yang anda nampak di jalan.",
+		""
+	],
+	"c147": [
+		"Makanan Paling Pelik",
+		"Ambil gambar makanan paling pelik anda.",
+		""
+	],
+	"c148": [
+		"Gula-gula Kegemaran",
+		"Ambil gambar gula-gula kegemaran anda.",
+		""
+	],
+	"c149": [
+		"Pakaian Paling Hodoh Ibu Bapa",
+		"Ambil gambar pakaian paling hodoh milik ibu bapa anda.",
+		""
+	],
+	"c150": [
+		"Kostum Halloween",
+		"Tunjukkan kostum Halloween terbaik anda.",
+		""
+	],
+	"c151": [
+		"Kostum Pesta",
+		"Tunjukkan kostum pesta terbaik anda.",
+		""
+	],
+	"c152": [
+		"Pasangan Tak Sepadan",
+		"Pakai dua kasut atau stoking yang berbeza.",
+		""
+	],
+	"c153": [
+		"Tangkap Gula-gula",
+		"Lambung sebiji gula-gula ke atas dan tangkap dengan mulut.",
+		"Gunakan gula-gula kecil yang lembut."
+	],
+	"c154": [
+		"Baling Bola Kertas",
+		"Baling sebiji bola kertas ke dalam tong sampah dari seberang bilik.",
+		""
+	],
+	"c155": [
+		"Gambar Paling Lucu",
+		"Kongsi gambar paling lucu anda.",
+		""
+	],
+	"c156": [
+		"Pelajaran Slanga",
+		"Ajar ayah, ibu, datuk atau nenek anda satu perkataan slanga.",
+		""
+	],
+	"c157": [
+		"Hadiah Tanpa Sebab",
+		"Belikan seseorang hadiah kecil, tanpa sebab.",
+		""
+	],
+	"c158": [
+		"Mesej Emoji",
+		"Hantar mesej kepada ibu bapa anda dengan emoji sahaja.",
+		""
+	],
+	"c159": [
+		"Sarapan di Katil",
+		"Sediakan sarapan di katil untuk seseorang di rumah.",
+		""
+	],
+	"c160": [
+		"Bawa Buah Tangan",
+		"Bawa buah tangan untuk semua orang di tempat kerja atau sekolah.",
+		""
+	],
+	"c161": [
+		"Buat Pesta",
+		"Adakan pesta.",
+		""
+	],
+	"c162": [
+		"Belanja Minum",
+		"Belanja kawan-kawan anda minum.",
+		""
+	],
+	"c163": [
+		"Cerita Lawak",
+		"Ceritakan sebuah lawak.",
+		""
+	],
+	"c164": [
+		"Perang Bantal",
+		"Berperang bantal dengan abang, kakak atau kawan anda.",
+		""
+	],
+	"c165": [
+		"Menari Bersama Ibu Bapa",
+		"Menari bersama ayah atau ibu anda.",
+		""
+	],
+	"c166": [
+		"Cabaran Baldi Ais",
+		"Tuang sebaldi air ais ke atas kepala anda.",
+		""
+	],
+	"c167": [
+		"Cabaran Patung",
+		"Beku di tengah gerakan bersama kawan-kawan sementara kamera berjalan melepasi.",
+		""
+	],
+	"c168": [
+		"Harlem Shake",
+		"Mula-mula seorang menari, kemudian tiba-tiba semua orang menggila.",
+		""
+	],
+	"c169": [
+		"Cabaran Penutup Botol",
+		"Tendang penutup botol sehingga tertanggal tanpa menjatuhkan botolnya.",
+		""
+	],
+	"c170": [
+		"Tukar Suis",
+		"Lampu padam, lampu pasang, dan anda serta seseorang lagi memakai pakaian satu sama lain.",
+		""
+	],
+	"c171": [
+		"Cabaran 10 Tahun",
+		"Letakkan gambar 10 tahun lalu bersebelahan gambar sekarang.",
+		""
+	],
+	"c172": [
+		"Main Gelung Tisu Tandas",
+		"Pastikan gelung tisu tandas kekal di udara dengan kaki, seperti bola sepak.",
+		""
+	],
+	"c173": [
+		"Planking",
+		"Baring kaku seperti papan di tempat paling gila di rumah anda.",
+		""
+	],
+	"c174": [
+		"Cabaran Bisikan",
+		"Pakai fon kepala dengan muzik kuat dan teka apa yang dikatakan seseorang kepada anda.",
+		""
+	],
+	"c175": [
+		"Mentos & Kola",
+		"Jatuhkan Mentos ke dalam sebotol kola.",
+		""
+	],
+	"c176": [
+		"Sesi Foto Hantu",
+		"Buat sesi foto dengan kain di atas kepala dan memakai cermin mata hitam.",
+		""
+	],
+	"c177": [
+		"Lantai Ialah Lava",
+		"Jerit \"lantai ialah lava!\" dan semua orang mesti turun dari lantai.",
+		""
+	],
+	"c178": [
+		"Gula-gula Paling Masam",
+		"Makan gula-gula paling masam yang anda boleh jumpa.",
+		""
+	],
+	"c179": [
+		"Tamparan Tortilla",
+		"Main batu-gunting-kertas dengan mulut penuh air. Yang kalah ditampar dengan tortilla.",
+		""
+	],
+	"c180": [
+		"Muka Itik",
+		"Ambil swafoto muka itik yang keterlaluan seperti zaman dulu.",
+		""
+	],
+	"c181": [
+		"Donat pada Tali",
+		"Makan donat yang tergantung pada tali, tanpa menggunakan tangan.",
+		""
+	],
+	"c182": [
+		"Menangkap Epal",
+		"Ambil epal dari dalam besen air tanpa menggunakan tangan.",
+		""
+	],
+	"c183": [
+		"Otak Beku",
+		"Makan aiskrim secepat yang anda boleh.",
+		""
+	],
+	"c184": [
+		"Rolet Telur",
+		"Bergilir-gilir memecahkan telur di kepala. Satu telur adalah mentah.",
+		""
+	],
+	"c185": [
+		"Pai di Muka",
+		"Tolak sepinggan krim putar ke muka kawan.",
+		""
+	],
+	"c186": [
+		"Apa dalam Kotak?",
+		"Rasa dengan mata tertutup apa yang ada dalam kotak dan teka apa itu.",
+		""
+	],
+	"c187": [
+		"Perang Belon Air",
+		"Adakan perang belon air.",
+		""
+	],
+	"c188": [
+		"Lumba Karung",
+		"Adakan perlumbaan karung.",
+		""
+	],
+	"c189": [
+		"Kerusi Muzik",
+		"Main kerusi muzik.",
+		""
+	],
+	"c190": [
+		"Limbo",
+		"Sejauh mana anda boleh merendah di bawah kayu?",
+		""
+	],
+	"c191": [
+		"Sorok-sorok",
+		"Main sorok-sorok.",
+		""
+	],
+	"c192": [
+		"Perang Bola Salji",
+		"Adakan perang bola salji.",
+		""
+	],
+	"c193": [
+		"Terjun Bola Meriam",
+		"Terjun gaya bola meriam.",
+		"Hanya di air yang dalam."
+	],
+	"c194": [
+		"Gelongsor Air",
+		"Meluncur menuruni gelongsor air.",
+		""
+	],
+	"c195": [
+		"Bermalam",
+		"Adakan acara bermalam.",
+		""
+	],
+	"c196": [
+		"Lompat Lopak",
+		"Lompat ke dalam lopak.",
+		""
+	],
+	"c197": [
+		"Jaga Belon Terapung",
+		"Pastikan belon kekal di udara tanpa menyentuh tanah.",
+		""
+	],
+	"c198": [
+		"Terjun Air Sejuk",
+		"Terjun ke dalam air sejuk.",
+		"Jangan seorang diri, dan hanya di tempat yang dibenarkan berenang."
+	],
+	"c199": [
+		"Roller Coaster",
+		"Naik roller coaster.",
+		""
+	],
+	"c200": [
+		"Trampolin",
+		"Melompat di atas trampolin.",
+		""
+	],
+	"c201": [
+		"Tertimbus dalam Pasir",
+		"Biar diri anda ditimbus dalam pasir.",
+		"Pastikan kepala anda bebas."
+	],
+	"c202": [
+		"Tendang Bola Tinggi",
+		"Berapa kali anda boleh mengekalkan bola di udara?",
+		""
+	],
+	"c203": [
+		"Rambut Pagi",
+		"Ambil swafoto rambut anda sebaik sahaja bangun tidur.",
+		""
+	],
+	"c204": [
+		"Muka Pantyhose",
+		"Sarungkan sepasang pantyhose di kepala dan ambil swafoto.",
+		""
+	],
+	"c205": [
+		"Rambut Belon",
+		"Gosok belon pada rambut anda dan ambil gambar.",
+		""
+	],
+	"c206": [
+		"Rambut Palsu",
+		"Pakai rambut palsu.",
+		""
+	],
+	"c207": [
+		"Topi Paling Gila",
+		"Pakai topi paling gila.",
+		""
+	],
+	"c208": [
+		"Bunyi Paling Pelik",
+		"Buat bunyi paling pelik yang anda boleh.",
+		""
+	],
+	"c209": [
+		"Juling",
+		"Ambil swafoto sambil menjulingkan mata.",
+		""
+	],
+	"c210": [
+		"Topi Renang",
+		"Pakai topi renang dan ambil swafoto.",
+		""
+	],
+	"c211": [
+		"Cermin Mata Hitam Dalam Rumah",
+		"Pakai cermin mata hitam di dalam rumah.",
+		""
+	],
+	"c212": [
+		"Mata Bergoyang",
+		"Lekatkan mata bergoyang pada sesuatu.",
+		""
+	],
+	"c213": [
+		"Gula-gula Palsu",
+		"Beri seseorang gula-gula yang sebenarnya diam-diam sesuatu yang lain.",
+		""
+	],
+	"c214": [
+		"Garam dalam Bekas Gula",
+		"Diam-diam tukar gula dengan garam.",
+		""
+	],
+	"c215": [
+		"Buih Pencukur",
+		"Letakkan buih pencukur pada tangan seseorang yang sedang tidur dan geletek hidungnya.",
+		""
+	],
+	"c216": [
+		"Ketulan Ais",
+		"Diam-diam jatuhkan seketul ais ke dalam baju seseorang.",
+		""
+	],
+	"c217": [
+		"Halimunan",
+		"Berlakon seolah-olah seseorang tidak kelihatan.",
+		""
+	],
+	"c218": [
+		"Nama Salah",
+		"Terus panggil seseorang dengan nama yang salah.",
+		""
+	],
+	"c219": [
+		"Buat Dia Percaya",
+		"Buat seseorang percaya sesuatu yang tidak benar.",
+		""
+	],
+	"c220": [
+		"Serangga Palsu",
+		"Takutkan seseorang dengan serangga palsu.",
+		""
+	],
+	"c221": [
+		"Jatuh Palsu",
+		"Berlakon menjatuhkan sesuatu yang mahal.",
+		""
+	],
+	"c222": [
+		"Pistol Air",
+		"Sembur seseorang dengan pistol air.",
+		""
+	],
+	"c223": [
+		"Kusyen Kentut",
+		"Bunyikan kusyen kentut.",
+		""
+	],
+	"c224": [
+		"Apa Tu Gebu?",
+		"Angkat selimut, jatuhkan dan sembunyi. Apa yang dibuat anjing atau kucing anda?",
+		""
+	],
+	"c225": [
+		"Tiru Haiwan Anda",
+		"Tiru haiwan peliharaan anda.",
+		""
+	],
+	"c226": [
+		"Sorok-sorok dengan Haiwan Anda",
+		"Bersembunyi dan biar haiwan peliharaan anda mencari anda.",
+		""
+	],
+	"c227": [
+		"Waktu Makan",
+		"Rakam haiwan peliharaan anda apabila ia diberi makan.",
+		""
+	],
+	"c228": [
+		"Cermin",
+		"Biar haiwan peliharaan anda melihat dalam cermin.",
+		""
+	],
+	"c229": [
+		"Gelembung Terbesar",
+		"Tiup gelembung gula-gula getah yang paling besar.",
+		""
+	],
+	"c230": [
+		"Bola Pingpong dalam Cawan",
+		"Lantunkan bola pingpong ke dalam cawan.",
+		""
+	],
+	"c231": [
+		"Hula Hoop",
+		"Berapa lama anda boleh memutar gelung hula?",
+		""
+	],
+	"c232": [
+		"Orang Salji",
+		"Bina seorang orang salji.",
+		""
+	],
+	"c233": [
+		"Tangkap Syiling dengan Siku",
+		"Letakkan syiling pada siku anda dan tangkap.",
+		""
+	],
+	"c234": [
+		"Siul Jari",
+		"Bersiul dengan jari.",
+		""
+	],
+	"c235": [
+		"Silap Mata",
+		"Tunjukkan satu silap mata.",
+		""
+	],
+	"c236": [
+		"Lastik Batu",
+		"Lastik batu melepasi permukaan air.",
+		""
+	],
+	"c237": [
+		"Lompat Tali",
+		"Berapa kali anda boleh melompat tali?",
+		""
+	],
+	"c238": [
+		"Bunyi Lidah",
+		"Petikkan lidah sekuat yang anda boleh.",
+		""
+	],
+	"c239": [
+		"Teka Bunyi",
+		"Seseorang membuat bunyi, anda meneka apa itu.",
+		""
+	],
+	"c240": [
+		"Lukis di Belakang",
+		"Lukis sesuatu di belakang seseorang dan biar dia meneka apa itu.",
+		""
+	],
+	"c241": [
+		"Saya Nampak",
+		"Main \"saya nampak dengan mata kecil saya\".",
+		""
+	],
+	"c242": [
+		"Teka Harga",
+		"Teka berapa harga sesuatu.",
+		""
+	],
+	"c243": [
+		"Siapa Ini?",
+		"Rasa dengan mata tertutup muka siapa ini.",
+		""
+	],
+	"c244": [
+		"Matahari Terbenam",
+		"Ambil gambar matahari terbenam yang paling cantik.",
+		""
+	],
+	"c245": [
+		"Pelangi",
+		"Ambil gambar pelangi.",
+		""
+	],
+	"c246": [
+		"Salji",
+		"Ambil gambar salji yang paling cantik.",
+		""
+	],
+	"c247": [
+		"Langit Berbintang",
+		"Ambil gambar bintang-bintang.",
+		""
+	],
+	"c248": [
+		"Kilat",
+		"Ambil gambar kilat.",
+		"Hanya dari dalam rumah."
+	],
+	"c249": [
+		"Kabus",
+		"Ambil gambar kabus yang paling cantik.",
+		""
+	],
+	"c250": [
+		"Pantulan",
+		"Ambil gambar pantulan dalam lopak.",
+		""
+	],
+	"c251": [
+		"Bunga Tercantik",
+		"Ambil gambar bunga yang paling cantik.",
+		""
+	],
+	"c252": [
+		"Burung",
+		"Ambil gambar seekor burung.",
+		""
+	],
+	"c253": [
+		"Matahari Terbit",
+		"Ambil gambar matahari terbit.",
+		""
+	],
+	"c254": [
+		"Embun Beku",
+		"Ambil gambar embun beku yang paling cantik.",
+		""
+	],
+	"c255": [
+		"Bayang-bayang",
+		"Ambil gambar bayang-bayang anda.",
+		""
+	],
+	"c256": [
+		"Bunga Api",
+		"Ambil gambar bunga api.",
+		""
+	],
+	"c257": [
+		"Waktu Malam",
+		"Ambil gambar bandar pada waktu malam.",
+		""
+	],
+	"c258": [
+		"Laut",
+		"Ambil gambar laut.",
+		""
+	],
+	"c259": [
+		"Musim Luruh",
+		"Ambil gambar musim luruh yang paling cantik.",
+		""
+	],
+	"c260": [
+		"Puji",
+		"Berikan seseorang pujian.",
+		""
+	],
+	"c261": [
+		"Pelukan",
+		"Peluk seseorang, tanpa sebab.",
+		""
+	],
+	"c262": [
+		"Bunga",
+		"Berikan seseorang sekuntum bunga.",
+		""
+	],
+	"c263": [
+		"Masak untuk Seseorang",
+		"Masak untuk seseorang.",
+		""
+	],
+	"c264": [
+		"Telefon Sahaja",
+		"Telefon seseorang, tanpa sebab.",
+		""
+	],
+	"c265": [
+		"Bantu Seseorang",
+		"Bantu seseorang, tanpa sebab.",
+		""
+	],
+	"c266": [
+		"Kongsi",
+		"Kongsi sesuatu yang sedap dengan seseorang.",
+		""
+	],
+	"c267": [
+		"Buat Dia Ketawa",
+		"Buat seseorang ketawa.",
+		""
+	],
+	"c268": [
+		"Cuma Ucap Terima Kasih",
+		"Ucap terima kasih kepada seseorang, tanpa sebab.",
+		""
+	],
+	"c269": [
+		"Berpiknik",
+		"Pergi berpiknik.",
+		""
+	],
+	"c270": [
+		"Malam Permainan",
+		"Adakan malam permainan.",
+		""
+	],
+	"c271": [
+		"Malam Filem",
+		"Adakan malam filem.",
+		""
+	],
+	"c272": [
+		"Maaf",
+		"Minta maaf kepada seseorang.",
+		""
+	],
+	"c273": [
+		"Apa Khabar?",
+		"Tanya seseorang bagaimana keadaannya yang sebenar.",
+		""
+	],
+	"c274": [
+		"Saya Sayang Awak",
+		"Katakan \"saya sayang awak\" kepada seseorang, tanpa sebab.",
+		""
+	],
+	"d001": [
+		"Pertandingan Renung",
+		"Pandang mata seseorang terus selama 30 saat tanpa ketawa. Siapa ketawa, dia kalah.",
+		""
+	],
+	"d002": [
+		"Kekal Selamba",
+		"Kekal serius selama 30 saat tanpa ketawa.",
+		""
+	],
+	"d003": [
+		"Renungan Marah",
+		"Beri seseorang renungan yang benar-benar marah tanpa ketawa.",
+		""
+	],
+	"d004": [
+		"Mata Anak Anjing",
+		"Beri seseorang pandangan yang benar-benar sedih tanpa ketawa.",
+		""
+	],
+	"d005": [
+		"Tiru Emoji",
+		"Anda berdua mendapat emoji yang sama dan menirunya.",
+		""
+	],
+	"d006": [
+		"Gerak Tari Paling Gila",
+		"Tunjukkan gerak tari paling gila anda dalam 10 saat.",
+		""
+	],
+	"d007": [
+		"Teka Haiwan",
+		"Lakonkan seekor haiwan tanpa suara. Siapa paling jelas, dia menang.",
+		""
+	],
+	"d008": [
+		"Gitar Udara",
+		"Main gitar udara seperti bintang rok. Siapa main paling hebat, dia menang.",
+		""
+	],
+	"d009": [
+		"Nyanyi Balik",
+		"Yang pertama menyanyikan sebahagian lagu. Yang seorang lagi menyanyikannya semula.",
+		""
+	],
+	"d010": [
+		"Batu, Kertas, Gunting",
+		"Pilih batu, kertas atau gunting dan tunjukkan. Siapa menang, dia menang duel.",
+		""
+	],
+	"d011": [
+		"Hanya Ya atau Tidak",
+		"Selama seminit anda hanya boleh berkata \"ya\" atau \"tidak\" sementara seseorang bertanya soalan.",
+		""
+	],
+	"d012": [
+		"Teka Perkataan",
+		"Yang pertama menggigit pen di antara giginya dan menyebut satu perkataan mudah. Yang seorang lagi meneka perkataan itu.",
+		""
+	],
+	"d014": [
+		"Ketawa Paling Gila",
+		"Lepaskan ketawa paling gila anda. Ketawa paling gila menang.",
+		""
+	],
+	"d015": [
+		"Suara Paling Lucu",
+		"Sebut \"Saya lapar\" dengan suara paling lucu anda.",
+		""
+	],
+	"d016": [
+		"Lawak Terbaik",
+		"Ceritakan lawak paling kelakar anda. Yang paling kelakar menang.",
+		""
+	],
+	"d017": [
+		"Alasan Terbaik",
+		"Anda lewat. Cipta alasan paling gila.",
+		""
+	],
+	"d018": [
+		"Beatbox",
+		"Buat beatbox selama 10 saat. Siapa beatbox paling bagus, dia menang.",
+		""
+	],
+	"d019": [
+		"Kasut Terbaik dan Terburuk",
+		"Ambil satu gambar kasut anda yang paling cantik dan paling hodoh bersebelahan: cantik di kiri, hodoh di kanan.",
+		""
+	],
+	"d020": [
+		"Stoking Paling Gila",
+		"Ambil gambar sepasang stoking paling pelik anda, di kaki anda.",
+		""
+	],
+	"d022": [
+		"Pakaian Paling Hodoh",
+		"Pakai pakaian paling hodoh anda dan ambil swafoto.",
+		""
+	],
+	"d025": [
+		"Rambut Gila Seminit",
+		"Buat gaya rambut paling gila anda dalam 1 minit dan ambil swafoto.",
+		"Jangan gunting: hanya tangan, air atau sikat."
+	]
+}

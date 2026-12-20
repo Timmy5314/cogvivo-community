@@ -1,6 +1,6 @@
 # Translations
 
-Cogvivo is available in **24 languages**. Every text in the app is here, so you can check it or translate it into your own language.
+Cogvivo is available in **31 languages**. Every text in the app is here, so you can check it or translate it into your own language.
 
 **[▶ Play Cogvivo in your language](https://cogvivo.com)**
 
@@ -30,6 +30,13 @@ Cogvivo is available in **24 languages**. Every text in the app is here, so you 
 | Română (Romanian) | [100%](app/ro.json) | [100%](challenges/ro.json) | [cogvivo.com/ro](https://cogvivo.com/ro) |
 | Ελληνικά (Greek) | [100%](app/el.json) | [100%](challenges/el.json) | [cogvivo.com/el](https://cogvivo.com/el) |
 | Magyar (Hungarian) | [100%](app/hu.json) | [100%](challenges/hu.json) | [cogvivo.com/hu](https://cogvivo.com/hu) |
+| Dansk (Danish) | [100%](app/da.json) | [100%](challenges/da.json) | [cogvivo.com/da](https://cogvivo.com/da) |
+| Norsk bokmål (Norwegian (Bokmål)) | [100%](app/nb.json) | [100%](challenges/nb.json) | [cogvivo.com/nb](https://cogvivo.com/nb) |
+| Suomi (Finnish) | [100%](app/fi.json) | [100%](challenges/fi.json) | [cogvivo.com/fi](https://cogvivo.com/fi) |
+| Bahasa Melayu (Malay) | [100%](app/ms.json) | [100%](challenges/ms.json) | [cogvivo.com/ms](https://cogvivo.com/ms) |
+| বাংলা (Bengali) | [100%](app/bn.json) | [100%](challenges/bn.json) | [cogvivo.com/bn](https://cogvivo.com/bn) |
+| فارسی (Persian) | [100%](app/fa.json) | [100%](challenges/fa.json) | [cogvivo.com/fa](https://cogvivo.com/fa) |
+| עברית (Hebrew) | [100%](app/he.json) | [100%](challenges/he.json) | [cogvivo.com/he](https://cogvivo.com/he) |
 
 Most texts were translated with help from software. **Native speakers make them better.** Spotted a sentence that sounds odd? That is the best first contribution there is.
 

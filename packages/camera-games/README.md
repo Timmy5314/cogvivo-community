@@ -55,7 +55,7 @@ A game scores with `this.score(t, x, y)`, which records the time of the point. I
 | `src/tracker.ts`, `src/detector.ts` | camera, model, and reading the face |
 | `src/microphone.ts` | shout detection for voice games |
 | `src/registry.ts` | every game by id: `createGame(id, seed, W, H)` |
-| `src/texts.ts` | English names, rules and texts (the app translates them into 24 languages) |
+| `src/texts.ts` | English names, rules and texts (the app translates them into 30+ languages) |
 | `playground/` | the playground app (Svelte) |
 | `test/` | tests that play every game from start to finish |
 

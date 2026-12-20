@@ -1,0 +1,1113 @@
+{
+	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c002": [
+		"Citron-pokerface",
+		"Bid i en citronbåd, og hold ansigtet roligt i 10 sekunder. Én grimasse, og du har tabt.",
+		""
+	],
+	"c004": [
+		"Emoji-ansigter",
+		"Kopiér disse fem emojis kun med dit ansigt, to sekunder hver: 😱 🤨 😴 🤢 😍",
+		""
+	],
+	"c007": [
+		"Slowmotion",
+		"Gør noget helt almindeligt, som at rede dit hår eller hælde et glas op, i ekstrem slowmotion i 20 sekunder, ansigtet med.",
+		""
+	],
+	"c008": [
+		"Gæt sætningen",
+		"Én siger en sætning uden lyd. Du gætter, hvad vedkommende sagde.",
+		""
+	],
+	"c010": [
+		"Spol tilbage",
+		"Film noget baglæns, som at tage jakken af, og afspil det omvendt, så det ser næsten normalt ud. Jo mere ægte, jo bedre.",
+		""
+	],
+	"c014": [
+		"Sokkedukke-historie",
+		"Lav sokkedukker, og fortæl en historie med dem.",
+		""
+	],
+	"c016": [
+		"Hvad tænker dit kæledyr?",
+		"Film dit kæledyr, din bamse eller din potteplante, og indtal 20 sekunder af, hvad der foregår i dens hoved.",
+		""
+	],
+	"c018": [
+		"Live sportskommentator",
+		"Kommentér live som en sportskommentator, mens en anden gør noget helt almindeligt.",
+		""
+	],
+	"c027": [
+		"Ting med ansigt",
+		"Tag et foto af en ting, der ser ud, som om den har et ansigt.",
+		""
+	],
+	"c028": [
+		"Hold månen",
+		"Tag et foto, hvor du holder månen mellem to fingre.",
+		""
+	],
+	"c029": [
+		"Gæt, hvad det er",
+		"Fotografér noget derhjemme så tæt på, at ingen kan se, hvad det er, og lad seerne gætte.",
+		""
+	],
+	"c033": [
+		"Stop motion",
+		"Brug mindst 30 fotos til at lave en stop motion-film, hvor tingene på dit bord vågner til live af sig selv.",
+		""
+	],
+	"c039": [
+		"Gæt filmen",
+		"Spil en film frem med kropssprog. Seerne gætter, hvilken film det er.",
+		""
+	],
+	"c046": [
+		"Grimmeste selfie",
+		"Send din grimmeste selfie til en, du kender.",
+		""
+	],
+	"c047": [
+		"Syng en sang",
+		"Syng en sang.",
+		""
+	],
+	"c049": [
+		"En andens outfit",
+		"Tag en outfit på, som tilhører en anden.",
+		""
+	],
+	"c050": [
+		"Gæt, hvem jeg er",
+		"Efterlign tre personer, du kender, for eksempel hvordan de griner eller taler, og lad dem gætte, hvem der er hvem.",
+		"Vær sjov, ikke ond."
+	],
+	"c051": [
+		"Vink til en fremmed",
+		"Vink til en fremmed, og se, om vedkommende vinker tilbage.",
+		""
+	],
+	"c061": [
+		"Sød lille seddel",
+		"Skriv en sød lille seddel til en.",
+		""
+	],
+	"c062": [
+		"Tak-besked",
+		"Send en besked til en for at sige tak. Ét tryk deler den på WhatsApp.",
+		""
+	],
+	"c063": [
+		"Længe siden sidst",
+		"Send en besked til en, du ikke har snakket med længe. Ét tryk deler den på WhatsApp.",
+		""
+	],
+	"c064": [
+		"Hemmelig husholdningsopgave",
+		"Gør i al hemmelighed en opgave derhjemme, som en anden normalt tager sig af, og film reaktionen, når vedkommende opdager det.",
+		""
+	],
+	"c077": [
+		"Ske på næsen",
+		"Hæng en ske på spidsen af din næse. Hvor mange sekunder bliver den hængende?",
+		""
+	],
+	"c080": [
+		"Flaskeflip",
+		"Flip en plastikflaske med lidt vand i, så den lander oprejst. Hvor mange i træk kan du lande?",
+		""
+	],
+	"c094": [
+		"Spejl mig",
+		"I 30 sekunder kopierer du alt, hvad personen overfor gør, som et spejl, mens vedkommende gør det sværere og sværere.",
+		""
+	],
+	"c098": [
+		"Dans, som om ingen ser det",
+		"Dans, som om ingen ser det.",
+		""
+	],
+	"c099": [
+		"Dans med venner",
+		"Lav en dans sammen med dine venner.",
+		""
+	],
+	"c101": [
+		"Sjoveste selfie",
+		"Tag den sjoveste selfie, du kan.",
+		""
+	],
+	"c102": [
+		"Kendis-imitation",
+		"Lav en imitation af en berømt person.",
+		""
+	],
+	"c103": [
+		"Barndomsfoto",
+		"Del et foto af dig selv som barn.",
+		""
+	],
+	"c104": [
+		"Dobbelthage",
+		"Tag en selfie med den største dobbelthage, du kan lave.",
+		""
+	],
+	"c105": [
+		"Næsebors-selfie",
+		"Tag en selfie nedefra, lige op i dine næsebor.",
+		""
+	],
+	"c106": [
+		"Ansigt på ruden",
+		"Pres dit ansigt fladt mod en rude, og lad en tage et foto fra den anden side.",
+		""
+	],
+	"c107": [
+		"Tape-ansigt",
+		"Sæt et stykke tape over din næse og dine kinder, og tag en selfie.",
+		""
+	],
+	"c108": [
+		"Fingerskæg",
+		"Tegn et overskæg på din finger, og hold den under næsen.",
+		""
+	],
+	"c109": [
+		"Flødeskumsskæg",
+		"Sprøjt flødeskum på din hage som et skæg, og tag en selfie.",
+		""
+	],
+	"c110": [
+		"Fjollet familieselfie",
+		"Tag en selfie med din familie, hvor alle laver en fjollet grimasse.",
+		""
+	],
+	"c111": [
+		"Pinligt foto",
+		"Vis dit mest pinlige foto fra fortiden.",
+		""
+	],
+	"c112": [
+		"Genskab dit babyfoto",
+		"Genskab et babyfoto af dig selv så nøjagtigt som muligt.",
+		""
+	],
+	"c113": [
+		"Kæledyrsfoto",
+		"Tag det sjoveste foto af dit kæledyr.",
+		""
+	],
+	"c114": [
+		"Mærkelig sovestilling",
+		"Fotografér dit kæledyr i dets mærkeligste sovestilling.",
+		""
+	],
+	"c115": [
+		"Selfie med dit kæledyr",
+		"Tag en selfie sammen med dit kæledyr.",
+		""
+	],
+	"c116": [
+		"Velkommen hjem",
+		"Film dit kæledyr, når du kommer hjem.",
+		""
+	],
+	"c117": [
+		"Kæledyrskunst",
+		"Vis det trick, dit kæledyr kan.",
+		""
+	],
+	"c118": [
+		"Nyt legetøj",
+		"Giv dit kæledyr nyt legetøj, og film, hvad det gør.",
+		""
+	],
+	"c119": [
+		"Skræm nogen",
+		"Gem dig, og skræm en ven eller en, du bor sammen med. Ikke når vedkommende er på trappen.",
+		""
+	],
+	"c120": [
+		"Mestertyv",
+		"Tag i al hemmelighed noget fra en ven uden at vedkommende opdager det, og giv det tilbage.",
+		""
+	],
+	"c121": [
+		"Falsk tatovering",
+		"Tegn en falsk tatovering, og få en til at tro, at den er ægte.",
+		""
+	],
+	"c122": [
+		"Hvorfor?",
+		"Svar på alt, en anden siger, med “hvorfor?”, og film det.",
+		""
+	],
+	"c123": [
+		"Falsk fødselsdag",
+		"Når du spiser ude, så fortæl restauranten, at det er en fødselsdag, selvom det ikke er det.",
+		""
+	],
+	"c124": [
+		"Knust skærm",
+		"Sæt et foto af en knust skærm som baggrund på telefonen hos en derhjemme.",
+		""
+	],
+	"c125": [
+		"Seddel på ryggen",
+		"Sæt i al hemmelighed en sjov seddel på en vens ryg. Hvor længe går vedkommende rundt med den?",
+		""
+	],
+	"c126": [
+		"Ødelagt mus",
+		"Sæt en seddel under en andens computermus, så den holder op med at virke.",
+		""
+	],
+	"c127": [
+		"Billedramme",
+		"Sæt et foto af dig selv i en billedramme derhjemme, og vent, til nogen opdager det.",
+		""
+	],
+	"c128": [
+		"Papegøje",
+		"I ét minut gentager du alt, hvad din bror, søster eller ven siger.",
+		""
+	],
+	"c129": [
+		"Gæt sangen",
+		"Lav lipsync til en del af en velkendt sang uden lyd. Seerne gætter, hvilken sang det er.",
+		""
+	],
+	"c130": [
+		"Blind smagstest",
+		"Smag med lukkede øjne på det, en anden giver dig, og gæt, hvad det er.",
+		"Sig først til, hvis du er allergisk over for noget."
+	],
+	"c131": [
+		"Hvem er jeg?",
+		"Sæt en seddel med et berømt navn på din pande, og stil spørgsmål for at gætte, hvem du er.",
+		""
+	],
+	"c132": [
+		"Hurtig tegning",
+		"Tegn noget på 10 sekunder. Seerne gætter, hvad det er.",
+		""
+	],
+	"c133": [
+		"Makeover af en ven",
+		"Lad en ven lave din makeup.",
+		""
+	],
+	"c134": [
+		"Mund fuld af vand",
+		"Hold en tår vand i munden, mens en fortæller vittigheder. Spytter du det ud, er du ude.",
+		""
+	],
+	"c135": [
+		"Tungen ud",
+		"Læs en sætning højt med tungen stikkende ud.",
+		""
+	],
+	"c136": [
+		"Skøreste latter",
+		"Slip din skøreste latter løs.",
+		""
+	],
+	"c137": [
+		"Madansigt",
+		"Lav et ansigt af maden på din tallerken.",
+		""
+	],
+	"c138": [
+		"Skør frisure",
+		"Lad en anden style dit hår i den skøreste frisure.",
+		""
+	],
+	"c139": [
+		"Livret",
+		"Del et foto af din livret.",
+		""
+	],
+	"c140": [
+		"Morgendrik",
+		"Del et foto af din morgendrik.",
+		""
+	],
+	"c141": [
+		"Mad, du hader",
+		"Del et foto af noget, du ikke kan lide at spise.",
+		""
+	],
+	"c142": [
+		"Billig lækker mad",
+		"Tag et foto af billig, men lækker mad.",
+		""
+	],
+	"c143": [
+		"Bedste naturfoto",
+		"Tag dit smukkeste naturfoto.",
+		""
+	],
+	"c144": [
+		"Bedste regnfoto",
+		"Tag det bedste foto af regnen.",
+		""
+	],
+	"c145": [
+		"Bedste skyfoto",
+		"Tag det smukkeste foto af skyerne.",
+		""
+	],
+	"c146": [
+		"Sjovt fund på gaden",
+		"Tag et foto af noget sjovt, du ser på gaden.",
+		""
+	],
+	"c147": [
+		"Mærkeligste mad",
+		"Fotografér din mærkeligste mad.",
+		""
+	],
+	"c148": [
+		"Yndlingsslik",
+		"Tag et foto af dit yndlingsslik.",
+		""
+	],
+	"c149": [
+		"Forældrenes grimmeste tøj",
+		"Tag et foto af dine forældres grimmeste tøj.",
+		""
+	],
+	"c150": [
+		"Halloween-kostume",
+		"Vis dit bedste Halloween-kostume.",
+		""
+	],
+	"c151": [
+		"Festkostume",
+		"Vis dit bedste festkostume.",
+		""
+	],
+	"c152": [
+		"Ulige par",
+		"Tag to forskellige sko eller sokker på.",
+		""
+	],
+	"c153": [
+		"Fang slikket",
+		"Kast et stykke slik op i luften, og grib det med munden.",
+		"Brug et lille, blødt slik."
+	],
+	"c154": [
+		"Papirkugle-skud",
+		"Kast en papirkugle i skraldespanden fra den anden side af rummet.",
+		""
+	],
+	"c155": [
+		"Sjoveste foto",
+		"Del dit sjoveste foto.",
+		""
+	],
+	"c156": [
+		"Slanglektion",
+		"Lær din far, mor, morfar eller mormor et slangord.",
+		""
+	],
+	"c157": [
+		"Gave bare sådan",
+		"Køb en lille gave til en, bare sådan.",
+		""
+	],
+	"c158": [
+		"Emoji-besked",
+		"Send dine forældre en besked kun med emojis.",
+		""
+	],
+	"c159": [
+		"Morgenmad på sengen",
+		"Lav morgenmad på sengen til en derhjemme.",
+		""
+	],
+	"c160": [
+		"Tag godter med",
+		"Tag godter med til alle på arbejdet eller i skolen.",
+		""
+	],
+	"c161": [
+		"Hold en fest",
+		"Hold en fest.",
+		""
+	],
+	"c162": [
+		"Giv en omgang",
+		"Giv dine venner en omgang.",
+		""
+	],
+	"c163": [
+		"Fortæl en vittighed",
+		"Fortæl en vittighed.",
+		""
+	],
+	"c164": [
+		"Pudekamp",
+		"Tag en pudekamp med din bror, søster eller ven.",
+		""
+	],
+	"c165": [
+		"Dans med dine forældre",
+		"Lav en dans sammen med din far eller mor.",
+		""
+	],
+	"c166": [
+		"Isspandsudfordringen",
+		"Hæld en spand isvand over hovedet.",
+		""
+	],
+	"c167": [
+		"Mannequin-udfordringen",
+		"Frys midt i en bevægelse sammen med dine venner, mens kameraet går forbi.",
+		""
+	],
+	"c168": [
+		"Harlem Shake",
+		"Først danser én, og så går pludselig alle amok.",
+		""
+	],
+	"c169": [
+		"Flaskekapsel-udfordringen",
+		"Spark proppen af en flaske uden at vælte flasken.",
+		""
+	],
+	"c170": [
+		"Skift af tøj",
+		"Lyset slukkes, lyset tændes, og du og en anden har hinandens tøj på.",
+		""
+	],
+	"c171": [
+		"10-års-udfordringen",
+		"Sæt et foto fra for 10 år siden ved siden af et foto fra nu.",
+		""
+	],
+	"c172": [
+		"Toiletrulle-jonglering",
+		"Hold en toiletrulle oppe med foden, ligesom en fodbold.",
+		""
+	],
+	"c173": [
+		"Planking",
+		"Læg dig stiv som en planke på det skøreste sted derhjemme.",
+		""
+	],
+	"c174": [
+		"Hviske-udfordringen",
+		"Sæt høretelefoner på med høj musik, og gæt, hvad en siger til dig.",
+		""
+	],
+	"c175": [
+		"Mentos og cola",
+		"Slip Mentos ned i en flaske cola.",
+		""
+	],
+	"c176": [
+		"Spøgelses-fotoshoot",
+		"Lav et fotoshoot med et lagen over hovedet og solbriller på.",
+		""
+	],
+	"c177": [
+		"Gulvet er lava",
+		"Råb “gulvet er lava!”, og alle skal op fra gulvet.",
+		""
+	],
+	"c178": [
+		"Suleste slik",
+		"Spis det suleste slik, du kan finde.",
+		""
+	],
+	"c179": [
+		"Tortilla-lussing",
+		"Spil sten, saks, papir med munden fuld af vand. Taberen får en lussing med en tortilla.",
+		""
+	],
+	"c180": [
+		"Andemund",
+		"Tag den overdrevne andemunds-selfie fra gamle dage.",
+		""
+	],
+	"c181": [
+		"Donut i snor",
+		"Spis en donut, der hænger i en snor, uden at bruge hænderne.",
+		""
+	],
+	"c182": [
+		"Æblebob",
+		"Fang et æble i et kar med vand uden at bruge hænderne.",
+		""
+	],
+	"c183": [
+		"Hjernefrys",
+		"Spis en is så hurtigt, du kan.",
+		""
+	],
+	"c184": [
+		"Æggeroulette",
+		"Skiftes til at smadre et æg på hovedet. Ét æg er råt.",
+		""
+	],
+	"c185": [
+		"Tærte i ansigtet",
+		"Skub en tallerken med flødeskum i en vens ansigt.",
+		""
+	],
+	"c186": [
+		"Hvad er der i kassen?",
+		"Mærk med lukkede øjne, hvad der er i kassen, og gæt, hvad det er.",
+		""
+	],
+	"c187": [
+		"Vandballonkamp",
+		"Tag en vandballonkamp.",
+		""
+	],
+	"c188": [
+		"Sækkeløb",
+		"Løb sækkeløb.",
+		""
+	],
+	"c189": [
+		"Stoledans",
+		"Leg stoledans.",
+		""
+	],
+	"c190": [
+		"Limbo",
+		"Hvor langt ned kan du komme under stokken?",
+		""
+	],
+	"c191": [
+		"Gemmeleg",
+		"Leg gemmeleg.",
+		""
+	],
+	"c192": [
+		"Snebolde-kamp",
+		"Tag en snebold-kamp.",
+		""
+	],
+	"c193": [
+		"Kanonkugle",
+		"Hop en kanonkugle.",
+		"Kun i dybt vand."
+	],
+	"c194": [
+		"Vandrutsjebane",
+		"Tag en tur ned ad en vandrutsjebane.",
+		""
+	],
+	"c195": [
+		"Overnatning",
+		"Hold en overnatningsfest.",
+		""
+	],
+	"c196": [
+		"Pytspring",
+		"Hop i en vandpyt.",
+		""
+	],
+	"c197": [
+		"Hold ballonen oppe",
+		"Hold en ballon i luften uden at lade den røre gulvet.",
+		""
+	],
+	"c198": [
+		"Vinterbadning",
+		"Hop i koldt vand.",
+		"Aldrig alene, og kun hvor det er tilladt at bade."
+	],
+	"c199": [
+		"Rutsjebane",
+		"Tag en tur i en rutsjebane.",
+		""
+	],
+	"c200": [
+		"Trampolin",
+		"Hop på en trampolin.",
+		""
+	],
+	"c201": [
+		"Begravet i sandet",
+		"Lad dig begrave i sandet.",
+		"Hold hovedet frit."
+	],
+	"c202": [
+		"Jonglering med bold",
+		"Hvor mange gange kan du holde en bold oppe?",
+		""
+	],
+	"c203": [
+		"Morgenhår",
+		"Tag en selfie af dit hår, så snart du vågner.",
+		""
+	],
+	"c204": [
+		"Strømpebukse-ansigt",
+		"Træk en strømpebukse over hovedet, og tag en selfie.",
+		""
+	],
+	"c205": [
+		"Ballon-hår",
+		"Gnid en ballon mod dit hår, og tag et foto.",
+		""
+	],
+	"c206": [
+		"Paryk",
+		"Tag en paryk på.",
+		""
+	],
+	"c207": [
+		"Skøreste hat",
+		"Tag den skøreste hat på.",
+		""
+	],
+	"c208": [
+		"Mærkeligste lyd",
+		"Lav den mærkeligste lyd, du kan.",
+		""
+	],
+	"c209": [
+		"Skeløjet",
+		"Tag en selfie, mens du skeler.",
+		""
+	],
+	"c210": [
+		"Badehætte",
+		"Tag en badehætte på, og tag en selfie.",
+		""
+	],
+	"c211": [
+		"Solbriller indendørs",
+		"Bær solbriller indendørs.",
+		""
+	],
+	"c212": [
+		"Vrikkeøjne",
+		"Sæt vrikkeøjne på noget.",
+		""
+	],
+	"c213": [
+		"Falsk slik",
+		"Giv en et slik, der i hemmelighed er noget helt andet.",
+		""
+	],
+	"c214": [
+		"Salt i sukkerskålen",
+		"Byt i hemmelighed sukkeret ud med salt.",
+		""
+	],
+	"c215": [
+		"Barberskum",
+		"Put barberskum i hånden på en, der sover, og kildr vedkommende på næsen.",
+		""
+	],
+	"c216": [
+		"Isterning",
+		"Slip i hemmelighed en isterning ned i en andens trøje.",
+		""
+	],
+	"c217": [
+		"Usynlig",
+		"Lad, som om en er usynlig.",
+		""
+	],
+	"c218": [
+		"Forkert navn",
+		"Bliv ved med at kalde en ved det forkerte navn.",
+		""
+	],
+	"c219": [
+		"Få dem til at tro det",
+		"Få en til at tro på noget, der ikke er sandt.",
+		""
+	],
+	"c220": [
+		"Falsk insekt",
+		"Skræm en med et falsk insekt.",
+		""
+	],
+	"c221": [
+		"Falsk tab",
+		"Lad, som om du taber noget dyrt.",
+		""
+	],
+	"c222": [
+		"Vandpistol",
+		"Sprøjt en med en vandpistol.",
+		""
+	],
+	"c223": [
+		"Prutteprop",
+		"Sæt en prutteprop i gang.",
+		""
+	],
+	"c224": [
+		"Hvad pokker",
+		"Hold et tæppe op, slip det og gem dig. Hvad gør din hund eller kat?",
+		""
+	],
+	"c225": [
+		"Kopiér dit kæledyr",
+		"Kopiér dit kæledyr.",
+		""
+	],
+	"c226": [
+		"Gemmeleg med dit kæledyr",
+		"Gem dig, og lad dit kæledyr finde dig.",
+		""
+	],
+	"c227": [
+		"Spisetid",
+		"Film dit kæledyr, når det får sin mad.",
+		""
+	],
+	"c228": [
+		"Spejl",
+		"Lad dit kæledyr kigge sig i spejlet.",
+		""
+	],
+	"c229": [
+		"Største boble",
+		"Blæs den største tyggegummiboble, du kan.",
+		""
+	],
+	"c230": [
+		"Bordtennisbold i et krus",
+		"Hop en bordtennisbold ned i et krus.",
+		""
+	],
+	"c231": [
+		"Hulahop",
+		"Hvor længe kan du holde en hulahopring i gang?",
+		""
+	],
+	"c232": [
+		"Snemand",
+		"Byg en snemand.",
+		""
+	],
+	"c233": [
+		"Mønt på albuen",
+		"Læg en mønt på din albue, og grib den.",
+		""
+	],
+	"c234": [
+		"Fingerfløjt",
+		"Fløjt med fingrene.",
+		""
+	],
+	"c235": [
+		"Tryllekunst",
+		"Vis et tryllekunststykke.",
+		""
+	],
+	"c236": [
+		"Smut en sten",
+		"Smut en sten over vandet.",
+		""
+	],
+	"c237": [
+		"Sjipning",
+		"Hvor mange hop kan du lave med et sjippetov?",
+		""
+	],
+	"c238": [
+		"Tungeklik",
+		"Klik med tungen så højt, du kan.",
+		""
+	],
+	"c239": [
+		"Gæt lyden",
+		"En laver en lyd, og du gætter, hvad det er.",
+		""
+	],
+	"c240": [
+		"Tegning på ryggen",
+		"Tegn noget på en andens ryg, og lad vedkommende gætte, hvad det er.",
+		""
+	],
+	"c241": [
+		"Jeg ser noget",
+		"Leg “jeg ser noget, som du ikke ser”.",
+		""
+	],
+	"c242": [
+		"Gæt prisen",
+		"Gæt, hvad noget koster.",
+		""
+	],
+	"c243": [
+		"Hvem er det?",
+		"Mærk med lukkede øjne, hvis ansigt det er.",
+		""
+	],
+	"c244": [
+		"Solnedgang",
+		"Tag det smukkeste foto af en solnedgang.",
+		""
+	],
+	"c245": [
+		"Regnbue",
+		"Tag et foto af en regnbue.",
+		""
+	],
+	"c246": [
+		"Sne",
+		"Tag det smukkeste snefoto.",
+		""
+	],
+	"c247": [
+		"Stjernehimmel",
+		"Tag et foto af stjernerne.",
+		""
+	],
+	"c248": [
+		"Lyn",
+		"Tag et foto af et lyn.",
+		"Kun indefra."
+	],
+	"c249": [
+		"Tåge",
+		"Tag det smukkeste tågefoto.",
+		""
+	],
+	"c250": [
+		"Spejling",
+		"Tag et foto af en spejling i en vandpyt.",
+		""
+	],
+	"c251": [
+		"Smukkeste blomst",
+		"Tag et foto af den smukkeste blomst.",
+		""
+	],
+	"c252": [
+		"Fugl",
+		"Tag et foto af en fugl.",
+		""
+	],
+	"c253": [
+		"Solopgang",
+		"Tag et foto af solopgangen.",
+		""
+	],
+	"c254": [
+		"Rimfrost",
+		"Tag det smukkeste foto af rimfrost.",
+		""
+	],
+	"c255": [
+		"Skygge",
+		"Tag et foto af din skygge.",
+		""
+	],
+	"c256": [
+		"Fyrværkeri",
+		"Tag et foto af fyrværkeri.",
+		""
+	],
+	"c257": [
+		"Om natten",
+		"Tag et foto af byen om natten.",
+		""
+	],
+	"c258": [
+		"Havet",
+		"Tag et foto af havet.",
+		""
+	],
+	"c259": [
+		"Efterår",
+		"Tag det smukkeste efterårsfoto.",
+		""
+	],
+	"c260": [
+		"Kompliment",
+		"Giv en et kompliment.",
+		""
+	],
+	"c261": [
+		"Kram",
+		"Giv en et kram, bare sådan.",
+		""
+	],
+	"c262": [
+		"Blomst",
+		"Giv en en blomst.",
+		""
+	],
+	"c263": [
+		"Lav mad til en",
+		"Lav mad til en.",
+		""
+	],
+	"c264": [
+		"Bare ring",
+		"Ring til en, bare sådan.",
+		""
+	],
+	"c265": [
+		"Hjælp en",
+		"Hjælp en, bare sådan.",
+		""
+	],
+	"c266": [
+		"Del",
+		"Del noget lækkert med en.",
+		""
+	],
+	"c267": [
+		"Få dem til at le",
+		"Få en til at grine.",
+		""
+	],
+	"c268": [
+		"Bare sig tak",
+		"Sig tak til en, bare sådan.",
+		""
+	],
+	"c269": [
+		"Skovtur",
+		"Tag på skovtur.",
+		""
+	],
+	"c270": [
+		"Spilaften",
+		"Hold en spilaften.",
+		""
+	],
+	"c271": [
+		"Filmaften",
+		"Hold en filmaften.",
+		""
+	],
+	"c272": [
+		"Undskyld",
+		"Sig undskyld til en.",
+		""
+	],
+	"c273": [
+		"Hvordan har du det?",
+		"Spørg en, hvordan vedkommende egentlig har det.",
+		""
+	],
+	"c274": [
+		"Jeg elsker dig",
+		"Sig “jeg elsker dig” til en, bare sådan.",
+		""
+	],
+	"d001": [
+		"Stirrekonkurrence",
+		"Se en lige i øjnene i 30 sekunder uden at grine. Den, der griner, taber.",
+		""
+	],
+	"d002": [
+		"Hold ansigtet",
+		"Vær alvorlig i 30 sekunder uden at grine.",
+		""
+	],
+	"d003": [
+		"Sur stirren",
+		"Giv en et rigtig surt blik uden at grine.",
+		""
+	],
+	"d004": [
+		"Hundeøjne",
+		"Giv en et rigtig trist blik uden at grine.",
+		""
+	],
+	"d005": [
+		"Kopiér emojien",
+		"I får begge den samme emoji og kopierer den.",
+		""
+	],
+	"d006": [
+		"Skøreste dansetrin",
+		"Vis dit skøreste dansetrin på 10 sekunder.",
+		""
+	],
+	"d007": [
+		"Gæt dyret",
+		"Spil et dyr frem uden lyd. Den, der er tydeligst, vinder.",
+		""
+	],
+	"d008": [
+		"Luftguitar",
+		"Spil luftguitar som en rockstjerne. Den, der spiller bedst, vinder.",
+		""
+	],
+	"d009": [
+		"Syng det tilbage",
+		"Den, der går først, synger en del af en sang. Den anden synger den tilbage.",
+		""
+	],
+	"d010": [
+		"Sten, saks, papir",
+		"Træk sten, saks eller papir, og vis det. Den, der vinder, vinder duellen.",
+		""
+	],
+	"d011": [
+		"Kun ja eller nej",
+		"I ét minut må du kun sige “ja” eller “nej”, mens en stiller dig spørgsmål.",
+		""
+	],
+	"d012": [
+		"Gæt ordet",
+		"Den, der går først, holder en kuglepen mellem tænderne og siger et nemt ord. Den anden gætter ordet.",
+		""
+	],
+	"d014": [
+		"Skøreste latter",
+		"Slip din skøreste latter løs. Den skøreste latter vinder.",
+		""
+	],
+	"d015": [
+		"Fjollet stemme",
+		"Sig “jeg er sulten” med din fjolletste stemme.",
+		""
+	],
+	"d016": [
+		"Bedste vittighed",
+		"Fortæl din sjoveste vittighed. Den sjoveste vinder.",
+		""
+	],
+	"d017": [
+		"Bedste undskyldning",
+		"Du kommer for sent. Find på den skøreste undskyldning.",
+		""
+	],
+	"d018": [
+		"Beatbox",
+		"Beatbox i 10 sekunder. Den, der beatboxer bedst, vinder.",
+		""
+	],
+	"d019": [
+		"Bedste og værste sko",
+		"Tag ét foto af dine pæneste og dine grimmeste sko side om side: pæne til venstre, grimme til højre.",
+		""
+	],
+	"d020": [
+		"Skøreste sokker",
+		"Tag et foto af dit mærkeligste par sokker, på dine fødder.",
+		""
+	],
+	"d022": [
+		"Grimmeste stykke tøj",
+		"Tag dit grimmeste stykke tøj på, og tag en selfie.",
+		""
+	],
+	"d025": [
+		"Skørt hår på ét minut",
+		"Lav din skøreste frisure på 1 minut, og tag en selfie.",
+		"Ingen klipning: kun dine hænder, vand eller en kam."
+	]
+}

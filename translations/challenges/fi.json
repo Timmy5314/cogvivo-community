@@ -1,0 +1,1113 @@
+{
+	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c002": [
+		"Sitruunapokerinaama",
+		"Pure palaa sitruunaa ja pidä naama peruslukemilla 10 sekuntia. Yksikin irvistys ja olet hävinnyt.",
+		""
+	],
+	"c004": [
+		"Emojinaamat",
+		"Jäljittele näitä viittä emojia pelkillä kasvoillasi, kaksi sekuntia kutakin: 😱 🤨 😴 🤢 😍",
+		""
+	],
+	"c007": [
+		"Hidastus",
+		"Tee jotain aivan tavallista, kuten kampaa hiuksesi tai kaada lasillinen, äärimmäisen hitaasti 20 sekunnin ajan, ilmeet mukaan lukien.",
+		""
+	],
+	"c008": [
+		"Arvaa lause",
+		"Joku sanoo lauseen ilman ääntä. Sinä arvaat, mitä hän sanoi.",
+		""
+	],
+	"c010": [
+		"Takaisinkelaus",
+		"Kuvaa jotain takaperin, vaikka takin riisumista, ja toista se käänteisenä niin, että se näyttää melkein normaalilta. Mitä aidompi, sen parempi.",
+		""
+	],
+	"c014": [
+		"Sukkanukketarina",
+		"Tee sukkanukkeja ja kerro niiden avulla tarina.",
+		""
+	],
+	"c016": [
+		"Mitä lemmikkisi ajattelee?",
+		"Kuvaa lemmikkiäsi, pehmolelua tai huonekasvia ja puhu 20 sekunnin ajan sen pään sisällä liikkuvat ajatukset.",
+		""
+	],
+	"c018": [
+		"Suora urheiluselostus",
+		"Selosta suorana urheilutapahtumaa, kun joku tekee jotain arkista.",
+		""
+	],
+	"c027": [
+		"Esine, jolla on kasvot",
+		"Ota kuva esineestä, jolla näyttää olevan kasvot.",
+		""
+	],
+	"c028": [
+		"Pidä kuuta",
+		"Ota kuva, jossa pidät kuuta kahden sormen välissä.",
+		""
+	],
+	"c029": [
+		"Arvaa, mikä se on",
+		"Ota kotona jostain niin läheltä kuva, ettei kukaan tunnista, mikä se on, ja anna katsojien arvata.",
+		""
+	],
+	"c033": [
+		"Pysäytysanimaatio",
+		"Tee vähintään 30 kuvasta pysäytysanimaatio, jossa pöydälläsi olevat tavarat heräävät itsestään eloon.",
+		""
+	],
+	"c039": [
+		"Arvaa elokuva",
+		"Näytä elokuva elehtimällä. Katsojat arvaavat, mikä elokuva se on.",
+		""
+	],
+	"c046": [
+		"Rumin selfie",
+		"Lähetä rumin selfiesi jollekulle tutulle.",
+		""
+	],
+	"c047": [
+		"Laula laulu",
+		"Laula laulu.",
+		""
+	],
+	"c049": [
+		"Jonkun toisen asu",
+		"Pue päällesi asu, joka kuuluu jollekulle toiselle.",
+		""
+	],
+	"c050": [
+		"Arvaa, kuka olen",
+		"Matki kolmea tuntemaasi ihmistä, vaikka sitä, miten he nauravat tai puhuvat, ja anna heidän arvata, kuka on kuka.",
+		"Pidä se ystävällisenä, älä ilkeänä."
+	],
+	"c051": [
+		"Vilkuta tuntemattomalle",
+		"Vilkuta tuntemattomalle ja katso, vilkuttaako hän takaisin.",
+		""
+	],
+	"c061": [
+		"Suloinen lappu",
+		"Kirjoita jollekulle suloinen lappu.",
+		""
+	],
+	"c062": [
+		"Kiitosviesti",
+		"Lähetä jollekulle viesti ja kiitä häntä. Yksi napautus jakaa sen WhatsAppissa.",
+		""
+	],
+	"c063": [
+		"Pitkästä aikaa",
+		"Lähetä viesti jollekulle, jonka kanssa et ole puhunut pitkään aikaan. Yksi napautus jakaa sen WhatsAppissa.",
+		""
+	],
+	"c064": [
+		"Salainen kotityö",
+		"Tee salaa kotityö, jonka joku toinen kotona yleensä tekee, ja kuvaa hänen reaktionsa, kun hän huomaa sen.",
+		""
+	],
+	"c077": [
+		"Lusikka nenässä",
+		"Ripusta lusikka nenänpäähäsi. Kuinka monta sekuntia se pysyy siinä?",
+		""
+	],
+	"c080": [
+		"Pullonheitto",
+		"Heitä muovipulloa, jossa on vähän vettä, niin että se laskeutuu pystyyn. Kuinka monta peräkkäin onnistut laskemaan?",
+		""
+	],
+	"c094": [
+		"Ole peilini",
+		"Jäljittele 30 sekunnin ajan kaikkea, mitä edessäsi oleva tekee, kuin peili, kun hän tekee siitä koko ajan vaikeampaa.",
+		""
+	],
+	"c098": [
+		"Tanssi kuin kukaan ei katsoisi",
+		"Tanssi kuin kukaan ei katsoisi.",
+		""
+	],
+	"c099": [
+		"Tanssi kavereiden kanssa",
+		"Tanssi kavereidesi kanssa.",
+		""
+	],
+	"c101": [
+		"Hauskin selfie",
+		"Ota hauskin selfie, jonka pystyt ottamaan.",
+		""
+	],
+	"c102": [
+		"Julkkismatkinta",
+		"Matki jotain tunnettua ihmistä.",
+		""
+	],
+	"c103": [
+		"Lapsuuskuva",
+		"Jaa kuva itsestäsi lapsena.",
+		""
+	],
+	"c104": [
+		"Kaksoisleuka",
+		"Ota selfie mahdollisimman isolla kaksoisleualla.",
+		""
+	],
+	"c105": [
+		"Sieraimiselfie",
+		"Ota selfie alhaalta, suoraan sieraimiisi.",
+		""
+	],
+	"c106": [
+		"Naama ikkunaan",
+		"Paina kasvosi litteäksi ikkunaa vasten ja pyydä jotakuta ottamaan kuva toiselta puolelta.",
+		""
+	],
+	"c107": [
+		"Teippinaama",
+		"Liimaa teippiä nenällesi ja poskillesi ja ota selfie.",
+		""
+	],
+	"c108": [
+		"Sormiviikset",
+		"Piirrä sormeesi viikset ja pidä sitä nenäsi alla.",
+		""
+	],
+	"c109": [
+		"Kermavaahtopartaa",
+		"Ruiskuta kermavaahtoa leualle kuin parta ja ota selfie.",
+		""
+	],
+	"c110": [
+		"Hassu perheselfie",
+		"Ota perheesi kanssa selfie, jossa kaikki vetävät hassun naaman.",
+		""
+	],
+	"c111": [
+		"Nolo kuva",
+		"Näytä nolein kuvasi menneisyydestä.",
+		""
+	],
+	"c112": [
+		"Tee vauvakuvasi uudelleen",
+		"Tee uusiksi vauvakuvasi mahdollisimman tarkasti.",
+		""
+	],
+	"c113": [
+		"Lemmikkikuva",
+		"Ota lemmikistäsi hauskin kuva.",
+		""
+	],
+	"c114": [
+		"Outo nukkuma-asento",
+		"Ota kuva lemmikistäsi sen oudoimmassa nukkuma-asennossa.",
+		""
+	],
+	"c115": [
+		"Selfie lemmikin kanssa",
+		"Ota selfie yhdessä lemmikkisi kanssa.",
+		""
+	],
+	"c116": [
+		"Tervetuloa kotiin",
+		"Kuvaa lemmikkiäsi, kun tulet kotiin.",
+		""
+	],
+	"c117": [
+		"Lemmikin temppu",
+		"Näytä temppu, jonka lemmikkisi osaa.",
+		""
+	],
+	"c118": [
+		"Uusi lelu",
+		"Anna lemmikillesi uusi lelu ja kuvaa, mitä se tekee.",
+		""
+	],
+	"c119": [
+		"Pelästytä joku",
+		"Piiloudu ja pelästytä kaveri tai kämppis. Ei kuitenkaan silloin, kun hän on portaissa.",
+		""
+	],
+	"c120": [
+		"Mestarivaras",
+		"Ota salaa jotain kaverilta niin, ettei hän huomaa, ja anna se sitten takaisin.",
+		""
+	],
+	"c121": [
+		"Feikkitatuointi",
+		"Piirrä feikkitatuointi ja saa joku uskomaan, että se on oikea.",
+		""
+	],
+	"c122": [
+		"Miksi?",
+		"Vastaa kaikkeen, mitä joku sanoo, ”miksi?” ja kuvaa se.",
+		""
+	],
+	"c123": [
+		"Feikkisyntymäpäivä",
+		"Kun syöt ulkona, kerro ravintolalle, että jollakulla on syntymäpäivä, vaikka ei ole.",
+		""
+	],
+	"c124": [
+		"Rikkinäinen näyttö",
+		"Aseta kuva rikkinäisestä näytöstä taustakuvaksi jonkun kotona olevan puhelimeen.",
+		""
+	],
+	"c125": [
+		"Lappu selässä",
+		"Liimaa salaa hauska lappu kaverin selkään. Kuinka kauan hän kävelee sen kanssa?",
+		""
+	],
+	"c126": [
+		"Rikkinäinen hiiri",
+		"Liimaa lappu jonkun tietokoneen hiiren alle, niin että se lakkaa toimimasta.",
+		""
+	],
+	"c127": [
+		"Valokuvakehys",
+		"Laita kuva itsestäsi kehyksiin kotona ja odota, kunnes joku huomaa sen.",
+		""
+	],
+	"c128": [
+		"Papukaija",
+		"Toista minuutin ajan kaikki, mitä veljesi, siskosi tai kaverisi sanoo.",
+		""
+	],
+	"c129": [
+		"Arvaa biisi",
+		"Huulisynkkaa pätkä tunnettua biisiä ilman ääntä. Katsojat arvaavat, mikä biisi se on.",
+		""
+	],
+	"c130": [
+		"Sokkomaistelu",
+		"Maista silmät kiinni, mitä joku antaa sinulle, ja arvaa, mitä se on.",
+		"Kerro ensin, jos olet allerginen jollekin."
+	],
+	"c131": [
+		"Kuka minä olen?",
+		"Laita otsaasi lappu, jossa on tunnettu nimi, ja kysy kysymyksiä arvataksesi, kuka olet.",
+		""
+	],
+	"c132": [
+		"Pikapiirros",
+		"Piirrä jotain 10 sekunnissa. Katsojat arvaavat, mikä se on.",
+		""
+	],
+	"c133": [
+		"Kaverin laittama ehostus",
+		"Anna kaverin meikata sinut.",
+		""
+	],
+	"c134": [
+		"Suu täynnä vettä",
+		"Pidä kulauksellinen vettä suussasi, kun joku kertoo vitsejä. Jos suihkautat sen ulos, olet pudonnut.",
+		""
+	],
+	"c135": [
+		"Kieli ulos",
+		"Lue lause ääneen kieli ulkona.",
+		""
+	],
+	"c136": [
+		"Hullunkurisin nauru",
+		"Päästä ilmoille hullunkurisin naurusi.",
+		""
+	],
+	"c137": [
+		"Ruokanaama",
+		"Tee lautasesi ruoista naama.",
+		""
+	],
+	"c138": [
+		"Hullu kampaus",
+		"Anna jonkun laittaa hiuksesi hullunkurisimpaan tyyliin.",
+		""
+	],
+	"c139": [
+		"Lempiruoka",
+		"Jaa kuva lempiruoastasi.",
+		""
+	],
+	"c140": [
+		"Aamujuoma",
+		"Jaa kuva aamujuomastasi.",
+		""
+	],
+	"c141": [
+		"Ruoka, jota vihaat",
+		"Jaa kuva jostain, mitä et pidä syödä.",
+		""
+	],
+	"c142": [
+		"Halpa ja herkullinen",
+		"Ota kuva halvasta mutta herkullisesta ruoasta.",
+		""
+	],
+	"c143": [
+		"Paras luontokuva",
+		"Ota kaunein luontokuvasi.",
+		""
+	],
+	"c144": [
+		"Paras sadekuva",
+		"Ota paras kuva sateesta.",
+		""
+	],
+	"c145": [
+		"Paras pilvikuva",
+		"Ota kaunein kuva pilvistä.",
+		""
+	],
+	"c146": [
+		"Hauska katulöytö",
+		"Ota kuva jostain hauskasta, minkä näet kadulla.",
+		""
+	],
+	"c147": [
+		"Outoin ruoka",
+		"Ota kuva outoimmasta ruoastasi.",
+		""
+	],
+	"c148": [
+		"Lempinamu",
+		"Ota kuva lempinamustasi.",
+		""
+	],
+	"c149": [
+		"Vanhempien rumimmat vaatteet",
+		"Ota kuva vanhempiesi rumimmista vaatteista.",
+		""
+	],
+	"c150": [
+		"Halloween-asu",
+		"Näytä paras halloween-asusi.",
+		""
+	],
+	"c151": [
+		"Juhla-asu",
+		"Näytä paras juhla-asusi.",
+		""
+	],
+	"c152": [
+		"Eri parit",
+		"Pue jalkaasi kaksi eri kenkää tai sukkaa.",
+		""
+	],
+	"c153": [
+		"Nappaa nami",
+		"Heitä namia ilmaan ja nappaa se suullasi.",
+		"Käytä pientä, pehmeää namia."
+	],
+	"c154": [
+		"Paperipallon heitto",
+		"Heitä paperipallo roskakoriin huoneen toiselta puolelta.",
+		""
+	],
+	"c155": [
+		"Hauskin kuva",
+		"Jaa hauskin kuvasi.",
+		""
+	],
+	"c156": [
+		"Slangitunti",
+		"Opeta isällesi, äidillesi, ukillesi tai mummollesi slangisana.",
+		""
+	],
+	"c157": [
+		"Lahja ihan vain",
+		"Osta jollekulle pieni lahja ihan vain siksi.",
+		""
+	],
+	"c158": [
+		"Emojiviesti",
+		"Lähetä vanhemmillesi viesti, jossa on pelkkiä emojeita.",
+		""
+	],
+	"c159": [
+		"Aamiainen sänkyyn",
+		"Tee jollekulle kotona aamiainen sänkyyn.",
+		""
+	],
+	"c160": [
+		"Tuo herkkuja",
+		"Tuo herkkuja kaikille töihin tai kouluun.",
+		""
+	],
+	"c161": [
+		"Pidä bileet",
+		"Pidä bileet.",
+		""
+	],
+	"c162": [
+		"Tarjoa kierros",
+		"Tarjoa kavereillesi kierros juomia.",
+		""
+	],
+	"c163": [
+		"Kerro vitsi",
+		"Kerro vitsi.",
+		""
+	],
+	"c164": [
+		"Tyynysota",
+		"Käy tyynysotaa veljesi, siskosi tai kaverisi kanssa.",
+		""
+	],
+	"c165": [
+		"Tanssi vanhempiesi kanssa",
+		"Tanssi yhdessä isäsi tai äitisi kanssa.",
+		""
+	],
+	"c166": [
+		"Jäävesihaaste",
+		"Kaada ämpärillinen jäävettä päällesi.",
+		""
+	],
+	"c167": [
+		"Mannekiinihaaste",
+		"Jähmety kavereidesi kanssa kesken liikkeen, kun kamera kävelee ohi.",
+		""
+	],
+	"c168": [
+		"Harlem Shake",
+		"Ensin yksi tanssii, sitten yhtäkkiä kaikki villiintyvät.",
+		""
+	],
+	"c169": [
+		"Korkkihaaste",
+		"Potkaise korkki irti pullosta kaatamatta pulloa.",
+		""
+	],
+	"c170": [
+		"Käännä kytkintä",
+		"Valot pois, valot päälle, ja sinulla ja jollakulla toisella on yllä toistenne vaatteet.",
+		""
+	],
+	"c171": [
+		"10 vuoden haaste",
+		"Laita kuva 10 vuoden takaa vierekkäin nykyisen kuvan kanssa.",
+		""
+	],
+	"c172": [
+		"Vessapaperirullakeppi",
+		"Pidä vessapaperirulla ilmassa jalallasi, aivan kuin jalkapalloa.",
+		""
+	],
+	"c173": [
+		"Lankutus",
+		"Asetu jäykkänä kuin lankku hullunkurisimpaan paikkaan kotonasi.",
+		""
+	],
+	"c174": [
+		"Kuiskaushaaste",
+		"Pue kuulokkeet, joissa soi kova musiikki, ja arvaa, mitä joku sanoo sinulle.",
+		""
+	],
+	"c175": [
+		"Mentos ja kola",
+		"Pudota Mentoksia kolapulloon.",
+		""
+	],
+	"c176": [
+		"Aavekuvaus",
+		"Pidä kuvaus lakana päässäsi ja aurinkolasit päällä.",
+		""
+	],
+	"c177": [
+		"Lattia on laavaa",
+		"Huuda ”lattia on laavaa!” ja kaikkien pitää nousta pois lattialta.",
+		""
+	],
+	"c178": [
+		"Hapanin nami",
+		"Syö hapanin nami, jonka löydät.",
+		""
+	],
+	"c179": [
+		"Tortillapläjäys",
+		"Pelaa kivi-paperi-sakset suu täynnä vettä. Häviäjä saa tortillalla poskeen.",
+		""
+	],
+	"c180": [
+		"Ankkasuu",
+		"Ota se överi ankkasuuselfie vanhoilta hyviltä ajoilta.",
+		""
+	],
+	"c181": [
+		"Donitsi narussa",
+		"Syö narusta roikkuva donitsi käyttämättä käsiäsi.",
+		""
+	],
+	"c182": [
+		"Omenanpyydystys",
+		"Nappaa omena vesiammeesta käyttämättä käsiäsi.",
+		""
+	],
+	"c183": [
+		"Jäätelöpäänsärky",
+		"Syö jäätelö niin nopeasti kuin pystyt.",
+		""
+	],
+	"c184": [
+		"Munaruletti",
+		"Rikkokaa vuorotellen muna päähänne. Yksi muna on raaka.",
+		""
+	],
+	"c185": [
+		"Kakku naamaan",
+		"Työnnä lautasellinen kermavaahtoa kaverin naamaan.",
+		""
+	],
+	"c186": [
+		"Mitä laatikossa on?",
+		"Tunnustele silmät kiinni, mitä laatikossa on, ja arvaa, mikä se on.",
+		""
+	],
+	"c187": [
+		"Vesipallosota",
+		"Käykää vesipallosotaa.",
+		""
+	],
+	"c188": [
+		"Säkkijuoksu",
+		"Juoskaa säkkijuoksu.",
+		""
+	],
+	"c189": [
+		"Tuolileikki",
+		"Leikkikää tuolileikkiä.",
+		""
+	],
+	"c190": [
+		"Limbo",
+		"Kuinka matalalle pääset kepin alta?",
+		""
+	],
+	"c191": [
+		"Piilosta",
+		"Leikkikää piilosta.",
+		""
+	],
+	"c192": [
+		"Lumisota",
+		"Käykää lumisotaa.",
+		""
+	],
+	"c193": [
+		"Pommi",
+		"Hyppää pommi veteen.",
+		"Vain syvässä vedessä."
+	],
+	"c194": [
+		"Vesiliukumäki",
+		"Laskeudu vesiliukumäkeä.",
+		""
+	],
+	"c195": [
+		"Yökyläily",
+		"Pidä yökylä.",
+		""
+	],
+	"c196": [
+		"Lätäkköhyppy",
+		"Hyppää lätäkköön.",
+		""
+	],
+	"c197": [
+		"Pidä ilmapallo ilmassa",
+		"Pidä ilmapallo ilmassa antamatta sen koskea maahan.",
+		""
+	],
+	"c198": [
+		"Avantouinti",
+		"Hyppää kylmään veteen.",
+		"Ei koskaan yksin, ja vain paikassa, jossa uiminen on sallittua."
+	],
+	"c199": [
+		"Vuoristorata",
+		"Mene vuoristorataan.",
+		""
+	],
+	"c200": [
+		"Trampoliini",
+		"Hyppää trampoliinilla.",
+		""
+	],
+	"c201": [
+		"Haudattuna hiekkaan",
+		"Anna itsesi haudata hiekkaan.",
+		"Pidä pää vapaana."
+	],
+	"c202": [
+		"Pallon pomputtelu",
+		"Kuinka monta kertaa pystyt pitämään pallon ilmassa?",
+		""
+	],
+	"c203": [
+		"Aamutukka",
+		"Ota selfie hiuksistasi heti herättyäsi.",
+		""
+	],
+	"c204": [
+		"Sukkahousunaama",
+		"Vedä sukkahousut päähäsi ja ota selfie.",
+		""
+	],
+	"c205": [
+		"Ilmapallotukka",
+		"Hankaa ilmapalloa hiuksiisi ja ota kuva.",
+		""
+	],
+	"c206": [
+		"Peruukki",
+		"Pue peruukki päähäsi.",
+		""
+	],
+	"c207": [
+		"Hullunkurisin hattu",
+		"Pue päähäsi hullunkurisin hattu.",
+		""
+	],
+	"c208": [
+		"Oudoin ääni",
+		"Päästä oudoin ääni, minkä pystyt.",
+		""
+	],
+	"c209": [
+		"Kierosilmäinen",
+		"Ota selfie kierosilmäisenä.",
+		""
+	],
+	"c210": [
+		"Uimalakki",
+		"Pue uimalakki päähäsi ja ota selfie.",
+		""
+	],
+	"c211": [
+		"Aurinkolasit sisällä",
+		"Pidä aurinkolaseja sisällä.",
+		""
+	],
+	"c212": [
+		"Heiluvat silmät",
+		"Liimaa heiluvat silmät johonkin.",
+		""
+	],
+	"c213": [
+		"Feikkinami",
+		"Anna jollekulle nami, joka onkin salaa jotain ihan muuta.",
+		""
+	],
+	"c214": [
+		"Suolaa sokerikulhoon",
+		"Vaihda salaa sokeri suolaan.",
+		""
+	],
+	"c215": [
+		"Parranajovaahto",
+		"Laita parranajovaahtoa nukkuvan kädelle ja kutita hänen nenäänsä.",
+		""
+	],
+	"c216": [
+		"Jääpala",
+		"Pudota salaa jääpala jonkun paidan sisään.",
+		""
+	],
+	"c217": [
+		"Näkymätön",
+		"Esitä, että joku on näkymätön.",
+		""
+	],
+	"c218": [
+		"Väärä nimi",
+		"Kutsu jotakuta koko ajan väärällä nimellä.",
+		""
+	],
+	"c219": [
+		"Saa heidät uskomaan",
+		"Saa joku uskomaan jotain, mikä ei ole totta.",
+		""
+	],
+	"c220": [
+		"Feikkihyönteinen",
+		"Pelästytä joku feikkihyönteisellä.",
+		""
+	],
+	"c221": [
+		"Feikkiputoaminen",
+		"Esitä pudottavasi jotain kallista.",
+		""
+	],
+	"c222": [
+		"Vesipyssy",
+		"Ruiskuta jotakuta vesipyssyllä.",
+		""
+	],
+	"c223": [
+		"Pierutyyny",
+		"Laukaise pierutyyny.",
+		""
+	],
+	"c224": [
+		"Mitä ihmettä?",
+		"Pidä peitettä ylhäällä, pudota se ja piiloudu. Mitä koirasi tai kissasi tekee?",
+		""
+	],
+	"c225": [
+		"Matki lemmikkiäsi",
+		"Matki lemmikkiäsi.",
+		""
+	],
+	"c226": [
+		"Piilosta lemmikin kanssa",
+		"Piiloudu ja anna lemmikkisi löytää sinut.",
+		""
+	],
+	"c227": [
+		"Ruoka-aika",
+		"Kuvaa lemmikkiäsi, kun se saa ruokansa.",
+		""
+	],
+	"c228": [
+		"Peili",
+		"Anna lemmikkisi katsoa peiliin.",
+		""
+	],
+	"c229": [
+		"Suurin kupla",
+		"Puhalla suurin purkkakupla, minkä pystyt.",
+		""
+	],
+	"c230": [
+		"Pingispallo kuppiin",
+		"Pompauta pingispallo kuppiin.",
+		""
+	],
+	"c231": [
+		"Hulavanne",
+		"Kuinka kauan pystyt pyörittämään hulavannetta?",
+		""
+	],
+	"c232": [
+		"Lumiukko",
+		"Tee lumiukko.",
+		""
+	],
+	"c233": [
+		"Kolikko kyynärpäästä",
+		"Laita kolikko kyynärpäällesi ja nappaa se.",
+		""
+	],
+	"c234": [
+		"Sormivihellys",
+		"Vihellä sormilla.",
+		""
+	],
+	"c235": [
+		"Taikatemppu",
+		"Näytä taikatemppu.",
+		""
+	],
+	"c236": [
+		"Kivien heittäminen vedessä",
+		"Heitä kivi kimpoamaan veden pinnalla.",
+		""
+	],
+	"c237": [
+		"Hyppynaru",
+		"Kuinka monta hyppyä pystyt tekemään hyppynarulla?",
+		""
+	],
+	"c238": [
+		"Kielen napsautus",
+		"Napsauta kieltäsi niin kovaa kuin pystyt.",
+		""
+	],
+	"c239": [
+		"Arvaa ääni",
+		"Joku päästää äänen, sinä arvaat, mikä se on.",
+		""
+	],
+	"c240": [
+		"Piirros selkään",
+		"Piirrä jotain jonkun selkään ja anna hänen arvata, mikä se on.",
+		""
+	],
+	"c241": [
+		"Minä näen jotain",
+		"Leiki leikkiä ”minä näen jotain, mikä alkaa kirjaimella”.",
+		""
+	],
+	"c242": [
+		"Arvaa hinta",
+		"Arvaa, mitä jokin maksaa.",
+		""
+	],
+	"c243": [
+		"Kuka se on?",
+		"Tunnustele silmät kiinni, kenen kasvot ovat.",
+		""
+	],
+	"c244": [
+		"Auringonlasku",
+		"Ota kaunein kuva auringonlaskusta.",
+		""
+	],
+	"c245": [
+		"Sateenkaari",
+		"Ota kuva sateenkaaresta.",
+		""
+	],
+	"c246": [
+		"Lumi",
+		"Ota kaunein lumikuva.",
+		""
+	],
+	"c247": [
+		"Tähtitaivas",
+		"Ota kuva tähdistä.",
+		""
+	],
+	"c248": [
+		"Salama",
+		"Ota kuva salamasta.",
+		"Vain sisältä käsin."
+	],
+	"c249": [
+		"Sumu",
+		"Ota kaunein sumukuva.",
+		""
+	],
+	"c250": [
+		"Heijastus",
+		"Ota kuva heijastuksesta lätäkössä.",
+		""
+	],
+	"c251": [
+		"Kaunein kukka",
+		"Ota kuva kauneimmasta kukasta.",
+		""
+	],
+	"c252": [
+		"Lintu",
+		"Ota kuva linnusta.",
+		""
+	],
+	"c253": [
+		"Auringonnousu",
+		"Ota kuva auringonnoususta.",
+		""
+	],
+	"c254": [
+		"Halla",
+		"Ota kaunein kuva hallasta.",
+		""
+	],
+	"c255": [
+		"Varjo",
+		"Ota kuva varjostasi.",
+		""
+	],
+	"c256": [
+		"Ilotulitus",
+		"Ota kuva ilotulituksesta.",
+		""
+	],
+	"c257": [
+		"Yöllä",
+		"Ota kuva kaupungista yöllä.",
+		""
+	],
+	"c258": [
+		"Meri",
+		"Ota kuva merestä.",
+		""
+	],
+	"c259": [
+		"Syksy",
+		"Ota kaunein syyskuva.",
+		""
+	],
+	"c260": [
+		"Kohteliaisuus",
+		"Sano jollekulle kohteliaisuus.",
+		""
+	],
+	"c261": [
+		"Halaus",
+		"Halaa jotakuta ihan vain siksi.",
+		""
+	],
+	"c262": [
+		"Kukka",
+		"Anna jollekulle kukka.",
+		""
+	],
+	"c263": [
+		"Kokkaa jollekulle",
+		"Kokkaa jollekulle.",
+		""
+	],
+	"c264": [
+		"Soita vain",
+		"Soita jollekulle ihan vain siksi.",
+		""
+	],
+	"c265": [
+		"Auta jotakuta",
+		"Auta jotakuta ihan vain siksi.",
+		""
+	],
+	"c266": [
+		"Jaa",
+		"Jaa jotain hyvää jonkun kanssa.",
+		""
+	],
+	"c267": [
+		"Naurata",
+		"Naurata jotakuta.",
+		""
+	],
+	"c268": [
+		"Sano kiitos",
+		"Kiitä jotakuta ihan vain siksi.",
+		""
+	],
+	"c269": [
+		"Piknik",
+		"Pidä piknik.",
+		""
+	],
+	"c270": [
+		"Peli-ilta",
+		"Pidä peli-ilta.",
+		""
+	],
+	"c271": [
+		"Elokuvailta",
+		"Pidä elokuvailta.",
+		""
+	],
+	"c272": [
+		"Anteeksi",
+		"Pyydä jotakuta anteeksi.",
+		""
+	],
+	"c273": [
+		"Mitä kuuluu?",
+		"Kysy joltakulta, mitä hänelle oikeasti kuuluu.",
+		""
+	],
+	"c274": [
+		"Rakastan sinua",
+		"Sano jollekulle ”rakastan sinua” ihan vain siksi.",
+		""
+	],
+	"d001": [
+		"Tuijotuskilpailu",
+		"Katso jotakuta suoraan silmiin 30 sekuntia nauramatta. Se, joka nauraa, häviää.",
+		""
+	],
+	"d002": [
+		"Pidä naama peruslukemilla",
+		"Pysy vakavana 30 sekuntia nauramatta.",
+		""
+	],
+	"d003": [
+		"Vihainen katse",
+		"Katso jotakuta todella vihaisesti nauramatta.",
+		""
+	],
+	"d004": [
+		"Koiranpentusilmät",
+		"Katso jotakuta todella surullisesti nauramatta.",
+		""
+	],
+	"d005": [
+		"Jäljittele emojia",
+		"Saatte kumpikin saman emojin ja jäljittelette sitä.",
+		""
+	],
+	"d006": [
+		"Hullunkurisin tanssiliike",
+		"Näytä hullunkurisin tanssiliikkeesi 10 sekunnissa.",
+		""
+	],
+	"d007": [
+		"Arvaa eläin",
+		"Näytä eläin elehtimällä ilman ääntä. Selvin voittaa.",
+		""
+	],
+	"d008": [
+		"Ilmakitara",
+		"Soita ilmakitaraa kuin rokkitähti. Parhaiten soittava voittaa.",
+		""
+	],
+	"d009": [
+		"Laula takaisin",
+		"Se, joka aloittaa, laulaa pätkän laulusta. Toinen laulaa sen takaisin.",
+		""
+	],
+	"d010": [
+		"Kivi, paperi, sakset",
+		"Arvo kivi, paperi tai sakset ja näytä se. Se, joka voittaa, voittaa kaksintaistelun.",
+		""
+	],
+	"d011": [
+		"Vain kyllä tai ei",
+		"Minuutin ajan saat sanoa vain ”kyllä” tai ”ei”, kun joku kysyy sinulta kysymyksiä.",
+		""
+	],
+	"d012": [
+		"Arvaa sana",
+		"Se, joka aloittaa, pitää kynää hampaidensa välissä ja sanoo helpon sanan. Toinen arvaa sanan.",
+		""
+	],
+	"d014": [
+		"Hullunkurisin nauru",
+		"Päästä ilmoille hullunkurisin naurusi. Hullunkurisin nauru voittaa.",
+		""
+	],
+	"d015": [
+		"Hassuin ääni",
+		"Sano ”Minulla on nälkä” hassuimmalla äänelläsi.",
+		""
+	],
+	"d016": [
+		"Paras vitsi",
+		"Kerro hauskin vitsisi. Hauskin voittaa.",
+		""
+	],
+	"d017": [
+		"Paras tekosyy",
+		"Olet myöhässä. Keksi hullunkurisin tekosyy.",
+		""
+	],
+	"d018": [
+		"Beatbox",
+		"Beatboxaa 10 sekuntia. Parhaiten beatboxaava voittaa.",
+		""
+	],
+	"d019": [
+		"Parhaat ja pahimmat kengät",
+		"Ota yksi kuva kauneimmista ja rumimmista kengistäsi vierekkäin: kaunis vasemmalla, ruma oikealla.",
+		""
+	],
+	"d020": [
+		"Hullunkurisimmat sukat",
+		"Ota kuva oudoimmasta sukkaparistasi jalassasi.",
+		""
+	],
+	"d022": [
+		"Rumin vaatekappale",
+		"Pue päällesi rumin vaatekappaleesi ja ota selfie.",
+		""
+	],
+	"d025": [
+		"Hullu tukka minuutissa",
+		"Tee hullunkurisin kampauksesi 1 minuutissa ja ota selfie.",
+		"Ei saa leikata: vain kädet, vesi tai kampa."
+	]
+}
