@@ -196,7 +196,7 @@
 		""
 	],
 	"c116": [
-		"Bem-vindo em casa",
+		"Bem-vindo de volta",
 		"Filme seu pet quando você chega em casa.",
 		""
 	],
@@ -216,7 +216,7 @@
 		""
 	],
 	"c120": [
-		"Ladrão mestre",
+		"Mão leve",
 		"Pegue algo de um amigo escondido, sem ser percebido, e depois devolva.",
 		""
 	],
@@ -496,7 +496,7 @@
 		""
 	],
 	"c183": [
-		"Brain freeze",
+		"Cérebro congelado",
 		"Tome um sorvete o mais rápido que conseguir.",
 		""
 	],
@@ -511,7 +511,7 @@
 		""
 	],
 	"c186": [
-		"What's in the box?",
+		"O que tem na caixa?",
 		"Sinta de olhos fechados o que tem na caixa e adivinhe o que é.",
 		""
 	],
@@ -546,8 +546,8 @@
 		""
 	],
 	"c193": [
-		"Bomba",
-		"Pule na água de bomba.",
+		"Salto bomba",
+		"Dê um salto bomba na água.",
 		"Só em água funda."
 	],
 	"c197": [
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Bala falsa",
-		"Dê a alguém uma bala que, em segredo, é outra coisa.",
+		"Dê a alguém uma bala que, na verdade, é outra coisa.",
 		""
 	],
 	"c214": [
@@ -636,7 +636,7 @@
 		""
 	],
 	"c219": [
-		"Fazer acreditar",
+		"Faça alguém acreditar",
 		"Faça alguém acreditar em algo que não é verdade.",
 		""
 	],
@@ -842,7 +842,7 @@
 	],
 	"c261": [
 		"Abraço",
-		"Dê um abraço em alguém, só porque sim.",
+		"Dê um abraço em alguém, assim, do nada.",
 		""
 	],
 	"c262": [
@@ -857,7 +857,7 @@
 	],
 	"c265": [
 		"Ajude alguém",
-		"Ajude alguém, só porque sim.",
+		"Ajude alguém, assim, do nada.",
 		""
 	],
 	"c267": [
@@ -991,7 +991,7 @@
 		""
 	],
 	"c300": [
-		"Bala ou de verdade?",
+		"Bala ou comida de verdade?",
 		"Alguém coloca duas coisas na sua frente: uma é comida de verdade, a outra é bala de goma. Escolha uma e dê uma mordida.",
 		""
 	],
@@ -1066,8 +1066,8 @@
 		""
 	],
 	"c315": [
-		"Quem é mais provável…?",
-		"Em dois ou mais, façam perguntas como \"Quem é mais provável se perder?\" e apontem todos ao mesmo tempo para a pessoa.",
+		"Quem é mais provável de…?",
+		"Em dois ou mais, façam perguntas como \"Quem é mais provável de se perder?\" e apontem todos ao mesmo tempo para a pessoa.",
 		""
 	],
 	"c316": [
@@ -1227,17 +1227,17 @@
 	],
 	"d007": [
 		"Adivinhe o bicho",
-		"Imite um bicho sem som. Ganha quem for mais claro.",
+		"Imite um bicho sem fazer som. Ganha quem for mais fácil de adivinhar.",
 		""
 	],
 	"d008": [
-		"Guitarra no ar",
-		"Toque guitarra no ar como um astro do rock. Ganha quem tocar melhor.",
+		"Guitarra imaginária",
+		"Toque guitarra imaginária como um astro do rock. Ganha quem tocar melhor.",
 		""
 	],
 	"d009": [
-		"Cante de volta",
-		"Quem vai primeiro canta um trecho de uma música. O outro canta de volta.",
+		"Repita cantando",
+		"Quem começa canta um trecho de uma música. O outro repete cantando.",
 		""
 	],
 	"d010": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Adivinhe a palavra",
-		"Quem vai primeiro prende uma caneta entre os dentes e diz uma palavra fácil. O outro adivinha a palavra.",
+		"Quem começa prende uma caneta entre os dentes e diz uma palavra fácil. O outro adivinha a palavra.",
 		""
 	],
 	"d014": [

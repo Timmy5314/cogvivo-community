@@ -16,8 +16,8 @@
 		""
 	],
 	"c007": [
-		"Reluare lentă",
-		"Fă ceva cât se poate de obișnuit, ca pieptănatul sau turnarea unui pahar, în reluare extrem de lentă timp de 20 de secunde, inclusiv cu fața.",
+		"Cu încetinitorul",
+		"Fă ceva cât se poate de obișnuit, cum ar fi să te piepteni sau să torni un pahar, extrem de încet, ca într-un film cu încetinitorul, timp de 20 de secunde, inclusiv cu fața.",
 		""
 	],
 	"c008": [
@@ -27,7 +27,7 @@
 	],
 	"c010": [
 		"Invers",
-		"Filmează ceva invers, de exemplu cum îți scoți haina, și redă-l înapoi ca să arate aproape normal. Cu cât pare mai real, cu atât mai bine.",
+		"Filmează ceva invers, de exemplu cum îți scoți haina, și derulează-l de la coadă la cap ca să arate aproape normal. Cu cât pare mai real, cu atât mai bine.",
 		""
 	],
 	"c014": [
@@ -96,7 +96,7 @@
 		""
 	],
 	"c063": [
-		"Mult timp fără veste",
+		"N-am mai vorbit de mult",
 		"Trimite un mesaj cuiva cu care nu ai mai vorbit de mult timp. Cu o atingere îl partajezi pe WhatsApp.",
 		""
 	],
@@ -201,7 +201,7 @@
 		""
 	],
 	"c117": [
-		"Truc de animal",
+		"Trucul animalului tău",
 		"Arată ce truc știe animalul tău.",
 		""
 	],
@@ -371,8 +371,8 @@
 		"Folosește o bomboană mică și moale."
 	],
 	"c154": [
-		"Aruncă bila de hârtie",
-		"Aruncă o minge de hârtie în coș din partea cealaltă a camerei.",
+		"Ghemotoc la coș",
+		"Aruncă un ghemotoc de hârtie în coș din partea cealaltă a camerei.",
 		""
 	],
 	"c155": [
@@ -436,7 +436,7 @@
 		""
 	],
 	"c170": [
-		"Schimbă comutatorul",
+		"Flip the Switch",
 		"Lumina se stinge, lumina se aprinde, iar tu și altcineva purtați hainele celuilalt.",
 		""
 	],
@@ -467,7 +467,7 @@
 	],
 	"c177": [
 		"Podeaua e lavă",
-		"Strigă „podeaua e lavă!” și toți trebuie să urce de pe podea.",
+		"Strigă „podeaua e lavă!” și nimeni nu mai are voie să atingă podeaua.",
 		""
 	],
 	"c178": [
@@ -482,7 +482,7 @@
 	],
 	"c180": [
 		"Gură de rățușcă",
-		"Fă selfie-ul acela exagerat cu gură de rățușcă din vremurile de demult.",
+		"Fă selfie-ul acela exagerat cu gură de rățușcă, ca pe vremuri.",
 		""
 	],
 	"c181": [
@@ -496,18 +496,18 @@
 		""
 	],
 	"c183": [
-		"Îngheț de creier",
+		"Creier înghețat",
 		"Mănâncă o înghețată cât de repede poți.",
 		""
 	],
 	"c184": [
 		"Ruleta cu ouă",
-		"Spargeți pe rând un ou în cap. Unul dintre ouă este crud.",
+		"Spargeți-vă pe rând câte un ou în cap. Unul dintre ouă este crud.",
 		""
 	],
 	"c185": [
 		"Plăcintă în față",
-		"Împinge o farfurie cu frișcă în fața unui prieten.",
+		"Trântește-i unui prieten o farfurie cu frișcă în față.",
 		""
 	],
 	"c186": [
@@ -521,8 +521,8 @@
 		""
 	],
 	"c188": [
-		"Cursă în sac",
-		"Faceți o cursă în sac.",
+		"Cursă în saci",
+		"Faceți o cursă în saci.",
 		""
 	],
 	"c189": [
@@ -563,7 +563,7 @@
 	"c201": [
 		"Îngropat în nisip",
 		"Lasă-te îngropat în nisip.",
-		"Ține capul liber."
+		"Lasă-ți capul afară."
 	],
 	"c202": [
 		"Jonglat cu mingea",
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Bomboană falsă",
-		"Dă-i cuiva o bomboană care e pe ascuns cu totul altceva.",
+		"Dă-i cuiva o bomboană care e de fapt cu totul altceva.",
 		""
 	],
 	"c214": [
@@ -651,12 +651,12 @@
 		""
 	],
 	"c223": [
-		"Pernă pârâitoare",
-		"Pune în funcțiune o pernă pârâitoare.",
+		"Pernă pârțâitoare",
+		"Folosește o pernă pârțâitoare.",
 		""
 	],
 	"c224": [
-		"Ce naiba e asta",
+		"What the Fluff",
 		"Ține sus o pătură, las-o să cadă și ascunde-te. Ce face câinele sau pisica ta?",
 		""
 	],
@@ -706,7 +706,7 @@
 		""
 	],
 	"c234": [
-		"Fluier cu degetele",
+		"Fluierat cu degetele",
 		"Fluieră cu degetele.",
 		""
 	],
@@ -917,7 +917,7 @@
 	],
 	"c285": [
 		"ASMR Tapping",
-		"Ciocănește cât de blând poți cu unghiile pe ceva din jurul tău. Cine face cel mai plăcut sunet?",
+		"Ciocănește cât de ușor poți cu unghiile pe ceva din jurul tău. Cine face cel mai plăcut sunet?",
 		""
 	],
 	"c286": [
@@ -972,7 +972,7 @@
 	],
 	"c296": [
 		"Bean Boozled",
-		"Mănâncă o jeleu-fasole din Bean Boozled. Ți-a picat gustul bun sau cel scârbos?",
+		"Mănâncă un jeleu din Bean Boozled. Ți-a picat gustul bun sau cel scârbos?",
 		""
 	],
 	"c297": [
@@ -982,7 +982,7 @@
 	],
 	"c298": [
 		"Jocul pantofilor",
-		"Stați spate în spate, fiecare cu un pantof al lui și unul al celuilalt. La fiecare întrebare ridicați pantoful celui care se potrivește.",
+		"Stați spate în spate, fiecare cu un pantof al lui și unul al celuilalt. La fiecare întrebare ridicați pantoful celui căruia i se potrivește.",
 		""
 	],
 	"c299": [
@@ -1007,12 +1007,12 @@
 	],
 	"c303": [
 		"Cursa cu oul",
-		"Aleargă până la final cu un ou într-o lingură. Dacă îl scapi, te întorci la start.",
+		"Aleargă până la linia de sosire cu un ou într-o lingură. Dacă îl scapi, te întorci la start.",
 		""
 	],
 	"c304": [
 		"Cursa în trei picioare",
-		"Leagă-ți piciorul de al altcuiva și alergați împreună până la final.",
+		"Leagă-ți piciorul de al altcuiva și alergați împreună până la linia de sosire.",
 		""
 	],
 	"c305": [
@@ -1066,13 +1066,13 @@
 		""
 	],
 	"c315": [
-		"Cine ar fi mai probabil să…?",
-		"În doi sau mai mulți, puneți întrebări ca „Cine ar fi mai probabil să se rătăcească?” și arătați toți în același timp spre persoana respectivă.",
+		"Cine e cel mai probabil să…?",
+		"În doi sau mai mulți, puneți întrebări ca „Cine e cel mai probabil să se rătăcească?” și arătați toți în același timp spre persoana respectivă.",
 		""
 	],
 	"c316": [
 		"Cursa cu roaba",
-		"Unul merge pe mâini, celălalt îi ține picioarele. Așa alergați până la final.",
+		"Unul merge pe mâini, celălalt îi ține picioarele. Așa alergați până la linia de sosire.",
 		""
 	],
 	"c317": [
@@ -1092,7 +1092,7 @@
 	],
 	"c320": [
 		"Cursa în cârcă",
-		"Ia pe cineva în cârcă și întreceți-vă cu altă pereche până la final.",
+		"Ia pe cineva în cârcă și întreceți-vă cu altă pereche până la linia de sosire.",
 		""
 	],
 	"c321": [
@@ -1236,8 +1236,8 @@
 		""
 	],
 	"d009": [
-		"Cântă înapoi",
-		"Cine începe cântă o parte dintr-o melodie. Celălalt o cântă înapoi.",
+		"Cântă după mine",
+		"Cine începe cântă o parte dintr-o melodie. Celălalt o cântă la fel.",
 		""
 	],
 	"d010": [
@@ -1287,7 +1287,7 @@
 	],
 	"d020": [
 		"Cei mai nebuni ciorapi",
-		"Fă o poză cu cea mai ciudată pereche de ciorapi a ta, în picioare.",
+		"Fă o poză cu cea mai ciudată pereche de ciorapi a ta, încălțată.",
 		""
 	],
 	"d022": [

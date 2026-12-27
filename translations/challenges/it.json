@@ -2,7 +2,7 @@
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
 	"c000": [
 		"Fai la tua faccia più strana",
-		"Fai la faccia più strana che riesci e scattati un selfie. Occhi storti, linguaccia, naso da maialino: vale tutto. Più è strana, più stelle prendi.",
+		"Fai la faccia più strana che puoi e scattati un selfie. Occhi storti, linguaccia, naso da maialino: vale tutto. Più è strana, più stelle prendi.",
 		""
 	],
 	"c002": [
@@ -127,7 +127,7 @@
 	],
 	"c101": [
 		"Il selfie più buffo",
-		"Fatti il selfie più buffo che riesci.",
+		"Fatti il selfie più buffo che puoi.",
 		""
 	],
 	"c102": [
@@ -386,7 +386,7 @@
 		""
 	],
 	"c157": [
-		"Regalino così",
+		"Regalino senza motivo",
 		"Compra un regalino a qualcuno, così, senza motivo.",
 		""
 	],
@@ -422,7 +422,7 @@
 	],
 	"c167": [
 		"Mannequin Challenge",
-		"Restate immobili con i tuoi amici a metà di un movimento mentre la videocamera passa.",
+		"Resta immobile con i tuoi amici a metà di un movimento mentre la videocamera passa.",
 		""
 	],
 	"c168": [
@@ -477,7 +477,7 @@
 	],
 	"c179": [
 		"Schiaffo con la tortilla",
-		"Giocate a carta, sasso, forbice con la bocca piena d'acqua. Chi perde si prende uno schiaffo con una tortilla.",
+		"Giocate a sasso, carta, forbici con la bocca piena d'acqua. Chi perde si prende uno schiaffo con una tortilla.",
 		""
 	],
 	"c180": [
@@ -496,7 +496,7 @@
 		""
 	],
 	"c183": [
-		"Brain freeze",
+		"Cervello congelato",
 		"Mangia un gelato più veloce che puoi.",
 		""
 	],
@@ -511,7 +511,7 @@
 		""
 	],
 	"c186": [
-		"What's in the box?",
+		"Cosa c'è nella scatola?",
 		"Tocca a occhi chiusi cosa c'è nella scatola e indovina cos'è.",
 		""
 	],
@@ -546,7 +546,7 @@
 		""
 	],
 	"c193": [
-		"Bomba",
+		"Tuffo a bomba",
 		"Tuffati a bomba.",
 		"Solo in acqua profonda."
 	],
@@ -592,7 +592,7 @@
 	],
 	"c208": [
 		"Il verso più strano",
-		"Fai il verso più strano che riesci.",
+		"Fai il verso più strano che puoi.",
 		""
 	],
 	"c209": [
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Caramella finta",
-		"Dai a qualcuno una caramella che in segreto è tutt'altro.",
+		"Dai a qualcuno una caramella che in realtà è tutt'altro.",
 		""
 	],
 	"c214": [
@@ -677,7 +677,7 @@
 	],
 	"c228": [
 		"Specchio",
-		"Fai guardare il tuo animale allo specchio.",
+		"Fai specchiare il tuo animale.",
 		""
 	],
 	"c229": [
@@ -882,7 +882,7 @@
 	],
 	"c278": [
 		"You're Under Arrest",
-		"Rifai il balletto delle ILLIT: lancia il cappello, scuoti la gamba, fischia e chiudi con una pistola con le dita.",
+		"Rifai il balletto delle ILLIT: lancia il cappellino, scuoti la gamba, soffia nel fischietto e chiudi facendo la pistola con le dita.",
 		""
 	],
 	"c279": [
@@ -991,7 +991,7 @@
 		""
 	],
 	"c300": [
-		"Caramella o vero?",
+		"Caramella o cibo vero?",
 		"Qualcuno ti mette davanti due cose: una è cibo vero, l'altra è una caramella gommosa. Scegline una e dai un morso.",
 		""
 	],
@@ -1032,7 +1032,7 @@
 	],
 	"c308": [
 		"Yoga in coppia",
-		"Fate una posizione yoga in due, come tenere qualcuno in aria sui tuoi piedi.",
+		"Fate una posizione yoga in due, come tenere qualcuno in aria con i piedi.",
 		""
 	],
 	"c309": [
@@ -1057,7 +1057,7 @@
 	],
 	"c313": [
 		"Casetta di pan di zenzero",
-		"Costruisci una casetta di pan di zenzero. Fatelo insieme, ma ognuno con una mano sola.",
+		"Costruite insieme una casetta di pan di zenzero, ma ognuno con una mano sola.",
 		""
 	],
 	"c314": [
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Indovina l'animale",
-		"Imita un animale senza suoni. Vince chi è più chiaro.",
+		"Imita un animale senza fare versi. Vince chi è più chiaro.",
 		""
 	],
 	"d008": [
@@ -1237,12 +1237,12 @@
 	],
 	"d009": [
 		"Canta dopo di me",
-		"Chi va per primo canta un pezzo di una canzone. L'altro lo ricanta.",
+		"Chi inizia canta un pezzo di una canzone. L'altro lo ripete cantando.",
 		""
 	],
 	"d010": [
-		"Carta, sasso, forbici",
-		"Disegna carta, sasso o forbici e mostralo. Chi vince si aggiudica il duello.",
+		"Sasso, carta, forbici",
+		"Disegna sasso, carta o forbici e mostralo. Chi vince si aggiudica il duello.",
 		""
 	],
 	"d011": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Indovina la parola",
-		"Chi va per primo tiene una penna tra i denti e dice una parola facile. L'altro indovina la parola.",
+		"Chi inizia tiene una penna tra i denti e dice una parola facile. L'altro indovina la parola.",
 		""
 	],
 	"d014": [
@@ -1291,7 +1291,7 @@
 		""
 	],
 	"d022": [
-		"Il vestito più brutto",
+		"Il capo più brutto",
 		"Indossa il tuo capo più brutto e fatti un selfie.",
 		""
 	],

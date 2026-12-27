@@ -2,12 +2,12 @@
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
 	"c000": [
 		"Vedä oudoin naamasi",
-		"Vedä oudoin naama, mihin pystyt, ja ota selfie. Kierrä silmät kierroksille, näytä kieltä, tee sian kuono: kaikki käy. Mitä oudompi, sitä enemmän tähtiä.",
+		"Tee oudoin naama, minkä pystyt, ja ota selfie. Katso kieroon, näytä kieltä, tee possunkärsä: kaikki käy. Mitä oudompi, sitä enemmän tähtiä.",
 		""
 	],
 	"c002": [
 		"Sitruunapokerinaama",
-		"Pure palaa sitruunaa ja pidä naama peruslukemilla 10 sekuntia. Yksikin irvistys ja olet hävinnyt.",
+		"Haukkaa sitruunalohkoa ja pidä naama peruslukemilla 10 sekuntia. Yksikin irvistys ja olet hävinnyt.",
 		""
 	],
 	"c004": [
@@ -17,7 +17,7 @@
 	],
 	"c007": [
 		"Hidastus",
-		"Tee jotain aivan tavallista, kuten kampaa hiuksesi tai kaada lasillinen, äärimmäisen hitaasti 20 sekunnin ajan, ilmeet mukaan lukien.",
+		"Tee jokin aivan tavallinen asia, kuten hiusten kampaaminen tai juoman kaataminen, äärimmäisen hitaasti 20 sekunnin ajan, ilmeitä myöten.",
 		""
 	],
 	"c008": [
@@ -37,12 +37,12 @@
 	],
 	"c016": [
 		"Mitä lemmikkisi ajattelee?",
-		"Kuvaa lemmikkiäsi, pehmolelua tai huonekasvia ja puhu 20 sekunnin ajan sen pään sisällä liikkuvat ajatukset.",
+		"Kuvaa lemmikkiäsi, pehmolelua tai huonekasvia ja sano 20 sekunnin ajan ääneen, mitä sen päässä liikkuu.",
 		""
 	],
 	"c018": [
 		"Suora urheiluselostus",
-		"Selosta suorana urheilutapahtumaa, kun joku tekee jotain arkista.",
+		"Selosta kuin suorassa urheilulähetyksessä, kun joku tekee jotain arkista.",
 		""
 	],
 	"c027": [
@@ -83,7 +83,7 @@
 	"c050": [
 		"Arvaa, kuka olen",
 		"Matki kolmea tuntemaasi ihmistä, vaikka sitä, miten he nauravat tai puhuvat, ja anna heidän arvata, kuka on kuka.",
-		"Pidä se ystävällisenä, älä ilkeänä."
+		"Ole ystävällinen, älä ilkeä."
 	],
 	"c051": [
 		"Vilkuta tuntemattomalle",
@@ -107,12 +107,12 @@
 	],
 	"c080": [
 		"Pullonheitto",
-		"Heitä muovipulloa, jossa on vähän vettä, niin että se laskeutuu pystyyn. Kuinka monta peräkkäin onnistut laskemaan?",
+		"Heitä muovipulloa, jossa on vähän vettä, niin että se laskeutuu pystyyn. Kuinka monta onnistuu peräkkäin?",
 		""
 	],
 	"c094": [
 		"Ole peilini",
-		"Jäljittele 30 sekunnin ajan kaikkea, mitä edessäsi oleva tekee, kuin peili, kun hän tekee siitä koko ajan vaikeampaa.",
+		"Matki 30 sekunnin ajan kuin peili kaikkea, mitä edessäsi oleva tekee. Hän vaikeuttaa liikkeitä koko ajan.",
 		""
 	],
 	"c098": [
@@ -147,7 +147,7 @@
 	],
 	"c106": [
 		"Naama ikkunaan",
-		"Paina kasvosi litteäksi ikkunaa vasten ja pyydä jotakuta ottamaan kuva toiselta puolelta.",
+		"Paina kasvosi litteiksi ikkunaa vasten ja pyydä jotakuta ottamaan kuva toiselta puolelta.",
 		""
 	],
 	"c107": [
@@ -161,8 +161,8 @@
 		""
 	],
 	"c109": [
-		"Kermavaahtopartaa",
-		"Ruiskuta kermavaahtoa leualle kuin parta ja ota selfie.",
+		"Kermavaahtoparta",
+		"Pursota leukaasi kermavaahdosta parta ja ota selfie.",
 		""
 	],
 	"c110": [
@@ -276,13 +276,13 @@
 		""
 	],
 	"c133": [
-		"Kaverin laittama ehostus",
+		"Kaverin tekemä meikki",
 		"Anna kaverin meikata sinut.",
 		""
 	],
 	"c134": [
 		"Suu täynnä vettä",
-		"Pidä kulauksellinen vettä suussasi, kun joku kertoo vitsejä. Jos suihkautat sen ulos, olet pudonnut.",
+		"Pidä kulaus vettä suussasi, kun joku kertoo vitsejä. Jos suihkautat sen ulos, putoat pelistä.",
 		""
 	],
 	"c136": [
@@ -312,7 +312,7 @@
 	],
 	"c141": [
 		"Ruoka, jota vihaat",
-		"Jaa kuva jostain, mitä et pidä syödä.",
+		"Jaa kuva jostain, mitä et syö mielelläsi.",
 		""
 	],
 	"c142": [
@@ -341,8 +341,8 @@
 		""
 	],
 	"c147": [
-		"Outoin ruoka",
-		"Ota kuva outoimmasta ruoastasi.",
+		"Oudoin ruoka",
+		"Ota kuva oudoimmasta ruoastasi.",
 		""
 	],
 	"c148": [
@@ -356,12 +356,12 @@
 		""
 	],
 	"c151": [
-		"Juhla-asu",
-		"Näytä paras juhla-asusi.",
+		"Naamiaisasu",
+		"Näytä paras naamiaisasusi.",
 		""
 	],
 	"c152": [
-		"Eri parit",
+		"Eri paria",
 		"Pue jalkaasi kaksi eri kenkää tai sukkaa.",
 		""
 	],
@@ -386,8 +386,8 @@
 		""
 	],
 	"c157": [
-		"Lahja ihan vain",
-		"Osta jollekulle pieni lahja ihan vain siksi.",
+		"Lahja muuten vain",
+		"Osta jollekulle pieni lahja ihan muuten vain.",
 		""
 	],
 	"c158": [
@@ -422,7 +422,7 @@
 	],
 	"c167": [
 		"Mannekiinihaaste",
-		"Jähmety kavereidesi kanssa kesken liikkeen, kun kamera kävelee ohi.",
+		"Jähmety kavereidesi kanssa kesken liikkeen, kun kamera kulkee ohi.",
 		""
 	],
 	"c168": [
@@ -436,23 +436,23 @@
 		""
 	],
 	"c170": [
-		"Käännä kytkintä",
+		"Flip the Switch",
 		"Valot pois, valot päälle, ja sinulla ja jollakulla toisella on yllä toistenne vaatteet.",
 		""
 	],
 	"c171": [
 		"10 vuoden haaste",
-		"Laita kuva 10 vuoden takaa vierekkäin nykyisen kuvan kanssa.",
+		"Laita 10 vuoden takainen kuva nykyisen kuvan viereen.",
 		""
 	],
 	"c172": [
-		"Vessapaperirullakeppi",
-		"Pidä vessapaperirulla ilmassa jalallasi, aivan kuin jalkapalloa.",
+		"Vessapaperirullan pomputtelu",
+		"Pomputtele vessapaperirullaa jalallasi, aivan kuin jalkapalloa.",
 		""
 	],
 	"c174": [
 		"Kuiskaushaaste",
-		"Pue kuulokkeet, joissa soi kova musiikki, ja arvaa, mitä joku sanoo sinulle.",
+		"Laita päähäsi kuulokkeet, joissa musiikki soi kovaa, ja arvaa, mitä joku sanoo sinulle.",
 		""
 	],
 	"c175": [
@@ -462,7 +462,7 @@
 	],
 	"c176": [
 		"Aavekuvaus",
-		"Pidä kuvaus lakana päässäsi ja aurinkolasit päällä.",
+		"Järjestä kuvaus lakana päässä ja aurinkolasit silmillä.",
 		""
 	],
 	"c177": [
@@ -477,7 +477,7 @@
 	],
 	"c179": [
 		"Tortillapläjäys",
-		"Pelaa kivi-paperi-sakset suu täynnä vettä. Häviäjä saa tortillalla poskeen.",
+		"Pelaa kivi-paperi-sakset suu täynnä vettä. Häviäjää läpsäistään tortillalla.",
 		""
 	],
 	"c180": [
@@ -532,7 +532,7 @@
 	],
 	"c190": [
 		"Limbo",
-		"Kuinka matalalle pääset kepin alta?",
+		"Kuinka matalalta pääset kepin ali?",
 		""
 	],
 	"c191": [
@@ -562,12 +562,12 @@
 	],
 	"c201": [
 		"Haudattuna hiekkaan",
-		"Anna itsesi haudata hiekkaan.",
-		"Pidä pää vapaana."
+		"Anna haudata itsesi hiekkaan.",
+		"Jätä pää hiekan yläpuolelle."
 	],
 	"c202": [
 		"Pallon pomputtelu",
-		"Kuinka monta kertaa pystyt pitämään pallon ilmassa?",
+		"Kuinka monta kertaa pystyt pomputtamaan palloa?",
 		""
 	],
 	"c203": [
@@ -606,8 +606,8 @@
 		""
 	],
 	"c212": [
-		"Heiluvat silmät",
-		"Liimaa heiluvat silmät johonkin.",
+		"Liikkuvat silmät",
+		"Liimaa liikkuvat silmät johonkin.",
 		""
 	],
 	"c213": [
@@ -621,8 +621,8 @@
 		""
 	],
 	"c215": [
-		"Parranajovaahto",
-		"Laita parranajovaahtoa nukkuvan kädelle ja kutita hänen nenäänsä.",
+		"Partavaahto",
+		"Laita partavaahtoa nukkuvan kädelle ja kutita hänen nenäänsä.",
 		""
 	],
 	"c217": [
@@ -636,7 +636,7 @@
 		""
 	],
 	"c219": [
-		"Saa heidät uskomaan",
+		"Huijaa joku uskomaan",
 		"Saa joku uskomaan jotain, mikä ei ole totta.",
 		""
 	],
@@ -656,7 +656,7 @@
 		""
 	],
 	"c224": [
-		"Mitä ihmettä?",
+		"What the Fluff",
 		"Pidä peitettä ylhäällä, pudota se ja piiloudu. Mitä koirasi tai kissasi tekee?",
 		""
 	],
@@ -716,8 +716,8 @@
 		""
 	],
 	"c236": [
-		"Kivien heittäminen vedessä",
-		"Heitä kivi kimpoamaan veden pinnalla.",
+		"Leipien heittäminen",
+		"Heitä leipiä: saa kivi pomppimaan veden pinnalla.",
 		""
 	],
 	"c237": [
@@ -726,8 +726,8 @@
 		""
 	],
 	"c238": [
-		"Kielen napsautus",
-		"Napsauta kieltäsi niin kovaa kuin pystyt.",
+		"Kielen naksautus",
+		"Naksauta kieltäsi niin kovaa kuin pystyt.",
 		""
 	],
 	"c239": [
@@ -742,7 +742,7 @@
 	],
 	"c241": [
 		"Minä näen jotain",
-		"Leiki leikkiä ”minä näen jotain, mikä alkaa kirjaimella”.",
+		"Leikkikää leikkiä ”näen jotain, mikä alkaa kirjaimella…”.",
 		""
 	],
 	"c242": [
@@ -752,7 +752,7 @@
 	],
 	"c243": [
 		"Kuka se on?",
-		"Tunnustele silmät kiinni, kenen kasvot ovat.",
+		"Tunnustele silmät kiinni, kenen kasvot ne ovat.",
 		""
 	],
 	"c244": [
@@ -806,8 +806,8 @@
 		""
 	],
 	"c254": [
-		"Halla",
-		"Ota kaunein kuva hallasta.",
+		"Kuura",
+		"Ota kaunein kuva kuurasta.",
 		""
 	],
 	"c255": [
@@ -842,7 +842,7 @@
 	],
 	"c261": [
 		"Halaus",
-		"Halaa jotakuta ihan vain siksi.",
+		"Halaa jotakuta ihan muuten vain.",
 		""
 	],
 	"c262": [
@@ -857,7 +857,7 @@
 	],
 	"c265": [
 		"Auta jotakuta",
-		"Auta jotakuta ihan vain siksi.",
+		"Auta jotakuta ihan muuten vain.",
 		""
 	],
 	"c267": [
@@ -877,7 +877,7 @@
 	],
 	"c277": [
 		"GTA tosielämässä",
-		"Näytä GTA-hetki tosielämässä.",
+		"Näyttele GTA-hetki tosielämässä.",
 		""
 	],
 	"c278": [
@@ -901,8 +901,8 @@
 		""
 	],
 	"c282": [
-		"Lemmikki joulupukin hatussa",
-		"Laita lemmikillesi joulupukin hattu.",
+		"Lemmikki tonttulakissa",
+		"Laita lemmikillesi tonttulakki.",
 		""
 	],
 	"c283": [
@@ -962,7 +962,7 @@
 	],
 	"c294": [
 		"Pumpulinenä",
-		"Laita vähän vaseliinia nenääsi ja siirrä minuutissa niin monta pumpulipalloa kuin pystyt toiseen kulhoon, ilman käsiä.",
+		"Laita vähän vaseliinia nenänpäähäsi ja siirrä minuutissa niin monta pumpulipalloa kuin pystyt toiseen kulhoon, ilman käsiä.",
 		""
 	],
 	"c295": [
@@ -992,7 +992,7 @@
 	],
 	"c300": [
 		"Karkki vai oikea?",
-		"Joku laittaa eteesi kaksi asiaa: toinen on oikeaa ruokaa, toinen viinikumia. Valitse toinen ja haukkaa.",
+		"Joku laittaa eteesi kaksi asiaa: toinen on oikeaa ruokaa, toinen karkkia. Valitse toinen ja haukkaa.",
 		""
 	],
 	"c301": [
@@ -1046,8 +1046,8 @@
 		""
 	],
 	"c311": [
-		"Pannukakkutaide",
-		"Paista pannukakku kasvojen, eläimen tai hahmon muotoon. Katsojat arvaavat, mikä se on.",
+		"Lettutaide",
+		"Paista lettu kasvojen, eläimen tai hahmon muotoon. Katsojat arvaavat, mikä se on.",
 		""
 	],
 	"c312": [
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Arvaa eläin",
-		"Näytä eläin elehtimällä ilman ääntä. Selvin voittaa.",
+		"Näytä eläin elehtimällä ilman ääntä. Selkein esitys voittaa.",
 		""
 	],
 	"d008": [
@@ -1236,8 +1236,8 @@
 		""
 	],
 	"d009": [
-		"Laula takaisin",
-		"Se, joka aloittaa, laulaa pätkän laulusta. Toinen laulaa sen takaisin.",
+		"Laula perässä",
+		"Se, joka aloittaa, laulaa pätkän laulusta. Toinen laulaa saman perässä.",
 		""
 	],
 	"d010": [
@@ -1281,8 +1281,8 @@
 		""
 	],
 	"d019": [
-		"Parhaat ja pahimmat kengät",
-		"Ota yksi kuva kauneimmista ja rumimmista kengistäsi vierekkäin: kaunis vasemmalla, ruma oikealla.",
+		"Parhaat ja rumimmat kengät",
+		"Ota yksi kuva kauneimmista ja rumimmista kengistäsi vierekkäin: kauniit vasemmalla, rumat oikealla.",
 		""
 	],
 	"d020": [

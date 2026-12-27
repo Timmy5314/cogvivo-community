@@ -22,7 +22,7 @@
 	],
 	"c008": [
 		"Devine la phrase",
-		"Quelqu'un dit une phrase sans le son. Tu devines ce qui a été dit.",
+		"Quelqu'un dit une phrase sans émettre de son. Tu devines ce qui a été dit.",
 		""
 	],
 	"c010": [
@@ -37,7 +37,7 @@
 	],
 	"c016": [
 		"À quoi pense ton animal ?",
-		"Filme ton animal, ta peluche ou ta plante et fais pendant 20 secondes la voix de ce qui lui passe par la tête.",
+		"Filme ton animal, ta peluche ou ta plante et dis à voix haute pendant 20 secondes tout ce qui lui passe par la tête.",
 		""
 	],
 	"c018": [
@@ -112,7 +112,7 @@
 	],
 	"c094": [
 		"Miroir",
-		"Pendant 30 secondes, imite exactement tout ce que fait la personne en face de toi, comme un miroir, pendant qu'elle complique de plus en plus.",
+		"Pendant 30 secondes, imite exactement tout ce que fait la personne en face de toi, comme un miroir, pendant qu'elle rend ça de plus en plus difficile.",
 		""
 	],
 	"c098": [
@@ -437,7 +437,7 @@
 	],
 	"c170": [
 		"Flip the Switch",
-		"Lumière éteinte, lumière allumée, et toi et quelqu'un d'autre portez les vêtements de l'autre.",
+		"Lumière éteinte, lumière allumée, et toi et quelqu'un d'autre avez échangé vos vêtements.",
 		""
 	],
 	"c171": [
@@ -496,7 +496,7 @@
 		""
 	],
 	"c183": [
-		"Brain freeze",
+		"Cerveau gelé",
 		"Mange une glace aussi vite que possible.",
 		""
 	],
@@ -511,7 +511,7 @@
 		""
 	],
 	"c186": [
-		"What's in the box?",
+		"Qu'y a-t-il dans la boîte ?",
 		"Touche les yeux fermés ce qu'il y a dans la boîte et devine ce que c'est.",
 		""
 	],
@@ -546,7 +546,7 @@
 		""
 	],
 	"c193": [
-		"Bombe",
+		"Saut en bombe",
 		"Saute en faisant la bombe.",
 		"Seulement en eau profonde."
 	],
@@ -563,7 +563,7 @@
 	"c201": [
 		"Enterré dans le sable",
 		"Fais-toi enterrer dans le sable.",
-		"Ta tête reste dégagée."
+		"Garde la tête dégagée."
 	],
 	"c202": [
 		"Jongles",
@@ -606,13 +606,13 @@
 		""
 	],
 	"c212": [
-		"Yeux rigolos",
-		"Colle des yeux rigolos quelque part.",
+		"Yeux mobiles",
+		"Colle des yeux mobiles sur un objet.",
 		""
 	],
 	"c213": [
 		"Faux bonbon",
-		"Donne à quelqu'un un bonbon qui est en secret tout autre chose.",
+		"Donne à quelqu'un un bonbon qui est en fait tout autre chose.",
 		""
 	],
 	"c214": [
@@ -677,7 +677,7 @@
 	],
 	"c228": [
 		"Miroir",
-		"Fais regarder ton animal dans le miroir.",
+		"Laisse ton animal se regarder dans le miroir.",
 		""
 	],
 	"c229": [
@@ -726,8 +726,8 @@
 		""
 	],
 	"c238": [
-		"Claquer la langue",
-		"Claque ta langue aussi fort que possible.",
+		"Claquement de langue",
+		"Fais claquer ta langue aussi fort que possible.",
 		""
 	],
 	"c239": [
@@ -882,12 +882,12 @@
 	],
 	"c278": [
 		"You're Under Arrest",
-		"Refais la danse d'ILLIT : lance la casquette, secoue la jambe, siffle et termine avec un pistolet avec tes doigts.",
+		"Refais la danse d'ILLIT : lance la casquette, secoue la jambe, donne un coup de sifflet et termine en mimant un pistolet avec tes doigts.",
 		""
 	],
 	"c279": [
 		"Cœur biceps",
-		"Fais un cœur à deux avec vos biceps.",
+		"Faites un cœur à deux avec vos biceps.",
 		""
 	],
 	"c280": [
@@ -977,7 +977,7 @@
 	],
 	"c297": [
 		"Défi des accents",
-		"Dis la même phrase avec cinq accents différents. Lequel te réussit le mieux ?",
+		"Dis la même phrase avec cinq accents différents. Lequel réussis-tu le mieux ?",
 		""
 	],
 	"c298": [
@@ -1032,7 +1032,7 @@
 	],
 	"c308": [
 		"Yoga à deux",
-		"Faites une posture de yoga à deux, par exemple porter quelqu'un en l'air sur tes pieds.",
+		"Faites une posture de yoga à deux, par exemple en portant l'autre en l'air sur vos pieds.",
 		""
 	],
 	"c309": [
@@ -1057,7 +1057,7 @@
 	],
 	"c313": [
 		"Maison en pain d'épices",
-		"Construis une maison en pain d'épices. Faites-le ensemble, mais chacun avec une seule main.",
+		"Construisez ensemble une maison en pain d'épices, mais chacun avec une seule main.",
 		""
 	],
 	"c314": [
@@ -1091,7 +1091,7 @@
 		""
 	],
 	"c320": [
-		"Course à dos",
+		"Course à dos d'homme",
 		"Porte quelqu'un sur ton dos et fais la course contre un autre duo jusqu'à l'arrivée.",
 		""
 	],
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Devine l'animal",
-		"Imite un animal sans le son. Le plus clair gagne.",
+		"Imite un animal sans faire de bruit. Le plus clair gagne.",
 		""
 	],
 	"d008": [

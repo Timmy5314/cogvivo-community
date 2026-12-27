@@ -62,7 +62,7 @@
 	],
 	"c039": [
 		"Gissa filmen",
-		"Agera ut en film. Tittarna gissar vilken film det är.",
+		"Gestalta en film. Tittarna gissar vilken film det är.",
 		""
 	],
 	"c046": [
@@ -87,11 +87,11 @@
 	],
 	"c051": [
 		"Vinka till en främling",
-		"Vinka till en främling och se om de vinkar tillbaka.",
+		"Vinka till en främling och se om personen vinkar tillbaka.",
 		""
 	],
 	"c061": [
-		"Snällt brev",
+		"En snäll lapp",
 		"Skriv en snäll lapp till någon.",
 		""
 	],
@@ -102,17 +102,17 @@
 	],
 	"c077": [
 		"Sked på näsan",
-		"Häng en sked på näsroten. Hur många sekunder sitter den kvar?",
+		"Häng en sked på nästippen. Hur många sekunder sitter den kvar?",
 		""
 	],
 	"c080": [
-		"Flaskvändning",
+		"Bottle flip",
 		"Slå en volt med en plastflaska med lite vatten i så att den landar upprätt. Hur många i rad klarar du?",
 		""
 	],
 	"c094": [
 		"Min spegelbild",
-		"Härma allt som personen framför dig gör i 30 sekunder, som en spegel, medan de gör det svårare och svårare.",
+		"Härma allt som personen framför dig gör i 30 sekunder, som en spegel, medan det blir svårare och svårare.",
 		""
 	],
 	"c098": [
@@ -122,7 +122,7 @@
 	],
 	"c099": [
 		"Dansa med kompisar",
-		"Gör en dans med dina kompisar.",
+		"Dansa ihop med dina kompisar.",
 		""
 	],
 	"c101": [
@@ -161,7 +161,7 @@
 		""
 	],
 	"c109": [
-		"Grädd-skägg",
+		"Gräddskägg",
 		"Spruta vispgrädde på hakan som ett skägg och ta en selfie.",
 		""
 	],
@@ -201,7 +201,7 @@
 		""
 	],
 	"c117": [
-		"Husdjurskonst",
+		"Husdjurstrick",
 		"Visa tricket som ditt husdjur kan.",
 		""
 	],
@@ -211,13 +211,13 @@
 		""
 	],
 	"c119": [
-		"Skrämma någon",
-		"Göm dig och skrämma en kompis eller någon du bor med. Inte när de står i en trappa.",
+		"Skräm någon",
+		"Göm dig och skräm en kompis eller någon du bor med. Inte när personen står i en trappa.",
 		""
 	],
 	"c120": [
 		"Mästertjuv",
-		"Ta i hemlighet något från en kompis utan att de märker det, och ge tillbaka det sedan.",
+		"Ta i hemlighet något från en kompis utan att det märks, och ge tillbaka det sedan.",
 		""
 	],
 	"c121": [
@@ -227,7 +227,7 @@
 	],
 	"c123": [
 		"Fejkad födelsedag",
-		"När du äter ute, berätta för restaurangen att det är någons födelsedag fast det inte är det.",
+		"När du äter ute, berätta för restaurangen att någon fyller år fast det inte stämmer.",
 		""
 	],
 	"c124": [
@@ -237,7 +237,7 @@
 	],
 	"c125": [
 		"Lapp på ryggen",
-		"Sätt i hemlighet en rolig lapp på en kompis rygg. Hur länge går de runt med den?",
+		"Sätt i hemlighet en rolig lapp på en kompis rygg. Hur länge går kompisen runt med den?",
 		""
 	],
 	"c126": [
@@ -297,7 +297,7 @@
 	],
 	"c138": [
 		"Galen frisyr",
-		"Låt någon fixa håret i den galnaste stilen.",
+		"Låt någon göra den galnaste frisyren på dig.",
 		""
 	],
 	"c139": [
@@ -356,8 +356,8 @@
 		""
 	],
 	"c151": [
-		"Festkostym",
-		"Visa din bästa festkostym.",
+		"Maskeraddräkt",
+		"Visa din bästa maskeraddräkt.",
 		""
 	],
 	"c152": [
@@ -412,7 +412,7 @@
 	],
 	"c165": [
 		"Dansa med dina föräldrar",
-		"Gör en dans tillsammans med din pappa eller mamma.",
+		"Dansa tillsammans med din pappa eller mamma.",
 		""
 	],
 	"c166": [
@@ -432,11 +432,11 @@
 	],
 	"c169": [
 		"Bottle Cap Challenge",
-		"Spark av korken från en flaska utan att välta flaskan.",
+		"Sparka av korken från en flaska utan att välta flaskan.",
 		""
 	],
 	"c170": [
-		"Byt kläder",
+		"Flip the Switch",
 		"Lamporna släcks, lamporna tänds, och du och någon annan har varandras kläder på sig.",
 		""
 	],
@@ -446,12 +446,12 @@
 		""
 	],
 	"c172": [
-		"Toarulle-bollen",
+		"Trixa med toarulle",
 		"Håll en toarulle uppe med foten, precis som en fotboll.",
 		""
 	],
 	"c174": [
-		"Viskutmaningen",
+		"Whisper Challenge",
 		"Ta på hörlurar med hög musik och gissa vad någon säger till dig.",
 		""
 	],
@@ -471,8 +471,8 @@
 		""
 	],
 	"c178": [
-		"Surast godis",
-		"Ät det surast godis du kan hitta.",
+		"Suraste godiset",
+		"Ät det suraste godis du kan hitta.",
 		""
 	],
 	"c179": [
@@ -481,8 +481,8 @@
 		""
 	],
 	"c180": [
-		"Anklipp",
-		"Ta den där överdrivna ankmunsselfien från förr i tiden.",
+		"Duckface",
+		"Ta den där överdrivna duckface-selfien från förr i tiden.",
 		""
 	],
 	"c181": [
@@ -496,7 +496,7 @@
 		""
 	],
 	"c183": [
-		"Isskallt huvud",
+		"Hjärnfrys",
 		"Ät en glass så snabbt du kan.",
 		""
 	],
@@ -522,12 +522,12 @@
 	],
 	"c188": [
 		"Säcklöpning",
-		"Ha en säcklöpning.",
+		"Tävla i säcklöpning.",
 		""
 	],
 	"c189": [
-		"Stoleken",
-		"Spela stolleken.",
+		"Hela havet stormar",
+		"Lek hela havet stormar.",
 		""
 	],
 	"c190": [
@@ -537,7 +537,7 @@
 	],
 	"c191": [
 		"Kurragömma",
-		"Spela kurragömma.",
+		"Lek kurragömma.",
 		""
 	],
 	"c192": [
@@ -566,8 +566,8 @@
 		"Håll huvudet fritt."
 	],
 	"c202": [
-		"Hålla bollen uppe",
-		"Hur många gånger kan du hålla en boll uppe?",
+		"Trixa med bollen",
+		"Hur många gånger kan du trixa med en boll?",
 		""
 	],
 	"c203": [
@@ -606,13 +606,13 @@
 		""
 	],
 	"c212": [
-		"Kulögon",
-		"Klistra kulögon på något.",
+		"Rörliga ögon",
+		"Klistra rörliga ögon på något.",
 		""
 	],
 	"c213": [
 		"Fejkgodis",
-		"Ge någon ett godis som i hemlighet är något helt annat.",
+		"Ge någon ett godis som egentligen är något helt annat.",
 		""
 	],
 	"c214": [
@@ -622,7 +622,7 @@
 	],
 	"c215": [
 		"Rakskum",
-		"Lägg rakskum i handen på någon som sover och kittla dem på näsan.",
+		"Lägg rakskum i handen på någon som sover och kittla personen på näsan.",
 		""
 	],
 	"c217": [
@@ -636,13 +636,13 @@
 		""
 	],
 	"c219": [
-		"Få dem att tro det",
+		"Få någon att gå på det",
 		"Få någon att tro på något som inte är sant.",
 		""
 	],
 	"c220": [
 		"Fejkad insekt",
-		"Skrämma någon med en fejkad insekt.",
+		"Skräm någon med en fejkad insekt.",
 		""
 	],
 	"c222": [
@@ -651,12 +651,12 @@
 		""
 	],
 	"c223": [
-		"Prutthyllan",
-		"Sätt igång en prutthylla.",
+		"Pruttkudde",
+		"Få en pruttkudde att prutta.",
 		""
 	],
 	"c224": [
-		"Vad i hela friden",
+		"What the Fluff",
 		"Håll upp en filt, släpp den och göm dig. Vad gör din hund eller katt?",
 		""
 	],
@@ -712,7 +712,7 @@
 	],
 	"c235": [
 		"Trolleritrick",
-		"Visa en trolleritrick.",
+		"Visa ett trolleritrick.",
 		""
 	],
 	"c236": [
@@ -737,12 +737,12 @@
 	],
 	"c240": [
 		"Ryggteckning",
-		"Rita något på någons rygg och låt dem gissa vad det är.",
+		"Rita något på någons rygg och låt personen gissa vad det är.",
 		""
 	],
 	"c241": [
 		"Jag ser något du inte ser",
-		"Spela ”jag ser något som du inte ser”.",
+		"Lek ”jag ser något som du inte ser”.",
 		""
 	],
 	"c242": [
@@ -861,7 +861,7 @@
 		""
 	],
 	"c267": [
-		"Få dem att skratta",
+		"Få någon att skratta",
 		"Få någon att skratta.",
 		""
 	],
@@ -976,7 +976,7 @@
 		""
 	],
 	"c297": [
-		"Dialektutmaningen",
+		"Accentutmaningen",
 		"Säg samma mening med fem olika brytningar. Vilken klarar du bäst?",
 		""
 	],
@@ -1066,8 +1066,8 @@
 		""
 	],
 	"c315": [
-		"Vem skulle mest troligt…?",
-		"Ställ två eller fler frågor som ”Vem skulle mest troligt gå vilse?” och peka alla samtidigt på personen.",
+		"Vem är mest trolig att…?",
+		"Var minst två, ställ frågor som ”Vem är mest trolig att gå vilse?” och peka alla samtidigt på personen.",
 		""
 	],
 	"c316": [
@@ -1091,7 +1091,7 @@
 		""
 	],
 	"c320": [
-		"Ryggsäcksrace",
+		"Race med någon på ryggen",
 		"Bär någon på ryggen och tävla mot ett annat par till mål.",
 		""
 	],
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Gissa djuret",
-		"Agera ut ett djur utan ljud. Den som är tydligast vinner.",
+		"Härma ett djur utan ljud. Den som är tydligast vinner.",
 		""
 	],
 	"d008": [
@@ -1236,13 +1236,13 @@
 		""
 	],
 	"d009": [
-		"Sjung tillbaka",
-		"Den som går först sjunger en bit av en låt. Den andra sjunger tillbaka.",
+		"Sjung efter",
+		"Den som börjar sjunger en bit av en låt. Den andra sjunger efter.",
 		""
 	],
 	"d010": [
 		"Sten, sax, påse",
-		"Dra sten, sax eller påse och visa den. Den som vinner vinner duellen.",
+		"Rita sten, sax eller påse och visa det. Den som vinner vinner duellen.",
 		""
 	],
 	"d011": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Gissa ordet",
-		"Den som går först håller en penna mellan tänderna och säger ett enkelt ord. Den andra gissar ordet.",
+		"Den som börjar håller en penna mellan tänderna och säger ett enkelt ord. Den andra gissar ordet.",
 		""
 	],
 	"d014": [
@@ -1261,8 +1261,8 @@
 		""
 	],
 	"d015": [
-		"Töntigaste rösten",
-		"Säg ”jag är hungrig” med din töntigaste röst.",
+		"Fånigaste rösten",
+		"Säg ”jag är hungrig” med din fånigaste röst.",
 		""
 	],
 	"d016": [
@@ -1281,7 +1281,7 @@
 		""
 	],
 	"d019": [
-		"Bästa och sämsta skon",
+		"Finaste och fulaste skorna",
 		"Ta ett foto av dina finaste och fulaste skor sida vid sida: fina till vänster, fula till höger.",
 		""
 	],

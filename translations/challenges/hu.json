@@ -6,8 +6,8 @@
 		""
 	],
 	"c002": [
-		"Citrom pókerarc",
-		"Harapj bele egy citromkarélyba, és tartsd az arcod komolyan 10 másodpercig. Egy fintor, és vesztettél.",
+		"Citromos pókerarc",
+		"Harapj bele egy citromgerezdbe, és maradj pókerarcú 10 másodpercig. Egy fintor, és vesztettél.",
 		""
 	],
 	"c004": [
@@ -32,21 +32,21 @@
 	],
 	"c014": [
 		"Zoknibáb-mese",
-		"Készíts zoknibábokat, és meséljetek velük egy történetet.",
+		"Készíts zoknibábokat, és mesélj velük egy történetet.",
 		""
 	],
 	"c016": [
-		"Mit gondol a kedvenced?",
+		"Mire gondol a kedvenced?",
 		"Filmezd le a kisállatodat, plüssödet vagy a szobanövényedet, és mondd el 20 másodpercig, mi jár a fejében.",
 		""
 	],
 	"c018": [
 		"Élő sportközvetítés",
-		"Adj élő sportközvetítést, miközben valaki valami hétköznapit csinál.",
+		"Közvetíts élőben, mint egy sportriporter, miközben valaki valami hétköznapit csinál.",
 		""
 	],
 	"c027": [
-		"Arcos tárgy",
+		"Tárgy, aminek arca van",
 		"Fotózz le egy tárgyat, amelynek arca van.",
 		""
 	],
@@ -106,7 +106,7 @@
 		""
 	],
 	"c080": [
-		"Palackforgatás",
+		"Bottle flip",
 		"Dobj fel egy kis vizet tartalmazó műanyag palackot úgy, hogy talpra érkezzen. Hányat tudsz egymás után?",
 		""
 	],
@@ -147,7 +147,7 @@
 	],
 	"c106": [
 		"Arc az ablakon",
-		"Nyomd az arcod laposra egy ablakhoz, és kérd meg valakit, hogy a túloldalról fotózza le.",
+		"Nyomd az arcod egy ablaküveghez, és kérd meg valakit, hogy a túloldalról fotózza le.",
 		""
 	],
 	"c107": [
@@ -166,7 +166,7 @@
 		""
 	],
 	"c110": [
-		"Hülye családi szelfi",
+		"Bolondos családi szelfi",
 		"Készíts szelfit a családoddal, amelyen mindenki vicces arcot vág.",
 		""
 	],
@@ -177,11 +177,11 @@
 	],
 	"c112": [
 		"Utánozd a babafotódat",
-		"Játszd újra egy babakori fotódat a lehető legpontosabban.",
+		"Készítsd el újra egy babakori fotódat a lehető legpontosabban.",
 		""
 	],
 	"c113": [
-		"Kedvencfotó",
+		"Kisállatfotó",
 		"Készítsd el a kisállatod legviccesebb fotóját.",
 		""
 	],
@@ -191,7 +191,7 @@
 		""
 	],
 	"c115": [
-		"Szelfi a kedvenccel",
+		"Szelfi a kedvenceddel",
 		"Készíts szelfit a kisállatoddal együtt.",
 		""
 	],
@@ -276,12 +276,12 @@
 		""
 	],
 	"c133": [
-		"Barát sminkel",
+		"Egy barátod sminkel",
 		"Hagyd, hogy egy barát kisminkeljen.",
 		""
 	],
 	"c134": [
-		"Szájban a víz",
+		"Vízzel teli száj",
 		"Tarts egy korty vizet a szádban, miközben valaki vicceket mesél. Ha kiköpöd, kiestél.",
 		""
 	],
@@ -416,28 +416,28 @@
 		""
 	],
 	"c166": [
-		"Jeges vödör kihívás",
+		"Ice Bucket Challenge",
 		"Önts egy vödör jeges vizet a fejedre.",
 		""
 	],
 	"c167": [
-		"Manöken-kihívás",
+		"Mannequin Challenge",
 		"Dermedj mozdulat közben a barátaiddal, miközben a kamera elsétál mellettetek.",
 		""
 	],
 	"c168": [
 		"Harlem Shake",
-		"Először csak egy valaki táncol, aztán hirtelen mindenki megvadul.",
+		"Először csak egyvalaki táncol, aztán hirtelen mindenki megvadul.",
 		""
 	],
 	"c169": [
-		"Kupakkihívás",
+		"Bottle Cap Challenge",
 		"Rúgd le a kupakot egy palackról anélkül, hogy a palack felborulna.",
 		""
 	],
 	"c170": [
-		"Fordított szerepek",
-		"Lekapcsolt, majd felkapcsolt villany, és te meg valaki más egymás ruháját viseli.",
+		"Flip the Switch",
+		"Villany le, villany fel, és te meg valaki más egymás ruháját viselitek.",
 		""
 	],
 	"c171": [
@@ -446,7 +446,7 @@
 		""
 	],
 	"c172": [
-		"WC-papír labdázás",
+		"Vécépapír-dekázás",
 		"Tartsd a levegőben a wc-papír gurigát a lábaddal, mint egy focilabdát.",
 		""
 	],
@@ -466,8 +466,8 @@
 		""
 	],
 	"c177": [
-		"A padló lávává vált",
-		"Kiáltsd, hogy „a padló láva!”, és mindenkinek le kell lépnie a földről.",
+		"A padló láva",
+		"Kiáltsd, hogy „a padló láva!”, és senki sem érhet a padlóhoz.",
 		""
 	],
 	"c178": [
@@ -477,7 +477,7 @@
 	],
 	"c179": [
 		"Tortilla-pofon",
-		"Játsszatok kő-papír-ollót tele szájjal vízzel. A vesztes kap egy pofont tortillával.",
+		"Játsszatok kő-papír-ollót vízzel teli szájjal. A vesztes kap egy pofont tortillával.",
 		""
 	],
 	"c180": [
@@ -496,7 +496,7 @@
 		""
 	],
 	"c183": [
-		"Fagyfejfájás",
+		"Agyfagyás",
 		"Edj meg egy fagyit, amilyen gyorsan csak tudsz.",
 		""
 	],
@@ -551,7 +551,7 @@
 		"Csak mély vízbe."
 	],
 	"c197": [
-		"Tartsd fenn a lufit",
+		"Tartsd a levegőben a lufit",
 		"Tarts egy lufit a levegőben úgy, hogy ne érjen földet.",
 		""
 	],
@@ -566,8 +566,8 @@
 		"A fejed maradjon szabadon."
 	],
 	"c202": [
-		"Labdatartás",
-		"Hányszor tudod a levegőben tartani a labdát?",
+		"Dekázás",
+		"Hányat tudsz dekázni?",
 		""
 	],
 	"c203": [
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Álcukorka",
-		"Adj valakinek egy cukorkát, ami titokban teljesen más.",
+		"Adj valakinek egy cukorkát, ami valójában valami egészen más.",
 		""
 	],
 	"c214": [
@@ -656,7 +656,7 @@
 		""
 	],
 	"c224": [
-		"Mi ez a bolyhos izé?",
+		"What the Fluff",
 		"Tarts fel egy takarót, ejtsd el, és bújj el. Mit csinál a kutyád vagy a macskád?",
 		""
 	],
@@ -666,7 +666,7 @@
 		""
 	],
 	"c226": [
-		"Bújócska a kedvenccel",
+		"Bújócska a kedvenceddel",
 		"Bújj el, és hagyd, hogy a kisállatod megtaláljon.",
 		""
 	],
@@ -726,8 +726,8 @@
 		""
 	],
 	"c238": [
-		"Nyelvcset",
-		"Csettintsd a nyelved olyan hangosan, ahogy csak tudod.",
+		"Nyelvcsettintés",
+		"Csettints a nyelveddel olyan hangosan, ahogy csak tudsz.",
 		""
 	],
 	"c239": [
@@ -736,12 +736,12 @@
 		""
 	],
 	"c240": [
-		"Hátrajz",
+		"Rajz a háton",
 		"Rajzolj valamit valaki hátára, és hagyd, hogy kitalálja, mi az.",
 		""
 	],
 	"c241": [
-		"Kémkedős játék",
+		"Látok valamit…",
 		"Játsszátok azt, hogy „én egy olyat látok, ami...”.",
 		""
 	],
@@ -787,7 +787,7 @@
 	],
 	"c250": [
 		"Tükröződés",
-		"Fotózd le egy pocsolya tükröződését.",
+		"Fotózz le egy tükröződést egy pocsolyában.",
 		""
 	],
 	"c251": [
@@ -982,7 +982,7 @@
 	],
 	"c298": [
 		"Cipős játék",
-		"Üljetek háttal egymásnak, mindenkinél legyen egy saját és egy a másiktól származó cipő. Minden kérdésnél annak a cipőjét emeljétek fel, akire igaz.",
+		"Üljetek háttal egymásnak, mindenkinél legyen egy cipő a sajátjából és egy a másikéból. Minden kérdésnél annak a cipőjét emeljétek fel, akire igaz.",
 		""
 	],
 	"c299": [
@@ -1036,7 +1036,7 @@
 		""
 	],
 	"c309": [
-		"Bekötött szemes smink",
+		"Smink bekötött szemmel",
 		"Sminkeljen ki valaki, akinek be van kötve a szeme.",
 		""
 	],
@@ -1066,8 +1066,8 @@
 		""
 	],
 	"c315": [
-		"Ki lenne a legvalószínűbb, hogy…?",
-		"Ketten vagy többen tegyetek fel olyan kérdéseket, mint „Ki tévedne el a legvalószínűbben?”, és egyszerre mutassatok rá az illetőre.",
+		"Ki az, aki a legnagyobb eséllyel…?",
+		"Ketten vagy többen tegyetek fel olyan kérdéseket, mint „Ki tévedne el a legnagyobb eséllyel?”, és egyszerre mutassatok rá az illetőre.",
 		""
 	],
 	"c316": [
@@ -1196,7 +1196,7 @@
 		""
 	],
 	"d001": [
-		"Bámészkodó párbaj",
+		"Farkasszemnézés",
 		"Nézz valakinek egyenesen a szemébe 30 másodpercig nevetés nélkül. Aki elneveti magát, veszít.",
 		""
 	],
@@ -1237,12 +1237,12 @@
 	],
 	"d009": [
 		"Énekeld vissza",
-		"Aki először jön, elénekel egy dalrészletet. A másik visszaénekli.",
+		"Aki kezd, elénekel egy dalrészletet. A másik visszaénekli.",
 		""
 	],
 	"d010": [
 		"Kő, papír, olló",
-		"Húzz követ, papírt vagy ollót, és mutasd meg. Aki nyer, azé a párbaj.",
+		"Válassz követ, papírt vagy ollót, és mutasd meg. Aki nyer, azé a párbaj.",
 		""
 	],
 	"d011": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Találd ki a szót",
-		"Aki először jön, tollat tart a fogai közt, és kimond egy könnyű szót. A másik kitalálja a szót.",
+		"Aki kezd, tollat tart a fogai közt, és kimond egy könnyű szót. A másik kitalálja a szót.",
 		""
 	],
 	"d014": [

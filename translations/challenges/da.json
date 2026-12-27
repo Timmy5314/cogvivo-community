@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
 	"c000": [
-		"Træk din skøreste grimasse",
-		"Lav den skøreste grimasse, du kan, og tag en selfie. Skæl med øjnene, stik tungen ud, grisenæse: alt er tilladt. Jo skørere, jo flere stjerner.",
+		"Lav din skøreste grimasse",
+		"Lav den skøreste grimasse, du kan, og tag en selfie. Skel med øjnene, stik tungen ud, grisenæse: alt er tilladt. Jo skørere, jo flere stjerner.",
 		""
 	],
 	"c002": [
 		"Citron-pokerface",
-		"Bid i en citronbåd, og hold ansigtet roligt i 10 sekunder. Én grimasse, og du har tabt.",
+		"Bid i en citronbåd, og hold masken i 10 sekunder. Én grimasse, og du har tabt.",
 		""
 	],
 	"c004": [
 		"Emoji-ansigter",
-		"Kopiér disse fem emojis kun med dit ansigt: 😱 🤨 😴 🤢 😍",
+		"Efterlign disse fem emojis kun med ansigtet: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -77,13 +77,13 @@
 	],
 	"c049": [
 		"En andens outfit",
-		"Tag en outfit på, som tilhører en anden.",
+		"Tag et outfit på, som tilhører en anden.",
 		""
 	],
 	"c050": [
 		"Gæt, hvem jeg er",
 		"Efterlign tre personer, du kender, for eksempel hvordan de griner eller taler, og lad dem gætte, hvem der er hvem.",
-		"Vær sjov, ikke ond."
+		"Vær sød, ikke ond."
 	],
 	"c051": [
 		"Vink til en fremmed",
@@ -112,7 +112,7 @@
 	],
 	"c094": [
 		"Spejl mig",
-		"I 30 sekunder kopierer du alt, hvad personen overfor gør, som et spejl, mens vedkommende gør det sværere og sværere.",
+		"I 30 sekunder efterligner du alt, hvad personen overfor gør, som et spejl, mens vedkommende gør det sværere og sværere.",
 		""
 	],
 	"c098": [
@@ -122,7 +122,7 @@
 	],
 	"c099": [
 		"Dans med venner",
-		"Lav en dans sammen med dine venner.",
+		"Dans sammen med dine venner.",
 		""
 	],
 	"c101": [
@@ -201,7 +201,7 @@
 		""
 	],
 	"c117": [
-		"Kæledyrskunst",
+		"Kæledyrstrick",
 		"Vis det trick, dit kæledyr kan.",
 		""
 	],
@@ -227,7 +227,7 @@
 	],
 	"c123": [
 		"Falsk fødselsdag",
-		"Når du spiser ude, så fortæl restauranten, at det er en fødselsdag, selvom det ikke er det.",
+		"Når du spiser ude, så fortæl restauranten, at en ved bordet har fødselsdag, selvom det ikke passer.",
 		""
 	],
 	"c124": [
@@ -368,7 +368,7 @@
 	"c153": [
 		"Fang slikket",
 		"Kast et stykke slik op i luften, og grib det med munden.",
-		"Brug et lille, blødt slik."
+		"Brug et lille, blødt stykke slik."
 	],
 	"c154": [
 		"Papirkugle-skud",
@@ -386,8 +386,8 @@
 		""
 	],
 	"c157": [
-		"Gave bare sådan",
-		"Køb en lille gave til en, bare sådan.",
+		"En gave, bare fordi",
+		"Køb en lille gave til en, bare fordi.",
 		""
 	],
 	"c158": [
@@ -412,16 +412,16 @@
 	],
 	"c165": [
 		"Dans med dine forældre",
-		"Lav en dans sammen med din far eller mor.",
+		"Dans sammen med din far eller mor.",
 		""
 	],
 	"c166": [
-		"Isspandsudfordringen",
+		"Ice Bucket Challenge",
 		"Hæld en spand isvand over hovedet.",
 		""
 	],
 	"c167": [
-		"Mannequin-udfordringen",
+		"Mannequin Challenge",
 		"Frys midt i en bevægelse sammen med dine venner, mens kameraet går forbi.",
 		""
 	],
@@ -431,17 +431,17 @@
 		""
 	],
 	"c169": [
-		"Flaskekapsel-udfordringen",
-		"Spark proppen af en flaske uden at vælte flasken.",
+		"Bottle Cap Challenge",
+		"Spark låget af en flaske uden at vælte flasken.",
 		""
 	],
 	"c170": [
-		"Skift af tøj",
+		"Flip the Switch",
 		"Lyset slukkes, lyset tændes, og du og en anden har hinandens tøj på.",
 		""
 	],
 	"c171": [
-		"10-års-udfordringen",
+		"10 Year Challenge",
 		"Sæt et foto fra for 10 år siden ved siden af et foto fra nu.",
 		""
 	],
@@ -451,7 +451,7 @@
 		""
 	],
 	"c174": [
-		"Hviske-udfordringen",
+		"Whisper Challenge",
 		"Sæt høretelefoner på med høj musik, og gæt, hvad en siger til dig.",
 		""
 	],
@@ -471,8 +471,8 @@
 		""
 	],
 	"c178": [
-		"Suleste slik",
-		"Spis det suleste slik, du kan finde.",
+		"Sureste slik",
+		"Spis det sureste slik, du kan finde.",
 		""
 	],
 	"c179": [
@@ -481,8 +481,8 @@
 		""
 	],
 	"c180": [
-		"Andemund",
-		"Tag den overdrevne andemunds-selfie fra gamle dage.",
+		"Duckface",
+		"Tag den overdrevne duckface-selfie fra gamle dage.",
 		""
 	],
 	"c181": [
@@ -491,7 +491,7 @@
 		""
 	],
 	"c182": [
-		"Æblebob",
+		"Fang æblet",
 		"Fang et æble i et kar med vand uden at bruge hænderne.",
 		""
 	],
@@ -502,11 +502,11 @@
 	],
 	"c184": [
 		"Æggeroulette",
-		"Skiftes til at smadre et æg på hovedet. Ét æg er råt.",
+		"Smadr på skift et æg på hovedet. Ét æg er råt.",
 		""
 	],
 	"c185": [
-		"Tærte i ansigtet",
+		"Lagkage i hovedet",
 		"Skub en tallerken med flødeskum i en vens ansigt.",
 		""
 	],
@@ -541,13 +541,13 @@
 		""
 	],
 	"c192": [
-		"Snebolde-kamp",
-		"Tag en snebold-kamp.",
+		"Sneboldkamp",
+		"Tag en sneboldkamp.",
 		""
 	],
 	"c193": [
-		"Kanonkugle",
-		"Hop en kanonkugle.",
+		"Bombe i vandet",
+		"Hop i vandet, og lav en bombe.",
 		"Kun i dybt vand."
 	],
 	"c197": [
@@ -606,13 +606,13 @@
 		""
 	],
 	"c212": [
-		"Vrikkeøjne",
-		"Sæt vrikkeøjne på noget.",
+		"Rulleøjne",
+		"Sæt rulleøjne på noget.",
 		""
 	],
 	"c213": [
 		"Falsk slik",
-		"Giv en et slik, der i hemmelighed er noget helt andet.",
+		"Giv en et stykke slik, der i virkeligheden er noget helt andet.",
 		""
 	],
 	"c214": [
@@ -651,18 +651,18 @@
 		""
 	],
 	"c223": [
-		"Prutteprop",
-		"Sæt en prutteprop i gang.",
+		"Pruttepude",
+		"Få en pruttepude til at prutte.",
 		""
 	],
 	"c224": [
-		"Hvad pokker",
+		"What the Fluff",
 		"Hold et tæppe op, slip det og gem dig. Hvad gør din hund eller kat?",
 		""
 	],
 	"c225": [
-		"Kopiér dit kæledyr",
-		"Kopiér dit kæledyr.",
+		"Efterlign dit kæledyr",
+		"Efterlign dit kæledyr.",
 		""
 	],
 	"c226": [
@@ -687,7 +687,7 @@
 	],
 	"c230": [
 		"Bordtennisbold i et krus",
-		"Hop en bordtennisbold ned i et krus.",
+		"Få en bordtennisbold til at hoppe ned i et krus.",
 		""
 	],
 	"c231": [
@@ -716,8 +716,8 @@
 		""
 	],
 	"c236": [
-		"Smut en sten",
-		"Smut en sten over vandet.",
+		"Slå smut",
+		"Slå smut med en sten hen over vandet.",
 		""
 	],
 	"c237": [
@@ -842,12 +842,12 @@
 	],
 	"c261": [
 		"Kram",
-		"Giv en et kram, bare sådan.",
+		"Giv en et kram, bare fordi.",
 		""
 	],
 	"c262": [
 		"Blomst",
-		"Giv en en blomst.",
+		"Giv nogen en blomst.",
 		""
 	],
 	"c263": [
@@ -857,7 +857,7 @@
 	],
 	"c265": [
 		"Hjælp en",
-		"Hjælp en, bare sådan.",
+		"Hjælp en, bare fordi.",
 		""
 	],
 	"c267": [
@@ -881,8 +881,8 @@
 		""
 	],
 	"c278": [
-		"Du er anholdt",
-		"Lav ILLIT's dans: kast kasketten, ryst benet, blæs i fløjten, og afslut med en fingerpistol.",
+		"You're Under Arrest",
+		"Lav ILLITs dans: kast kasketten, ryst benet, blæs i fløjten, og afslut med en fingerpistol.",
 		""
 	],
 	"c279": [
@@ -891,7 +891,7 @@
 		""
 	],
 	"c280": [
-		"Det er tid!",
+		"It's time!",
 		"Genskab Mariah Careys It's time!-video.",
 		""
 	],
@@ -911,7 +911,7 @@
 		""
 	],
 	"c284": [
-		"Menneskelig juletræ",
+		"Menneskeligt juletræ",
 		"Pynt en som et juletræ.",
 		""
 	],
@@ -1011,7 +1011,7 @@
 		""
 	],
 	"c304": [
-		"Treben-løb",
+		"Trebensløb",
 		"Bind dit ben sammen med en andens, og løb sammen i mål.",
 		""
 	],
@@ -1042,7 +1042,7 @@
 	],
 	"c310": [
 		"Pude-outfit",
-		"Lav et outfit af en pude med et bælte om, og pos som på catwalken.",
+		"Lav et outfit af en pude med et bælte om, og posér som på catwalken.",
 		""
 	],
 	"c311": [
@@ -1066,8 +1066,8 @@
 		""
 	],
 	"c315": [
-		"Hvem ville helst…?",
-		"Stil to eller flere spørgsmål som ”Hvem ville helst fare vild?”, og peg alle på samme tid på personen.",
+		"Hvem ville nemmest…?",
+		"Vær to eller flere, stil spørgsmål som ”Hvem ville nemmest fare vild?”, og peg alle på personen på samme tid.",
 		""
 	],
 	"c316": [
@@ -1091,7 +1091,7 @@
 		""
 	],
 	"c320": [
-		"Ridderløb",
+		"Løb med en på ryggen",
 		"Tag nogen på ryggen, og løb om kap med et andet par til mål.",
 		""
 	],
@@ -1167,7 +1167,7 @@
 	],
 	"c337": [
 		"Klaver på gaden",
-		"Spil på et offentligt klaver, og film, hvem der er med.",
+		"Spil på et offentligt klaver, og film, hvem der slutter sig til.",
 		""
 	],
 	"c338": [
@@ -1201,12 +1201,12 @@
 		""
 	],
 	"d002": [
-		"Hold ansigtet",
+		"Hold masken",
 		"Vær alvorlig i 30 sekunder uden at grine.",
 		""
 	],
 	"d003": [
-		"Sur stirren",
+		"Surt blik",
 		"Giv en et rigtig surt blik uden at grine.",
 		""
 	],
@@ -1216,8 +1216,8 @@
 		""
 	],
 	"d005": [
-		"Kopiér emojien",
-		"I får begge den samme emoji og kopierer den.",
+		"Efterlign emojien",
+		"I får begge den samme emoji og efterligner den.",
 		""
 	],
 	"d006": [
@@ -1236,13 +1236,13 @@
 		""
 	],
 	"d009": [
-		"Syng det tilbage",
-		"Den, der går først, synger en del af en sang. Den anden synger den tilbage.",
+		"Syng efter",
+		"Den, der starter, synger en del af en sang. Den anden synger det samme bagefter.",
 		""
 	],
 	"d010": [
 		"Sten, saks, papir",
-		"Træk sten, saks eller papir, og vis det. Den, der vinder, vinder duellen.",
+		"Tegn sten, saks eller papir, og vis det. Den, der vinder, vinder duellen.",
 		""
 	],
 	"d011": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Gæt ordet",
-		"Den, der går først, holder en kuglepen mellem tænderne og siger et nemt ord. Den anden gætter ordet.",
+		"Den, der starter, holder en kuglepen mellem tænderne og siger et nemt ord. Den anden gætter ordet.",
 		""
 	],
 	"d014": [
@@ -1261,8 +1261,8 @@
 		""
 	],
 	"d015": [
-		"Fjollet stemme",
-		"Sig “jeg er sulten” med din fjolletste stemme.",
+		"Skøreste stemme",
+		"Sig “jeg er sulten” med din skøreste stemme.",
 		""
 	],
 	"d016": [

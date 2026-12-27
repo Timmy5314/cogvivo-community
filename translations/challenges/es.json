@@ -2,7 +2,7 @@
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
 	"c000": [
 		"Pon tu cara más rara",
-		"Pon la cara más rara que puedas y hazte un selfi. Bizquear, sacar la lengua, nariz de cerdito: todo vale. Cuanto más rara, más estrellas.",
+		"Pon la cara más rara que puedas y hazte una selfie. Bizquear, sacar la lengua, nariz de cerdito: todo vale. Cuanto más rara, más estrellas.",
 		""
 	],
 	"c002": [
@@ -22,7 +22,7 @@
 	],
 	"c008": [
 		"Adivina la frase",
-		"Alguien dice una frase sin sonido. Tú adivinas qué dijo.",
+		"Alguien dice una frase sin emitir sonido. Tú adivinas qué dijo.",
 		""
 	],
 	"c010": [
@@ -62,7 +62,7 @@
 	],
 	"c039": [
 		"Adivina la película",
-		"Actúa una película. Los espectadores adivinan cuál es.",
+		"Representa una película. Los espectadores adivinan cuál es.",
 		""
 	],
 	"c046": [
@@ -122,7 +122,7 @@
 	],
 	"c099": [
 		"Baile con amigos",
-		"Hagan un baile tú y tus amigos.",
+		"Haz un baile con tus amigos.",
 		""
 	],
 	"c101": [
@@ -232,7 +232,7 @@
 	],
 	"c124": [
 		"Pantalla rota",
-		"Pon una foto de una pantalla estrellada como fondo en el celular de alguien de tu casa.",
+		"Pon una foto de una pantalla rota como fondo en el teléfono de alguien de tu casa.",
 		""
 	],
 	"c125": [
@@ -241,7 +241,7 @@
 		""
 	],
 	"c126": [
-		"Mouse descompuesto",
+		"El mouse no funciona",
 		"Pega un papelito debajo del mouse de alguien para que deje de funcionar.",
 		""
 	],
@@ -287,7 +287,7 @@
 	],
 	"c136": [
 		"La risa más loca",
-		"Deja oír tu risa más loca.",
+		"Suelta tu risa más loca.",
 		""
 	],
 	"c137": [
@@ -367,8 +367,8 @@
 	],
 	"c153": [
 		"Atrapa el dulce",
-		"Avienta un dulce hacia arriba y atrápalo con la boca.",
-		"Usa un dulce pequeño y suave."
+		"Lanza un dulce hacia arriba y atrápalo con la boca.",
+		"Usa un dulce pequeño y blando."
 	],
 	"c154": [
 		"Bolita a la basura",
@@ -477,12 +477,12 @@
 	],
 	"c179": [
 		"Tortillazo",
-		"Jueguen piedra, papel o tijera con la boca llena de agua. Quien pierde se lleva un golpe con una tortilla.",
+		"Juega a piedra, papel o tijera con la boca llena de agua. Quien pierde se lleva un golpe con una tortilla.",
 		""
 	],
 	"c180": [
 		"Duckface",
-		"Hazte el selfie exagerado con morritos de antes.",
+		"Hazte la selfie exagerada con morritos de antes.",
 		""
 	],
 	"c181": [
@@ -492,42 +492,42 @@
 	],
 	"c182": [
 		"Pescar manzanas",
-		"Saca una manzana de un tina de agua sin usar las manos.",
+		"Saca una manzana de una tina de agua sin usar las manos.",
 		""
 	],
 	"c183": [
-		"Brain freeze",
+		"Cerebro congelado",
 		"Cómete un helado lo más rápido que puedas.",
 		""
 	],
 	"c184": [
 		"Ruleta de huevos",
-		"Por turnos, rompan un huevo en su cabeza. Uno de los huevos está crudo.",
+		"Por turnos, cada uno se rompe un huevo en la cabeza. Uno de los huevos está crudo.",
 		""
 	],
 	"c185": [
 		"Tarta en la cara",
-		"Estampa un plato de nata en la cara de un amigo.",
+		"Estampa un plato de crema batida en la cara de un amigo.",
 		""
 	],
 	"c186": [
-		"What's in the box?",
+		"¿Qué hay en la caja?",
 		"Toca con los ojos cerrados lo que hay en la caja y adivina qué es.",
 		""
 	],
 	"c187": [
 		"Guerra de globos de agua",
-		"Hagan una guerra de globos de agua.",
+		"Haz una guerra de globos de agua.",
 		""
 	],
 	"c188": [
 		"Carrera de sacos",
-		"Hagan una carrera de sacos.",
+		"Haz una carrera de sacos.",
 		""
 	],
 	"c189": [
 		"Juego de las sillas",
-		"Jueguen al juego de las sillas.",
+		"Juega al juego de las sillas.",
 		""
 	],
 	"c190": [
@@ -537,16 +537,16 @@
 	],
 	"c191": [
 		"Escondite",
-		"Jueguen al escondite.",
+		"Juega al escondite.",
 		""
 	],
 	"c192": [
 		"Guerra de bolas de nieve",
-		"Hagan una guerra de bolas de nieve.",
+		"Haz una guerra de bolas de nieve.",
 		""
 	],
 	"c193": [
-		"Bomba",
+		"Salto en bomba",
 		"Tírate al agua haciendo la bomba.",
 		"Solo en agua profunda."
 	],
@@ -563,7 +563,7 @@
 	"c201": [
 		"Enterrado en la arena",
 		"Deja que te entierren en la arena.",
-		"La cabeza queda libre."
+		"Deja la cabeza fuera."
 	],
 	"c202": [
 		"Dominadas",
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Caramelo falso",
-		"Dale a alguien un caramelo que en secreto es otra cosa.",
+		"Dale a alguien un caramelo que en realidad es otra cosa.",
 		""
 	],
 	"c214": [
@@ -742,7 +742,7 @@
 	],
 	"c241": [
 		"Veo, veo",
-		"Jueguen a «veo, veo».",
+		"Juega a «veo, veo».",
 		""
 	],
 	"c242": [
@@ -778,7 +778,7 @@
 	"c248": [
 		"Rayo",
 		"Toma una foto de un rayo.",
-		"Solo desde dentro."
+		"Solo desde dentro de casa."
 	],
 	"c249": [
 		"Niebla",
@@ -917,7 +917,7 @@
 	],
 	"c285": [
 		"ASMR Tapping",
-		"Golpea lo más suave que puedas con las uñas sobre algo a tu alrededor. ¿Quién hace el sonido más satisfactorio?",
+		"Da golpecitos con las uñas, lo más suave que puedas, sobre algo a tu alrededor. ¿Quién hace el sonido más satisfactorio?",
 		""
 	],
 	"c286": [
@@ -932,7 +932,7 @@
 	],
 	"c288": [
 		"ASMR Brush",
-		"Pasa despacio una brocha suave por el micrófono del móvil. ¿Quién hace el sonido más relajante?",
+		"Pasa despacio una brocha suave por el micrófono del teléfono. ¿Quién hace el sonido más relajante?",
 		""
 	],
 	"c289": [
@@ -952,7 +952,7 @@
 	],
 	"c292": [
 		"Jingle Bell Rock Brazil",
-		"Haced todos juntos el baile navideño de Jingle Bell Rock Brazil.",
+		"Reúne a todos y haz con ellos el baile navideño de Jingle Bell Rock Brazil.",
 		""
 	],
 	"c293": [
@@ -967,12 +967,12 @@
 	],
 	"c295": [
 		"Pasa la naranja",
-		"Pasad una naranja de barbilla a barbilla, sin manos. Si se cae, volvéis a empezar.",
+		"Hay que pasar una naranja de barbilla a barbilla, sin manos. Si se cae, se empieza de nuevo.",
 		""
 	],
 	"c296": [
 		"Bean Boozled",
-		"Cómete una gominola de Bean Boozled. ¿Te ha tocado el sabor rico o el asqueroso?",
+		"Cómete un caramelo de Bean Boozled. ¿Te ha tocado el sabor rico o el asqueroso?",
 		""
 	],
 	"c297": [
@@ -982,7 +982,7 @@
 	],
 	"c298": [
 		"El juego del zapato",
-		"Sentaos espalda con espalda, cada uno con un zapato suyo y uno del otro. En cada pregunta, levantad el zapato de quien sea.",
+		"Siéntate espalda con espalda con otra persona, cada uno con un zapato suyo y uno del otro. En cada pregunta, se levanta el zapato de quien corresponda.",
 		""
 	],
 	"c299": [
@@ -991,8 +991,8 @@
 		""
 	],
 	"c300": [
-		"¿Gominola o real?",
-		"Alguien te pone dos cosas delante: una es comida de verdad y la otra es una gominola. Elige una y dale un mordisco.",
+		"¿Dulce o real?",
+		"Alguien te pone dos cosas delante: una es comida de verdad y la otra es un dulce. Elige una y dale un mordisco.",
 		""
 	],
 	"c301": [
@@ -1012,7 +1012,7 @@
 	],
 	"c304": [
 		"Carrera de tres piernas",
-		"Átate la pierna a la de otra persona y corred juntos hasta la meta.",
+		"Átate la pierna a la de otra persona y corre con ella hasta la meta.",
 		""
 	],
 	"c305": [
@@ -1032,7 +1032,7 @@
 	],
 	"c308": [
 		"Yoga en pareja",
-		"Haced una postura de yoga entre dos, como sostener a alguien en el aire con los pies.",
+		"Haz una postura de yoga entre dos, como sostener a alguien en el aire con los pies.",
 		""
 	],
 	"c309": [
@@ -1046,8 +1046,8 @@
 		""
 	],
 	"c311": [
-		"Arte con tortitas",
-		"Haz una tortita con forma de cara, animal o personaje. Los espectadores adivinan qué es.",
+		"Arte con pancakes",
+		"Haz un pancake con forma de cara, animal o personaje. Los espectadores adivinan qué es.",
 		""
 	],
 	"c312": [
@@ -1057,7 +1057,7 @@
 	],
 	"c313": [
 		"Casita de jengibre",
-		"Construye una casita de jengibre. Hacedlo juntos, pero cada uno con una sola mano.",
+		"Construye con alguien una casita de jengibre, pero cada uno con una sola mano.",
 		""
 	],
 	"c314": [
@@ -1067,12 +1067,12 @@
 	],
 	"c315": [
 		"¿Quién es más probable que…?",
-		"Entre dos o más, haced preguntas como «¿Quién es más probable que se pierda?» y señalad todos a la vez a la persona.",
+		"Entre dos o más, se hacen preguntas como «¿Quién es más probable que se pierda?» y todos señalan a la vez a la persona.",
 		""
 	],
 	"c316": [
 		"Carrera de carretillas",
-		"Uno camina con las manos y el otro le sujeta las piernas. Así corréis hasta la meta.",
+		"Uno camina con las manos y el otro le sujeta las piernas. A correr así hasta la meta.",
 		""
 	],
 	"c317": [
@@ -1092,7 +1092,7 @@
 	],
 	"c320": [
 		"Carrera a caballito",
-		"Lleva a alguien a caballito y haced una carrera contra otra pareja hasta la meta.",
+		"Lleva a alguien a caballito y echa una carrera contra otra pareja hasta la meta.",
 		""
 	],
 	"c321": [
@@ -1122,11 +1122,11 @@
 	],
 	"c326": [
 		"Party at the Beach",
-		"Haz el baile de Party at the Beach estés donde estés: en el salón, en la calle o en la nieve.",
+		"Haz el baile de Party at the Beach estés donde estés: en la sala, en la calle o en la nieve.",
 		""
 	],
 	"c327": [
-		"Pilla al ladrón",
+		"Atrapa al ladrón",
 		"Deja algo a la vista y graba cuál de tus amigos se lo lleva.",
 		""
 	],
@@ -1182,12 +1182,12 @@
 	],
 	"c340": [
 		"Passing the Phone",
-		"Di algo gracioso o cruel sobre alguien sin decir su nombre. Luego pásale el móvil a esa persona.",
+		"Di algo gracioso o cruel sobre alguien sin decir su nombre. Luego pásale el teléfono a esa persona.",
 		""
 	],
 	"c341": [
 		"Whipped Cream Challenge",
-		"Échate nata montada en la mano, date un golpe en el brazo con la otra mano y atrapa la nata con la boca.",
+		"Échate crema batida en la mano, date un golpe en el brazo con la otra mano y atrapa la crema con la boca.",
 		""
 	],
 	"c342": [
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Adivina el animal",
-		"Imita un animal sin sonido. Gana quien sea más claro.",
+		"Imita un animal sin hacer ruido. Gana quien sea más claro.",
 		""
 	],
 	"d008": [
@@ -1237,7 +1237,7 @@
 	],
 	"d009": [
 		"Canta después de mí",
-		"Quien va primero canta un pedazo de una canción. El otro la repite cantando.",
+		"Quien empieza canta un pedazo de una canción. El otro lo canta después.",
 		""
 	],
 	"d010": [
@@ -1252,12 +1252,12 @@
 	],
 	"d012": [
 		"Adivina la palabra",
-		"Quien va primero sostiene una pluma entre los dientes y dice una palabra fácil. El otro adivina la palabra.",
+		"Quien empieza sostiene un bolígrafo entre los dientes y dice una palabra fácil. El otro adivina la palabra.",
 		""
 	],
 	"d014": [
 		"La risa más loca",
-		"Deja oír tu risa más loca. Gana la risa más loca.",
+		"Suelta tu risa más loca. Gana la risa más loca.",
 		""
 	],
 	"d015": [

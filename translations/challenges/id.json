@@ -111,7 +111,7 @@
 		""
 	],
 	"c094": [
-		"Cermin",
+		"Jadi cermin",
 		"Selama 30 detik, tiru persis semua yang dilakukan orang di depanmu seperti cermin, sementara ia membuatnya makin sulit.",
 		""
 	],
@@ -172,12 +172,12 @@
 	],
 	"c111": [
 		"Foto memalukan",
-		"Tunjukkan fotomu yang paling memalukan dari dulu.",
+		"Tunjukkan foto lamamu yang paling memalukan.",
 		""
 	],
 	"c112": [
-		"Tiru foto bayimu",
-		"Tiru foto bayimu semirip mungkin.",
+		"Tiru fotomu waktu bayi",
+		"Tiru fotomu waktu masih bayi semirip mungkin.",
 		""
 	],
 	"c113": [
@@ -261,7 +261,7 @@
 		""
 	],
 	"c130": [
-		"Cicip mata tertutup",
+		"Tebak rasa, mata tertutup",
 		"Dengan mata tertutup, cicipi apa yang diberikan seseorang dan tebak apa itu.",
 		"Bilang dulu kalau kamu alergi sesuatu."
 	],
@@ -361,7 +361,7 @@
 		""
 	],
 	"c152": [
-		"Tidak sepasang",
+		"Beda sebelah",
 		"Pakai dua sepatu atau dua kaus kaki yang berbeda.",
 		""
 	],
@@ -437,7 +437,7 @@
 	],
 	"c170": [
 		"Flip the Switch",
-		"Lampu mati, lampu nyala, dan kamu dan orang lain sudah memakai baju satu sama lain.",
+		"Lampu mati, lampu nyala, dan kamu sudah tukar baju dengan orang lain.",
 		""
 	],
 	"c171": [
@@ -467,7 +467,7 @@
 	],
 	"c177": [
 		"Lantainya lava",
-		"Teriak \"lantainya lava!\" dan semua orang harus turun dari lantai.",
+		"Teriak \"lantainya lava!\" dan semua orang tidak boleh menginjak lantai.",
 		""
 	],
 	"c178": [
@@ -491,7 +491,7 @@
 		""
 	],
 	"c182": [
-		"Ambil apel",
+		"Gigit apel di air",
 		"Ambil apel dari baskom air tanpa pakai tangan.",
 		""
 	],
@@ -526,8 +526,8 @@
 		""
 	],
 	"c189": [
-		"Kursi musik",
-		"Main kursi musik.",
+		"Rebutan kursi",
+		"Main rebutan kursi diiringi musik.",
 		""
 	],
 	"c190": [
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Permen palsu",
-		"Kasih seseorang permen yang diam-diam ternyata sesuatu yang lain.",
+		"Kasih seseorang permen yang sebenarnya bukan permen sama sekali.",
 		""
 	],
 	"c214": [
@@ -627,7 +627,7 @@
 	],
 	"c217": [
 		"Tidak kelihatan",
-		"Pura-pura seseorang tidak kelihatan.",
+		"Bersikaplah seolah-olah seseorang tidak kelihatan.",
 		""
 	],
 	"c218": [
@@ -696,8 +696,8 @@
 		""
 	],
 	"c232": [
-		"Manusia salju",
-		"Bikin manusia salju.",
+		"Boneka salju",
+		"Bikin boneka salju.",
 		""
 	],
 	"c233": [
@@ -726,8 +726,8 @@
 		""
 	],
 	"c238": [
-		"Decak lidah",
-		"Decakkan lidahmu sekeras mungkin.",
+		"Bunyikan Lidah",
+		"Bunyikan lidahmu (\"klok!\") sekeras mungkin.",
 		""
 	],
 	"c239": [
@@ -1056,7 +1056,7 @@
 		""
 	],
 	"c313": [
-		"Rumah jahe",
+		"Rumah kue jahe",
 		"Buat rumah kue jahe bersama, tapi masing-masing hanya pakai satu tangan.",
 		""
 	],
@@ -1072,7 +1072,7 @@
 	],
 	"c316": [
 		"Lomba gerobak dorong",
-		"Satu orang berjalan dengan tangan, yang lain memegang kakinya. Begitu kalian lari ke garis finis.",
+		"Satu orang berjalan dengan tangan, yang lain memegang kakinya. Balapan seperti itu sampai garis finis.",
 		""
 	],
 	"c317": [
@@ -1117,7 +1117,7 @@
 	],
 	"c325": [
 		"Tarian Scuba",
-		"Lakukan tarian Scuba, tarian besar Piala Dunia tahun ini.",
+		"Lakukan tarian Scuba, tarian yang heboh di Piala Dunia tahun ini.",
 		""
 	],
 	"c326": [
@@ -1196,7 +1196,7 @@
 		""
 	],
 	"d001": [
-		"Lomba tatap",
+		"Adu tatap mata",
 		"Tatap mata seseorang selama 30 detik tanpa tertawa. Yang tertawa kalah.",
 		""
 	],
@@ -1237,7 +1237,7 @@
 	],
 	"d009": [
 		"Nyanyikan ulang",
-		"Yang duluan menyanyikan sepotong lagu. Yang lain menyanyikannya ulang.",
+		"Pemain pertama menyanyikan sepotong lagu. Pemain kedua menyanyikannya ulang.",
 		""
 	],
 	"d010": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Tebak kata",
-		"Yang duluan menjepit pulpen di antara gigi dan mengucapkan kata yang mudah. Yang lain menebak katanya.",
+		"Pemain pertama menjepit pulpen di antara gigi dan mengucapkan kata yang mudah. Pemain kedua menebak katanya.",
 		""
 	],
 	"d014": [

@@ -6,8 +6,8 @@
 		""
 	],
 	"c002": [
-		"Muka Poker Lemon",
-		"Gigit seiris limau dan kekalkan muka selamba selama 10 saat. Sekali berkerut, anda kalah.",
+		"Muka Selamba Lemon",
+		"Gigit seiris lemon dan kekalkan muka selamba selama 10 saat. Sekali berkerut, anda kalah.",
 		""
 	],
 	"c004": [
@@ -106,12 +106,12 @@
 		""
 	],
 	"c080": [
-		"Pusing Botol",
-		"Pusingkan botol plastik berisi sedikit air supaya mendarat tegak. Berapa kali berturut-turut anda berjaya?",
+		"Lambung Botol",
+		"Lambung botol plastik berisi sedikit air supaya berpusing dan mendarat tegak. Berapa kali berturut-turut anda berjaya?",
 		""
 	],
 	"c094": [
-		"Cermin Saya",
+		"Jadi Cermin",
 		"Selama 30 saat, tiru semua yang dilakukan orang di hadapan anda seperti cermin, sementara dia terus menyukarkannya.",
 		""
 	],
@@ -176,8 +176,8 @@
 		""
 	],
 	"c112": [
-		"Tiru Gambar Bayi Anda",
-		"Tiru semula gambar bayi anda setepat yang boleh.",
+		"Tiru Gambar Anda Semasa Bayi",
+		"Tiru semula gambar anda semasa bayi setepat yang boleh.",
 		""
 	],
 	"c113": [
@@ -212,7 +212,7 @@
 	],
 	"c119": [
 		"Buat Terkejut",
-		"Bersembunyi dan kejutkan kawan atau teman serumah. Bukan semasa mereka di tangga.",
+		"Bersembunyi dan kejutkan kawan atau teman serumah. Jangan buat semasa dia di tangga.",
 		""
 	],
 	"c120": [
@@ -227,7 +227,7 @@
 	],
 	"c123": [
 		"Hari Jadi Palsu",
-		"Apabila makan di luar, beritahu restoran bahawa hari jadi seseorang walaupun bukan.",
+		"Apabila makan di luar, beritahu restoran bahawa hari itu hari jadi seseorang, walaupun sebenarnya bukan.",
 		""
 	],
 	"c124": [
@@ -252,7 +252,7 @@
 	],
 	"c128": [
 		"Si Peniru",
-		"Selama seminit, ulang semua yang dikatakan abang, kakak atau kawan anda.",
+		"Selama seminit, ulang semua yang dikatakan adik-beradik atau kawan anda.",
 		""
 	],
 	"c129": [
@@ -361,7 +361,7 @@
 		""
 	],
 	"c152": [
-		"Pasangan Tak Sepadan",
+		"Lain Sebelah",
 		"Pakai dua kasut atau stoking yang berbeza.",
 		""
 	],
@@ -407,7 +407,7 @@
 	],
 	"c164": [
 		"Perang Bantal",
-		"Berperang bantal dengan abang, kakak atau kawan anda.",
+		"Berperang bantal dengan adik-beradik atau kawan anda.",
 		""
 	],
 	"c165": [
@@ -422,7 +422,7 @@
 	],
 	"c167": [
 		"Cabaran Patung",
-		"Beku di tengah gerakan bersama kawan-kawan sementara kamera berjalan melepasi.",
+		"Kaku di tengah gerakan bersama kawan-kawan sementara kamera lalu di hadapan anda.",
 		""
 	],
 	"c168": [
@@ -436,8 +436,8 @@
 		""
 	],
 	"c170": [
-		"Tukar Suis",
-		"Lampu padam, lampu pasang, dan anda serta seseorang lagi memakai pakaian satu sama lain.",
+		"Flip the Switch",
+		"Lampu padam, lampu pasang, dan anda serta seseorang lagi sudah bertukar pakaian.",
 		""
 	],
 	"c171": [
@@ -446,8 +446,8 @@
 		""
 	],
 	"c172": [
-		"Main Gelung Tisu Tandas",
-		"Pastikan gelung tisu tandas kekal di udara dengan kaki, seperti bola sepak.",
+		"Timbang Tisu Tandas",
+		"Timbang gulungan tisu tandas dengan kaki, seperti bola sepak.",
 		""
 	],
 	"c174": [
@@ -466,8 +466,8 @@
 		""
 	],
 	"c177": [
-		"Lantai Ialah Lava",
-		"Jerit \"lantai ialah lava!\" dan semua orang mesti turun dari lantai.",
+		"Lantai Ini Lava",
+		"Jerit \"lantai ini lava!\" dan semua orang tak boleh pijak lantai.",
 		""
 	],
 	"c178": [
@@ -491,12 +491,12 @@
 		""
 	],
 	"c182": [
-		"Menangkap Epal",
+		"Gigit Epal dalam Air",
 		"Ambil epal dari dalam besen air tanpa menggunakan tangan.",
 		""
 	],
 	"c183": [
-		"Otak Beku",
+		"Brain Freeze",
 		"Makan aiskrim secepat yang anda boleh.",
 		""
 	],
@@ -512,7 +512,7 @@
 	],
 	"c186": [
 		"Apa dalam Kotak?",
-		"Rasa dengan mata tertutup apa yang ada dalam kotak dan teka apa itu.",
+		"Raba dengan mata tertutup apa yang ada dalam kotak dan teka apa itu.",
 		""
 	],
 	"c187": [
@@ -521,8 +521,8 @@
 		""
 	],
 	"c188": [
-		"Lumba Karung",
-		"Adakan perlumbaan karung.",
+		"Lumba Lari dalam Guni",
+		"Adakan lumba lari dalam guni.",
 		""
 	],
 	"c189": [
@@ -532,7 +532,7 @@
 	],
 	"c190": [
 		"Limbo",
-		"Sejauh mana anda boleh merendah di bawah kayu?",
+		"Serendah mana anda boleh melepasi bawah kayu?",
 		""
 	],
 	"c191": [
@@ -546,8 +546,8 @@
 		""
 	],
 	"c193": [
-		"Terjun Bola Meriam",
-		"Terjun gaya bola meriam.",
+		"Terjun Gaya Bom",
+		"Terjun ke dalam air gaya bom.",
 		"Hanya di air yang dalam."
 	],
 	"c197": [
@@ -563,11 +563,11 @@
 	"c201": [
 		"Tertimbus dalam Pasir",
 		"Biar diri anda ditimbus dalam pasir.",
-		"Pastikan kepala anda bebas."
+		"Pastikan kepala anda tidak ditimbus."
 	],
 	"c202": [
-		"Tendang Bola Tinggi",
-		"Berapa kali anda boleh mengekalkan bola di udara?",
+		"Timbang Bola",
+		"Berapa kali anda boleh menimbang bola?",
 		""
 	],
 	"c203": [
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Gula-gula Palsu",
-		"Beri seseorang gula-gula yang sebenarnya diam-diam sesuatu yang lain.",
+		"Beri seseorang gula-gula yang sebenarnya bukan gula-gula langsung.",
 		""
 	],
 	"c214": [
@@ -656,7 +656,7 @@
 		""
 	],
 	"c224": [
-		"Apa Tu Gebu?",
+		"What the Fluff",
 		"Angkat selimut, jatuhkan dan sembunyi. Apa yang dibuat anjing atau kucing anda?",
 		""
 	],
@@ -697,7 +697,7 @@
 	],
 	"c232": [
 		"Orang Salji",
-		"Bina seorang orang salji.",
+		"Buat orang salji.",
 		""
 	],
 	"c233": [
@@ -716,8 +716,8 @@
 		""
 	],
 	"c236": [
-		"Lastik Batu",
-		"Lastik batu melepasi permukaan air.",
+		"Batu Melantun di Air",
+		"Lontar batu supaya melantun di atas air.",
 		""
 	],
 	"c237": [
@@ -742,7 +742,7 @@
 	],
 	"c241": [
 		"Saya Nampak",
-		"Main \"saya nampak dengan mata kecil saya\".",
+		"Main teka-teki \"saya nampak sesuatu...\".",
 		""
 	],
 	"c242": [
@@ -752,7 +752,7 @@
 	],
 	"c243": [
 		"Siapa Ini?",
-		"Rasa dengan mata tertutup muka siapa ini.",
+		"Raba muka seseorang dengan mata tertutup dan teka siapa dia.",
 		""
 	],
 	"c244": [
@@ -871,8 +871,8 @@
 		""
 	],
 	"c276": [
-		"Gangguan Permainan Paling Pelik",
-		"Tunjukkan gangguan paling pelik yang anda temui dalam permainan.",
+		"Glitch Game Paling Pelik",
+		"Tunjukkan glitch paling pelik yang anda jumpa dalam game.",
 		""
 	],
 	"c277": [
@@ -881,7 +881,7 @@
 		""
 	],
 	"c278": [
-		"Awak Ditahan",
+		"You're Under Arrest",
 		"Buat tarian ILLIT: lambung topi, goyang kaki, tiup wisel dan tamatkan dengan pistol jari.",
 		""
 	],
@@ -891,7 +891,7 @@
 		""
 	],
 	"c280": [
-		"Sudah Tiba Masanya!",
+		"It's time!",
 		"Tiru semula video It's time! Mariah Carey.",
 		""
 	],
@@ -907,7 +907,7 @@
 	],
 	"c283": [
 		"Hadiah Palsu",
-		"Bungkus sesuatu yang bodoh dan berikan sebagai hadiah.",
+		"Bungkus sesuatu yang mengarut dan berikan sebagai hadiah.",
 		""
 	],
 	"c284": [
@@ -936,8 +936,8 @@
 		""
 	],
 	"c289": [
-		"Peluk Abang Ipar Anda",
-		"Peluk abang ipar anda secara tiba-tiba.",
+		"Peluk Ipar Anda",
+		"Peluk ipar anda secara tiba-tiba.",
 		""
 	],
 	"c290": [
@@ -966,8 +966,8 @@
 		""
 	],
 	"c295": [
-		"Hantar oren",
-		"Hantar oren dari dagu ke dagu tanpa tangan. Kalau jatuh, mula semula.",
+		"Oper oren",
+		"Oper oren dari dagu ke dagu tanpa tangan. Kalau jatuh, mula semula.",
 		""
 	],
 	"c296": [
@@ -991,7 +991,7 @@
 		""
 	],
 	"c300": [
-		"Gula-gula atau betul?",
+		"Gula-gula atau makanan betul?",
 		"Seseorang letak dua benda di depan anda: satu makanan sebenar, satu lagi gula-gula jeli. Pilih satu dan gigit.",
 		""
 	],
@@ -1056,7 +1056,7 @@
 		""
 	],
 	"c313": [
-		"Rumah halia",
+		"Rumah biskut halia",
 		"Bina rumah biskut halia bersama, tetapi setiap orang hanya guna sebelah tangan.",
 		""
 	],
@@ -1117,7 +1117,7 @@
 	],
 	"c325": [
 		"Tarian Scuba",
-		"Buat tarian Scuba, tarian besar Piala Dunia tahun ini.",
+		"Buat tarian Scuba, tarian paling hangat di Piala Dunia tahun ini.",
 		""
 	],
 	"c326": [
@@ -1196,7 +1196,7 @@
 		""
 	],
 	"d001": [
-		"Pertandingan Renung",
+		"Lawan Tenung Mata",
 		"Pandang mata seseorang terus selama 30 saat tanpa ketawa. Siapa ketawa, dia kalah.",
 		""
 	],
@@ -1207,12 +1207,12 @@
 	],
 	"d003": [
 		"Renungan Marah",
-		"Beri seseorang renungan yang benar-benar marah tanpa ketawa.",
+		"Renung seseorang dengan sangat marah tanpa ketawa.",
 		""
 	],
 	"d004": [
 		"Mata Anak Anjing",
-		"Beri seseorang pandangan yang benar-benar sedih tanpa ketawa.",
+		"Pandang seseorang dengan sangat sedih tanpa ketawa.",
 		""
 	],
 	"d005": [
@@ -1237,12 +1237,12 @@
 	],
 	"d009": [
 		"Nyanyi Balik",
-		"Yang pertama menyanyikan sebahagian lagu. Yang seorang lagi menyanyikannya semula.",
+		"Pemain pertama menyanyikan sebahagian lagu. Pemain kedua menyanyikannya semula.",
 		""
 	],
 	"d010": [
 		"Batu, Kertas, Gunting",
-		"Pilih batu, kertas atau gunting dan tunjukkan. Siapa menang, dia menang duel.",
+		"Lukis batu, kertas atau gunting dan tunjukkan. Siapa menang, dia menang duel.",
 		""
 	],
 	"d011": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Teka Perkataan",
-		"Yang pertama menggigit pen di antara giginya dan menyebut satu perkataan mudah. Yang seorang lagi meneka perkataan itu.",
+		"Pemain pertama menggigit pen di antara giginya dan menyebut satu perkataan mudah. Pemain kedua meneka perkataan itu.",
 		""
 	],
 	"d014": [

@@ -22,7 +22,7 @@
 	],
 	"c008": [
 		"Gjett setningen",
-		"Noen sier en setning uten lyd. Du gjetter hva det ble sagt.",
+		"Noen sier en setning uten lyd. Du gjetter hva som ble sagt.",
 		""
 	],
 	"c010": [
@@ -41,8 +41,8 @@
 		""
 	],
 	"c018": [
-		"Direktekommentator",
-		"Kommenter direkte som på sport mens noen gjør noe helt hverdagslig.",
+		"Sportskommentator",
+		"Kommenter som i en sportssending mens noen gjør noe helt hverdagslig.",
 		""
 	],
 	"c027": [
@@ -62,11 +62,11 @@
 	],
 	"c039": [
 		"Gjett filmen",
-		"Spill ut en film. Seerne gjetter hvilken film det er.",
+		"Spill en scene fra en film. Seerne gjetter hvilken film det er.",
 		""
 	],
 	"c046": [
-		"Verste selfie",
+		"Styggeste selfie",
 		"Send din styggeste selfie til noen du kjenner.",
 		""
 	],
@@ -201,7 +201,7 @@
 		""
 	],
 	"c117": [
-		"Kjæledyrkunst",
+		"Kjæledyrtriks",
 		"Vis trikset kjæledyret ditt kan.",
 		""
 	],
@@ -227,7 +227,7 @@
 	],
 	"c123": [
 		"Falsk bursdag",
-		"Når du spiser ute, si til restauranten at det er noens bursdag når det ikke er det.",
+		"Når du spiser ute, fortell på restauranten at noen har bursdag, selv om det ikke stemmer.",
 		""
 	],
 	"c124": [
@@ -242,7 +242,7 @@
 	],
 	"c126": [
 		"Ødelagt mus",
-		"Fest en lapp under musa til noens datamaskin slik at den slutter å virke.",
+		"Fest en lapp under datamusa til noen, slik at den slutter å virke.",
 		""
 	],
 	"c127": [
@@ -251,7 +251,7 @@
 		""
 	],
 	"c128": [
-		"Ape etter",
+		"Hermegås",
 		"Gjenta alt søsteren, broren eller vennen din sier i ett minutt.",
 		""
 	],
@@ -297,7 +297,7 @@
 	],
 	"c138": [
 		"Sprø frisyre",
-		"La noen sette håret ditt i den sprøeste stilen.",
+		"La noen gi deg den sprøeste frisyren.",
 		""
 	],
 	"c139": [
@@ -387,7 +387,7 @@
 	],
 	"c157": [
 		"Gave uten grunn",
-		"Kjøp en liten gave til noen, bare fordi.",
+		"Kjøp en liten gave til noen, helt uten grunn.",
 		""
 	],
 	"c158": [
@@ -407,7 +407,7 @@
 	],
 	"c164": [
 		"Putekrig",
-		"Ta et putekrig med søsteren, broren eller en venn.",
+		"Ha putekrig med søsteren, broren eller en venn.",
 		""
 	],
 	"c165": [
@@ -416,12 +416,12 @@
 		""
 	],
 	"c166": [
-		"Isbøtte-utfordringen",
+		"Ice Bucket Challenge",
 		"Hell en bøtte isvann over hodet.",
 		""
 	],
 	"c167": [
-		"Mannekeng-utfordringen",
+		"Mannequin Challenge",
 		"Frys midt i en bevegelse sammen med vennene dine mens kameraet går forbi.",
 		""
 	],
@@ -436,7 +436,7 @@
 		""
 	],
 	"c170": [
-		"Skift klær",
+		"Flip the Switch",
 		"Lyset av, lyset på, og du og noen andre har på dere hverandres klær.",
 		""
 	],
@@ -451,7 +451,7 @@
 		""
 	],
 	"c174": [
-		"Hviske-utfordringen",
+		"Whisper Challenge",
 		"Ta på hodetelefoner med høy musikk og gjett hva noen sier til deg.",
 		""
 	],
@@ -481,8 +481,8 @@
 		""
 	],
 	"c180": [
-		"Andefjes",
-		"Ta den overdrevne andefjes-selfien fra gamle dager.",
+		"Duckface",
+		"Ta den overdrevne duckface-selfien fra gamle dager.",
 		""
 	],
 	"c181": [
@@ -496,7 +496,7 @@
 		""
 	],
 	"c183": [
-		"Isfrysing",
+		"Hjernefrys",
 		"Spis en is så fort du kan.",
 		""
 	],
@@ -506,7 +506,7 @@
 		""
 	],
 	"c185": [
-		"Kakefjes",
+		"Kake i fjeset",
 		"Dytt en tallerken med pisket krem i ansiktet til en venn.",
 		""
 	],
@@ -517,17 +517,17 @@
 	],
 	"c187": [
 		"Vannballongkrig",
-		"Ta en vannballongkrig.",
+		"Ha vannballongkrig.",
 		""
 	],
 	"c188": [
 		"Sekkeløp",
-		"Ta et sekkeløp.",
+		"Arranger et sekkeløp.",
 		""
 	],
 	"c189": [
-		"Stoledans",
-		"Lek stoledans.",
+		"Stolleken",
+		"Lek stolleken.",
 		""
 	],
 	"c190": [
@@ -542,12 +542,12 @@
 	],
 	"c192": [
 		"Snøballkrig",
-		"Ta en snøballkrig.",
+		"Ha snøballkrig.",
 		""
 	],
 	"c193": [
-		"Kanonkule",
-		"Hopp en kanonkule.",
+		"Hopp bombe",
+		"Hopp bombe i vannet.",
 		"Bare i dypt vann."
 	],
 	"c197": [
@@ -606,13 +606,13 @@
 		""
 	],
 	"c212": [
-		"Gluggøyne",
-		"Lim gluggøyne på noe.",
+		"Rulleøyne",
+		"Lim rulleøyne på noe.",
 		""
 	],
 	"c213": [
 		"Falskt godteri",
-		"Gi noen et godteri som i hemmelighet er noe helt annet.",
+		"Gi noen et godteri som egentlig er noe helt annet.",
 		""
 	],
 	"c214": [
@@ -622,7 +622,7 @@
 	],
 	"c215": [
 		"Barberskum",
-		"Legg barberskum i hånden til noen som sover og kil dem på nesa.",
+		"Legg barberskum i hånden til noen som sover, og kil vedkommende på nesa.",
 		""
 	],
 	"c217": [
@@ -632,16 +632,16 @@
 	],
 	"c218": [
 		"Feil navn",
-		"Bli ved å kalle noen ved feil navn.",
+		"Kall noen ved feil navn hele tiden.",
 		""
 	],
 	"c219": [
-		"Få dem til å tro det",
+		"Få noen til å tro det",
 		"Få noen til å tro på noe som ikke er sant.",
 		""
 	],
 	"c220": [
-		"Falsk insekt",
+		"Falskt insekt",
 		"Skrem noen med et falskt insekt.",
 		""
 	],
@@ -652,17 +652,17 @@
 	],
 	"c223": [
 		"Prompepute",
-		"Få en prompepute til å lyde.",
+		"Få en prompepute til å prompe.",
 		""
 	],
 	"c224": [
-		"Hva i all verden",
+		"What the Fluff",
 		"Hold opp et pledd, slipp det og gjem deg. Hva gjør hunden eller katten din?",
 		""
 	],
 	"c225": [
-		"Ape etter kjæledyret",
-		"Ape etter kjæledyret ditt.",
+		"Herm etter kjæledyret",
+		"Herm etter kjæledyret ditt.",
 		""
 	],
 	"c226": [
@@ -716,8 +716,8 @@
 		""
 	],
 	"c236": [
-		"Steinsprett",
-		"Sprett en stein over vannet.",
+		"Fiskesprett",
+		"Kast en stein så den spretter bortover vannet.",
 		""
 	],
 	"c237": [
@@ -737,7 +737,7 @@
 	],
 	"c240": [
 		"Ryggtegning",
-		"Tegn noe på ryggen til noen og la dem gjette hva det er.",
+		"Tegn noe på ryggen til noen og la vedkommende gjette hva det er.",
 		""
 	],
 	"c241": [
@@ -842,7 +842,7 @@
 	],
 	"c261": [
 		"Klem",
-		"Gi noen en klem, bare fordi.",
+		"Gi noen en klem, helt uten grunn.",
 		""
 	],
 	"c262": [
@@ -857,11 +857,11 @@
 	],
 	"c265": [
 		"Hjelp noen",
-		"Hjelp noen, bare fordi.",
+		"Hjelp noen, helt uten grunn.",
 		""
 	],
 	"c267": [
-		"Få dem til å le",
+		"Få noen til å le",
 		"Få noen til å le.",
 		""
 	],
@@ -877,7 +877,7 @@
 	],
 	"c277": [
 		"GTA i det virkelige liv",
-		"Spill ut et GTA-øyeblikk i virkeligheten.",
+		"Gjenskap et GTA-øyeblikk i virkeligheten.",
 		""
 	],
 	"c278": [
@@ -891,7 +891,7 @@
 		""
 	],
 	"c280": [
-		"Det er tid!",
+		"It's time!",
 		"Gjenskap Mariah Careys «It's time!»-video.",
 		""
 	],
@@ -902,7 +902,7 @@
 	],
 	"c282": [
 		"Kjæledyr med nissehue",
-		"Sett et nissehue på kjæledyret ditt.",
+		"Sett en nissehue på kjæledyret ditt.",
 		""
 	],
 	"c283": [
@@ -911,13 +911,13 @@
 		""
 	],
 	"c284": [
-		"Menneskejuletre",
+		"Menneskelig juletre",
 		"Pynt noen som et juletre.",
 		""
 	],
 	"c285": [
 		"ASMR Tapping",
-		"Tapp så mykt du kan med neglene på noe rundt deg. Hvem lager den mest tilfredsstillende tappelyden?",
+		"Bank så mykt du kan med neglene på noe rundt deg. Hvem lager den mest tilfredsstillende bankelyden?",
 		""
 	],
 	"c286": [
@@ -1011,7 +1011,7 @@
 		""
 	],
 	"c304": [
-		"Trebeint løp",
+		"Trebeinsløp",
 		"Bind beinet ditt sammen med noen andres, og løp sammen til mål.",
 		""
 	],
@@ -1037,12 +1037,12 @@
 	],
 	"c309": [
 		"Sminke med bind for øynene",
-		"La noen sminke deg mens de har bind for øynene.",
+		"La noen med bind for øynene sminke deg.",
 		""
 	],
 	"c310": [
 		"Pute-antrekk",
-		"Lag et antrekk av en pute med et belte rundt, og pos som på catwalken.",
+		"Lag et antrekk av en pute med et belte rundt, og poser som på catwalken.",
 		""
 	],
 	"c311": [
@@ -1066,8 +1066,8 @@
 		""
 	],
 	"c315": [
-		"Hvem er mest sannsynlig til å…?",
-		"Still to eller flere spørsmål som «Hvem er mest sannsynlig til å gå seg vill?», og pek alle samtidig på personen.",
+		"Hvem kommer mest sannsynlig til å …?",
+		"Vær minst to, still spørsmål som «Hvem kommer mest sannsynlig til å gå seg vill?», og pek alle samtidig på personen.",
 		""
 	],
 	"c316": [
@@ -1077,7 +1077,7 @@
 	],
 	"c317": [
 		"Tommelkrig",
-		"Hekt fingrene dine i noen andres, og press tommelen deres ned i tre sekunder.",
+		"Hekt fingrene dine i motstanderens, og press tommelen ned i tre sekunder.",
 		""
 	],
 	"c318": [
@@ -1091,7 +1091,7 @@
 		""
 	],
 	"c320": [
-		"Ryggløp",
+		"Kappløp med noen på ryggen",
 		"Bær noen på ryggen, og løp om kapp med et annet par til mål.",
 		""
 	],
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Gjett dyret",
-		"Spill ut et dyr uten lyd. Den som er tydeligst, vinner.",
+		"Herm etter et dyr uten lyd. Den som er tydeligst, vinner.",
 		""
 	],
 	"d008": [
@@ -1236,13 +1236,13 @@
 		""
 	],
 	"d009": [
-		"Syng den tilbake",
-		"Den som starter, synger en del av en sang. Den andre synger den tilbake.",
+		"Syng etter",
+		"Den som starter, synger en del av en sang. Den andre synger etter.",
 		""
 	],
 	"d010": [
 		"Stein, saks, papir",
-		"Trekk stein, saks eller papir og vis det. Den som vinner, vinner duellen.",
+		"Tegn stein, saks eller papir og vis det. Den som vinner, vinner duellen.",
 		""
 	],
 	"d011": [
@@ -1261,8 +1261,8 @@
 		""
 	],
 	"d015": [
-		"Tullete stemme",
-		"Si «jeg er sulten» med den tulleste stemmen din.",
+		"Mest tullete stemme",
+		"Si «jeg er sulten» med den mest tullete stemmen din.",
 		""
 	],
 	"d016": [
@@ -1281,7 +1281,7 @@
 		""
 	],
 	"d019": [
-		"Beste og verste sko",
+		"Peneste og styggeste sko",
 		"Ta ett bilde av de peneste og de styggeste skoene dine side om side: pene til venstre, stygge til høyre.",
 		""
 	],

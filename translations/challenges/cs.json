@@ -17,7 +17,7 @@
 	],
 	"c007": [
 		"Zpomalený záběr",
-		"Dělej něco úplně obyčejného, třeba si češ vlasy nebo nalévej sklenici, 20 sekund v extrémním zpomalení, obličej včetně.",
+		"Dělej něco úplně obyčejného, třeba si češ vlasy nebo nalévej vodu do sklenice, 20 sekund v extrémním zpomalení, včetně obličeje.",
 		""
 	],
 	"c008": [
@@ -26,7 +26,7 @@
 		""
 	],
 	"c010": [
-		"Přetáčení zpět",
+		"Pozpátku",
 		"Natoč něco pozpátku, třeba jak si svlékáš bundu, a přehraj to obráceně, aby to vypadalo skoro normálně. Čím reálnější, tím líp.",
 		""
 	],
@@ -83,7 +83,7 @@
 	"c050": [
 		"Hádej, kdo jsem",
 		"Předveď tři lidi, které znáš, třeba jak se smějí nebo mluví, a nech je hádat, kdo je kdo.",
-		"Ať je to hodné, ne zlé."
+		"Hlavně v dobrém, ne ve zlém."
 	],
 	"c051": [
 		"Zamávej cizímu",
@@ -96,7 +96,7 @@
 		""
 	],
 	"c063": [
-		"Dlouho ticho",
+		"Dlouho jsme se neslyšeli",
 		"Napiš někomu, s kým ses dlouho neslyšel(a). Jedním klepnutím to sdílíš na WhatsAppu.",
 		""
 	],
@@ -151,7 +151,7 @@
 		""
 	],
 	"c107": [
-		"Obličej z lepenky",
+		"Obličej s izolepou",
 		"Nalep si na nos a tváře kousek lepicí pásky a udělej selfie.",
 		""
 	],
@@ -176,8 +176,8 @@
 		""
 	],
 	"c112": [
-		"Napodob svou fotku z miminka",
-		"Co nejpřesněji napodob svou fotku z miminka.",
+		"Napodob svou dětskou fotku",
+		"Co nejpřesněji napodob fotku, na které jsi ještě miminko.",
 		""
 	],
 	"c113": [
@@ -287,7 +287,7 @@
 	],
 	"c136": [
 		"Nejbláznivější smích",
-		"Vyprsk ten nejbláznivější smích.",
+		"Předveď ten nejbláznivější smích.",
 		""
 	],
 	"c137": [
@@ -422,7 +422,7 @@
 	],
 	"c167": [
 		"Mannequin Challenge",
-		"Zmraz se uprostřed pohybu s kamarády, zatímco kolem prochází kamera.",
+		"Ztuhněte s kamarády uprostřed pohybu, zatímco kolem prochází kamera.",
 		""
 	],
 	"c168": [
@@ -436,12 +436,12 @@
 		""
 	],
 	"c170": [
-		"Přepni to",
+		"Flip the Switch",
 		"Světlo zhasne, světlo se rozsvítí a ty a někdo další máte na sobě oblečení toho druhého.",
 		""
 	],
 	"c171": [
-		"Výzva 10 let",
+		"10 Year Challenge",
 		"Dej vedle sebe fotku z doby před 10 lety a fotku ze současnosti.",
 		""
 	],
@@ -606,8 +606,8 @@
 		""
 	],
 	"c212": [
-		"Kulaté oči",
-		"Nalep na něco kulaté očičko.",
+		"Pohyblivé oči",
+		"Nalep na něco pohyblivé oči.",
 		""
 	],
 	"c213": [
@@ -656,13 +656,13 @@
 		""
 	],
 	"c224": [
-		"Co to je za chlupáče",
+		"What the Fluff",
 		"Zvedni deku, pusť ji a schovej se. Co udělá tvůj pes nebo kočka?",
 		""
 	],
 	"c225": [
 		"Opičení po mazlíčkovi",
-		"Opičíš se po svém mazlíčkovi.",
+		"Opič se po svém mazlíčkovi.",
 		""
 	],
 	"c226": [
@@ -892,7 +892,7 @@
 	],
 	"c280": [
 		"It's time!",
-		"Zahraj video It's time! od Mariah Carey.",
+		"Napodob video It's time! od Mariah Carey.",
 		""
 	],
 	"c281": [
@@ -942,7 +942,7 @@
 	],
 	"c290": [
 		"Napodob opičku",
-		"Vyhoď plyšovou opičku do vzduchu. Všichni si musí lehnout přesně tak, jak dopadne.",
+		"Vyhoď plyšovou opičku do vzduchu. Všichni musí zaujmout přesně tu pózu, ve které dopadne.",
 		""
 	],
 	"c291": [
@@ -972,7 +972,7 @@
 	],
 	"c296": [
 		"Bean Boozled",
-		"Sněz fazolku z Bean Boozled. Trefil ses do dobré chuti, nebo do nechutné?",
+		"Sněz fazolku z Bean Boozled. Vyšla na tebe dobrá příchuť, nebo nechutná?",
 		""
 	],
 	"c297": [
@@ -981,13 +981,13 @@
 		""
 	],
 	"c298": [
-		"Botová hra",
+		"Hra s botami",
 		"Sedněte si zády k sobě, každý s jednou svou botou a jednou botou toho druhého. U každé otázky zvedněte botu toho, na koho to sedí.",
 		""
 	],
 	"c299": [
 		"Cup Song",
-		"Zopakuj rytmus s kelímkem z Cup Song, s kelímkem na stole.",
+		"Vyťukej kelímkem na stole rytmus z Cup Song.",
 		""
 	],
 	"c300": [
@@ -1066,8 +1066,8 @@
 		""
 	],
 	"c315": [
-		"Kdo by spíš…?",
-		"Ve dvou nebo víc si dávejte otázky jako „Kdo by se spíš ztratil?“ a všichni najednou ukažte na toho člověka.",
+		"Kdo by nejspíš…?",
+		"Ve dvou nebo ve víc lidech si dávejte otázky jako „Kdo by se nejspíš ztratil?“ a všichni najednou ukažte na toho člověka.",
 		""
 	],
 	"c316": [
@@ -1162,7 +1162,7 @@
 	],
 	"c336": [
 		"Zpívání na ulici",
-		"Zpívej venku a natoč, jak lidé reagují.",
+		"Zpívej na veřejnosti a natoč, jak lidé reagují.",
 		""
 	],
 	"c337": [
@@ -1177,7 +1177,7 @@
 	],
 	"c339": [
 		"Zavolat a popřát dobrou noc",
-		"Zavolej kamarádovi, jen abys mu popřál dobrou noc.",
+		"Zavolej kamarádovi jen proto, abyste si popřáli dobrou noc.",
 		"Potom se zeptej, jestli to můžeš zveřejnit."
 	],
 	"c340": [
@@ -1197,7 +1197,7 @@
 	],
 	"d001": [
 		"Soutěž v zírání",
-		"Dívej se někomu 30 sekund přímo do očí a nesmí se ti zasmát. Kdo se zasměje, prohrál.",
+		"Dívej se někomu 30 sekund přímo do očí a nezasměj se. Kdo se zasměje, prohrál.",
 		""
 	],
 	"d002": [
@@ -1207,12 +1207,12 @@
 	],
 	"d003": [
 		"Naštvaný pohled",
-		"Pohlédni na někoho opravdu naštvaně a nezasměj se.",
+		"Podívej se na někoho opravdu naštvaně a nezasměj se.",
 		""
 	],
 	"d004": [
 		"Psí oči",
-		"Pohlédni na někoho opravdu smutně a nezasměj se.",
+		"Podívej se na někoho opravdu smutně a nezasměj se.",
 		""
 	],
 	"d005": [
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Uhodni zvíře",
-		"Zahraj zvíře beze zvuku. Kdo je nejsrozumitelnější, vyhrává.",
+		"Zahraj zvíře beze zvuku. Kdo ho předvede nejlíp, vyhrává.",
 		""
 	],
 	"d008": [
@@ -1236,13 +1236,13 @@
 		""
 	],
 	"d009": [
-		"Zazpívej to zpátky",
-		"Kdo je na řadě první, zazpívá část písničky. Druhý ji zazpívá zpátky.",
+		"Zazpívej to po mně",
+		"Kdo začíná, zazpívá část písničky. Druhý ji po něm zopakuje.",
 		""
 	],
 	"d010": [
 		"Kámen, nůžky, papír",
-		"Vylosuj kámen, nůžky nebo papír a ukaž to. Kdo vyhraje, vyhrává souboj.",
+		"Nakresli kámen, nůžky nebo papír a ukaž to. Kdo vyhraje, vyhrává souboj.",
 		""
 	],
 	"d011": [
@@ -1257,12 +1257,12 @@
 	],
 	"d014": [
 		"Nejbláznivější smích",
-		"Vyprsk ten nejbláznivější smích. Vyhrává nejbláznivější smích.",
+		"Předveď ten nejbláznivější smích. Vyhrává nejbláznivější smích.",
 		""
 	],
 	"d015": [
-		"Nejpitomější hlas",
-		"Řekni „mám hlad“ svým nejpitomějším hlasem.",
+		"Nejpraštěnější hlas",
+		"Řekni „mám hlad“ svým nejpraštěnějším hlasem.",
 		""
 	],
 	"d016": [

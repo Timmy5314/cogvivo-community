@@ -22,7 +22,7 @@
 	],
 	"c008": [
 		"Đoán câu nói",
-		"Ai đó nói một câu không có tiếng. Bạn đoán xem họ đã nói gì.",
+		"Ai đó mấp máy môi nói một câu, không phát ra tiếng. Bạn đoán xem họ đã nói gì.",
 		""
 	],
 	"c010": [
@@ -111,7 +111,7 @@
 		""
 	],
 	"c094": [
-		"Gương soi",
+		"Bắt chước như gương",
 		"Trong 30 giây, bắt chước mọi động tác của người đối diện như một chiếc gương, trong khi họ cố làm khó hơn.",
 		""
 	],
@@ -141,13 +141,13 @@
 		""
 	],
 	"c104": [
-		"Cằm đôi",
-		"Chụp selfie với cái cằm đôi to nhất bạn có thể làm.",
+		"Nọng cằm",
+		"Chụp selfie với cái nọng cằm to nhất bạn có thể làm.",
 		""
 	],
 	"c106": [
-		"Mặt trên cửa sổ",
-		"Áp mặt phẳng vào cửa sổ và nhờ ai đó chụp ảnh từ phía bên kia.",
+		"Áp mặt vào cửa kính",
+		"Áp sát mặt vào cửa kính và nhờ ai đó chụp ảnh từ phía bên kia.",
 		""
 	],
 	"c107": [
@@ -212,12 +212,12 @@
 	],
 	"c119": [
 		"Hù ai đó",
-		"Trốn đi rồi hù một người bạn hoặc người ở cùng nhà. Không phải lúc họ đang ở cầu thang.",
+		"Trốn đi rồi hù một người bạn hoặc người ở cùng nhà. Đừng hù lúc họ đang ở cầu thang.",
 		""
 	],
 	"c120": [
 		"Siêu trộm",
-		"Lén lấy một món đồ của bạn mà họ không để ý, rồi trả lại.",
+		"Lén lấy một món đồ của một người bạn mà họ không hay biết, rồi trả lại.",
 		""
 	],
 	"c121": [
@@ -261,7 +261,7 @@
 		""
 	],
 	"c130": [
-		"Thử vị bịt mắt",
+		"Bịt mắt đoán món",
 		"Nhắm mắt nếm món ai đó đưa cho và đoán đó là gì.",
 		"Hãy nói trước nếu bạn bị dị ứng với thứ gì."
 	],
@@ -276,7 +276,7 @@
 		""
 	],
 	"c133": [
-		"Bạn trang điểm cho bạn",
+		"Nhờ bạn bè trang điểm",
 		"Để một người bạn trang điểm cho bạn.",
 		""
 	],
@@ -361,7 +361,7 @@
 		""
 	],
 	"c152": [
-		"Cặp lệch",
+		"Đôi cọc cạch",
 		"Mang hai chiếc giày hoặc hai chiếc tất khác nhau.",
 		""
 	],
@@ -481,7 +481,7 @@
 		""
 	],
 	"c180": [
-		"Mặt vịt",
+		"Môi vịt",
 		"Chụp lại tấm selfie môi vịt quá đà ngày xưa.",
 		""
 	],
@@ -517,7 +517,7 @@
 	],
 	"c187": [
 		"Đánh nhau bằng bóng nước",
-		"Chơi trận đánh nhau bằng bóng nước.",
+		"Chơi ném bóng nước.",
 		""
 	],
 	"c188": [
@@ -542,7 +542,7 @@
 	],
 	"c192": [
 		"Ném tuyết",
-		"Chơi trận ném tuyết.",
+		"Chơi ném tuyết.",
 		""
 	],
 	"c193": [
@@ -576,7 +576,7 @@
 		""
 	],
 	"c204": [
-		"Mặt tất quần",
+		"Quần tất trùm đầu",
 		"Kéo một chiếc quần tất trùm lên đầu và chụp selfie.",
 		""
 	],
@@ -606,7 +606,7 @@
 		""
 	],
 	"c212": [
-		"Mắt tròn xoe",
+		"Mắt nhựa lắc",
 		"Dán đôi mắt nhựa lên một thứ gì đó.",
 		""
 	],
@@ -632,7 +632,7 @@
 	],
 	"c218": [
 		"Gọi sai tên",
-		"Cứ gọi ai đó bằng tên sai.",
+		"Cứ gọi sai tên ai đó mãi.",
 		""
 	],
 	"c219": [
@@ -687,7 +687,7 @@
 	],
 	"c230": [
 		"Bóng bàn vào cốc",
-		"Nảy một quả bóng bàn vào cốc.",
+		"Cho quả bóng bàn nảy vào cốc.",
 		""
 	],
 	"c231": [
@@ -697,7 +697,7 @@
 	],
 	"c232": [
 		"Người tuyết",
-		"Làm một người tuyết.",
+		"Đắp một người tuyết.",
 		""
 	],
 	"c233": [
@@ -726,8 +726,8 @@
 		""
 	],
 	"c238": [
-		"Tặc lưỡi",
-		"Tặc lưỡi to hết mức có thể.",
+		"Búng lưỡi",
+		"Búng lưỡi kêu to hết mức có thể.",
 		""
 	],
 	"c239": [
@@ -741,8 +741,8 @@
 		""
 	],
 	"c241": [
-		"Tôi nhìn thấy",
-		"Chơi trò \"tôi nhìn thấy một thứ bằng đôi mắt nhỏ của mình\".",
+		"Đố bạn tôi thấy gì",
+		"Chơi trò đố nhau \"tôi nhìn thấy một thứ...\".",
 		""
 	],
 	"c242": [
@@ -911,7 +911,7 @@
 		""
 	],
 	"c284": [
-		"Cây thông Noel người",
+		"Cây thông Noel bằng người",
 		"Trang trí ai đó thành cây thông Noel.",
 		""
 	],
@@ -936,8 +936,8 @@
 		""
 	],
 	"c289": [
-		"Ôm anh rể",
-		"Tự nhiên ôm anh rể một cái.",
+		"Ôm anh rể, em rể",
+		"Tự nhiên ôm anh rể, em rể, anh vợ hoặc em chồng một cái.",
 		""
 	],
 	"c290": [
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Đoán con vật",
-		"Diễn một con vật không có tiếng. Ai rõ nhất thì thắng.",
+		"Diễn tả một con vật mà không phát ra tiếng. Ai rõ nhất thì thắng.",
 		""
 	],
 	"d008": [
@@ -1237,12 +1237,12 @@
 	],
 	"d009": [
 		"Hát lại",
-		"Người đi trước hát một đoạn bài hát. Người kia hát lại.",
+		"Người chơi trước hát một đoạn bài hát. Người kia hát lại.",
 		""
 	],
 	"d010": [
 		"Oẳn tù tì",
-		"Ra búa, bao hoặc kéo và đưa ra. Ai thắng thì thắng trận đối đầu.",
+		"Vẽ búa, bao hoặc kéo rồi giơ lên. Ai thắng thì thắng cuộc đối đầu.",
 		""
 	],
 	"d011": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Đoán từ",
-		"Người đi trước ngậm một cây bút giữa hai hàm răng và nói một từ dễ. Người kia đoán từ đó.",
+		"Người chơi trước ngậm một cây bút giữa hai hàm răng và nói một từ dễ. Người kia đoán từ đó.",
 		""
 	],
 	"d014": [

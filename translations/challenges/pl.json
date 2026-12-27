@@ -26,7 +26,7 @@
 		""
 	],
 	"c010": [
-		"Przewijanie",
+		"Na wspak",
 		"Nagraj coś od tyłu, na przykład zdejmowanie kurtki, i puść to wspak, żeby wyglądało prawie normalnie. Im bardziej realistycznie, tym lepiej.",
 		""
 	],
@@ -112,7 +112,7 @@
 	],
 	"c094": [
 		"Lustro",
-		"Przez 30 sekund naśladuj dokładnie wszystko, co robi osoba naprzeciwko ciebie, jak lustro, a ona niech utrudnia coraz bardziej.",
+		"Przez 30 sekund naśladuj dokładnie wszystko, co robi osoba naprzeciwko ciebie, jak lustro, a ona niech coraz bardziej ci to utrudnia.",
 		""
 	],
 	"c098": [
@@ -212,12 +212,12 @@
 	],
 	"c119": [
 		"Przestrasz kogoś",
-		"Schowaj się i przestrasz przyjaciela albo domownika. Nie wtedy, gdy stoi na schodach.",
+		"Schowaj się i przestrasz przyjaciela albo domownika. Byle nie na schodach.",
 		""
 	],
 	"c120": [
 		"Mistrz złodziei",
-		"Weź niepostrzeżenie coś przyjacielowi, a potem to oddaj.",
+		"Zabierz coś przyjacielowi tak, żeby nie zauważył, a potem to oddaj.",
 		""
 	],
 	"c121": [
@@ -437,12 +437,12 @@
 	],
 	"c170": [
 		"Flip the Switch",
-		"Światło gaśnie, światło się zapala, a ty i ktoś inny macie na sobie swoje ubrania nawzajem.",
+		"Światło gaśnie, światło się zapala, a ty i druga osoba macie zamienione ubrania.",
 		""
 	],
 	"c171": [
 		"10 Year Challenge",
-		"Postaw zdjęcie sprzed 10 lat obok zdjęcia z teraz.",
+		"Zestaw swoje zdjęcie sprzed 10 lat ze zdjęciem z dzisiaj.",
 		""
 	],
 	"c172": [
@@ -476,8 +476,8 @@
 		""
 	],
 	"c179": [
-		"Klaps tortillą",
-		"Zagrajcie w papier, kamień, nożyce z ustami pełnymi wody. Kto przegra, dostaje klapsa tortillą.",
+		"Tortillą w twarz",
+		"Zagrajcie w papier, kamień, nożyce z ustami pełnymi wody. Kto przegra, dostaje tortillą w twarz.",
 		""
 	],
 	"c180": [
@@ -512,7 +512,7 @@
 	],
 	"c186": [
 		"What's in the box?",
-		"Z zamkniętymi oczami dotknij, co jest w pudełku, i zgadnij, co to jest.",
+		"Zamknij oczy, włóż rękę do pudełka i zgadnij, co w nim jest.",
 		""
 	],
 	"c187": [
@@ -526,8 +526,8 @@
 		""
 	],
 	"c189": [
-		"Gra w krzesła",
-		"Zagrajcie w krzesła muzyczne.",
+		"Gorące krzesła",
+		"Zagrajcie w gorące krzesła.",
 		""
 	],
 	"c190": [
@@ -536,7 +536,7 @@
 		""
 	],
 	"c191": [
-		"Chowany",
+		"W chowanego",
 		"Zagrajcie w chowanego.",
 		""
 	],
@@ -558,7 +558,7 @@
 	"c198": [
 		"Morsowanie",
 		"Wskocz do zimnej wody.",
-		"Nigdy sam i tylko tam, gdzie wolno pływać."
+		"Nigdy w pojedynkę i tylko tam, gdzie wolno pływać."
 	],
 	"c201": [
 		"Zakopany w piasku",
@@ -612,7 +612,7 @@
 	],
 	"c213": [
 		"Fałszywy cukierek",
-		"Daj komuś cukierka, który po kryjomu jest czymś zupełnie innym.",
+		"Daj komuś cukierka, który tak naprawdę jest czymś zupełnie innym.",
 		""
 	],
 	"c214": [
@@ -666,7 +666,7 @@
 		""
 	],
 	"c226": [
-		"Chowany ze zwierzakiem",
+		"W chowanego ze zwierzakiem",
 		"Schowaj się i pozwól, żeby zwierzak cię szukał.",
 		""
 	],
@@ -962,7 +962,7 @@
 	],
 	"c294": [
 		"Nos z waty",
-		"Posmaruj nos odrobiną wazeliny i w minutę przenieś jak najwięcej wacików do innej miski, bez rąk.",
+		"Posmaruj nos odrobiną wazeliny i w minutę przenieś jak najwięcej kulek waty do innej miski, bez rąk.",
 		""
 	],
 	"c295": [
@@ -987,7 +987,7 @@
 	],
 	"c299": [
 		"Cup Song",
-		"Powtórz rytm z kubkiem z Cup Song, z kubkiem na stole.",
+		"Wystukaj kubkiem na stole rytm z Cup Song.",
 		""
 	],
 	"c300": [
@@ -1067,7 +1067,7 @@
 	],
 	"c315": [
 		"Kto najprędzej…?",
-		"We dwoje lub więcej zadawajcie pytania typu „Kto najprędzej by się zgubił?” i wszyscy naraz wskazujcie tę osobę.",
+		"W dwie osoby lub więcej zadawajcie pytania typu „Kto najprędzej by się zgubił?” i wszyscy naraz wskazujcie tę osobę.",
 		""
 	],
 	"c316": [
@@ -1162,7 +1162,7 @@
 	],
 	"c336": [
 		"Śpiewanie na ulicy",
-		"Śpiewaj na dworze i nagraj, jak reagują ludzie.",
+		"Śpiewaj głośno wśród ludzi i nagraj, jak reagują.",
 		""
 	],
 	"c337": [
@@ -1227,7 +1227,7 @@
 	],
 	"d007": [
 		"Zgadnij zwierzę",
-		"Naśladuj zwierzę bez dźwięku. Wygrywa ten, kto jest najbardziej czytelny.",
+		"Naśladuj zwierzę bez dźwięku. Wygrywa ten, kto pokaże je najlepiej.",
 		""
 	],
 	"d008": [
@@ -1237,7 +1237,7 @@
 	],
 	"d009": [
 		"Zaśpiewaj za mną",
-		"Kto idzie pierwszy, śpiewa fragment piosenki. Druga osoba go powtarza.",
+		"Kto zaczyna, śpiewa fragment piosenki. Druga osoba go powtarza.",
 		""
 	],
 	"d010": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Zgadnij słowo",
-		"Kto idzie pierwszy, trzyma długopis w zębach i mówi łatwe słowo. Druga osoba zgaduje to słowo.",
+		"Kto zaczyna, trzyma długopis w zębach i mówi łatwe słowo. Druga osoba zgaduje to słowo.",
 		""
 	],
 	"d014": [

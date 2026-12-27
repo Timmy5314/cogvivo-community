@@ -7,7 +7,7 @@
 	],
 	"c002": [
 		"Limonlu poker yüzü",
-		"Bir dilim limonu ısır ve 10 saniye boyunca yüzünü ciddi tut. Tek bir yüz buruşturma ve kaybettin.",
+		"Bir dilim limonu ısır ve 10 saniye boyunca ciddi kal. Yüzünü bir kez buruşturursan kaybedersin.",
 		""
 	],
 	"c004": [
@@ -437,7 +437,7 @@
 	],
 	"c170": [
 		"Flip the Switch",
-		"Işık söner, ışık yanar ve sen ile başka biri birbirinizin kıyafetlerini giymiş olursunuz.",
+		"Işık söner, ışık yanar ve bir bakmışsınız biriyle kıyafetlerinizi değiştirmişsiniz.",
 		""
 	],
 	"c171": [
@@ -467,7 +467,7 @@
 	],
 	"c177": [
 		"Yer lav",
-		"\"Yer lav!\" diye bağır, herkes yerden kalkmak zorunda.",
+		"\"Yer lav!\" diye bağır, herkes yere basmayacak bir yere çıksın.",
 		""
 	],
 	"c178": [
@@ -482,7 +482,7 @@
 	],
 	"c180": [
 		"Duckface",
-		"Eskilerin o abartılı ördek dudak selfiesini çek.",
+		"Bir zamanlar moda olan o abartılı ördek dudak selfie'sini çek.",
 		""
 	],
 	"c181": [
@@ -496,7 +496,7 @@
 		""
 	],
 	"c183": [
-		"Brain freeze",
+		"Beyin donması",
 		"Bir dondurmayı yiyebildiğin kadar hızlı ye.",
 		""
 	],
@@ -546,7 +546,7 @@
 		""
 	],
 	"c193": [
-		"Bomba",
+		"Bomba atlayışı",
 		"Suya bomba gibi atla.",
 		"Sadece derin suya."
 	],
@@ -976,7 +976,7 @@
 		""
 	],
 	"c297": [
-		"Aksan challenge",
+		"Aksan meydan okuması",
 		"Aynı cümleyi beş farklı aksanla söyle. Hangisini en iyi yapıyorsun?",
 		""
 	],
@@ -1066,8 +1066,8 @@
 		""
 	],
 	"c315": [
-		"Kim daha büyük ihtimalle…?",
-		"İki ya da daha fazla kişiyle \"Kim daha büyük ihtimalle kaybolur?\" gibi sorular sorun ve hep birlikte aynı anda o kişiyi gösterin.",
+		"En çok kim…?",
+		"İki ya da daha fazla kişiyle \"En çok kim yolunu kaybeder?\" gibi sorular sorun ve hep birlikte aynı anda o kişiyi gösterin.",
 		""
 	],
 	"c316": [
@@ -1102,7 +1102,7 @@
 	],
 	"c322": [
 		"Gözü bağlı çizim",
-		"Gözlerin bağlıyken bir şey çiz. İzleyenler ne olması gerektiğini tahmin etsin.",
+		"Gözlerin bağlıyken bir şey çiz. İzleyenler ne çizmeye çalıştığını tahmin etsin.",
 		""
 	],
 	"c323": [
@@ -1156,7 +1156,7 @@
 		""
 	],
 	"c335": [
-		"Sözsüz karaoke",
+		"Ezbere karaoke",
 		"Bilinen bir şarkıyı sözlerine bakmadan söyle.",
 		""
 	],
@@ -1236,8 +1236,8 @@
 		""
 	],
 	"d009": [
-		"Arkamdan söyle",
-		"İlk giden bir şarkının bir kısmını söyler. Diğeri onu tekrar söyler.",
+		"Benden sonra söyle",
+		"İlk başlayan bir şarkının bir kısmını söyler. Diğeri aynısını tekrarlar.",
 		""
 	],
 	"d010": [
@@ -1252,7 +1252,7 @@
 	],
 	"d012": [
 		"Kelimeyi tahmin et",
-		"İlk giden dişlerinin arasına bir kalem sıkıştırır ve kolay bir kelime söyler. Diğeri kelimeyi tahmin eder.",
+		"İlk başlayan dişlerinin arasına bir kalem sıkıştırır ve kolay bir kelime söyler. Diğeri kelimeyi tahmin eder.",
 		""
 	],
 	"d014": [
