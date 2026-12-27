@@ -1,5 +1,10 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Buat Muka Paling Pelik",
+		"Buat muka paling pelik yang anda boleh dan ambil swafoto. Juling, jelir lidah, hidung babi: apa saja boleh. Makin pelik, makin banyak bintang.",
+		""
+	],
 	"c002": [
 		"Muka Poker Lemon",
 		"Gigit seiris limau dan kekalkan muka selamba selama 10 saat. Sekali berkerut, anda kalah.",
@@ -7,7 +12,7 @@
 	],
 	"c004": [
 		"Muka Emoji",
-		"Tiru lima emoji ini dengan muka anda sahaja, dua saat setiap satu: 😱 🤨 😴 🤢 😍",
+		"Tiru lima emoji ini dengan muka anda sahaja: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -43,11 +48,6 @@
 	"c027": [
 		"Benda Berwajah",
 		"Ambil gambar sebuah benda yang kelihatan seperti ada muka.",
-		""
-	],
-	"c028": [
-		"Pegang Bulan",
-		"Ambil gambar di mana anda memegang bulan di antara dua jari.",
 		""
 	],
 	"c029": [
@@ -95,19 +95,9 @@
 		"Tulis nota manis untuk seseorang.",
 		""
 	],
-	"c062": [
-		"Mesej Terima Kasih",
-		"Hantar mesej kepada seseorang untuk berterima kasih. Satu ketik untuk kongsi di WhatsApp.",
-		""
-	],
 	"c063": [
 		"Lama Tak Bersembang",
 		"Hantar mesej kepada seseorang yang sudah lama tidak anda hubungi. Satu ketik untuk kongsi di WhatsApp.",
-		""
-	],
-	"c064": [
-		"Kerja Rumah Rahsia",
-		"Diam-diam lakukan kerja rumah yang biasanya dibuat orang lain di rumah, dan rakam reaksi mereka bila tahu.",
 		""
 	],
 	"c077": [
@@ -153,11 +143,6 @@
 	"c104": [
 		"Dagu Berlapis",
 		"Ambil swafoto dengan dagu berlapis yang paling besar yang anda boleh buat.",
-		""
-	],
-	"c105": [
-		"Swafoto Lubang Hidung",
-		"Ambil swafoto dari bawah, tepat ke dalam lubang hidung anda.",
 		""
 	],
 	"c106": [
@@ -240,11 +225,6 @@
 		"Lukis tatu palsu dan buat seseorang percaya ia betul.",
 		""
 	],
-	"c122": [
-		"Kenapa?",
-		"Jawab semua yang dikatakan seseorang dengan \"kenapa?\" dan rakamkannya.",
-		""
-	],
 	"c123": [
 		"Hari Jadi Palsu",
 		"Apabila makan di luar, beritahu restoran bahawa hari jadi seseorang walaupun bukan.",
@@ -277,7 +257,7 @@
 	],
 	"c129": [
 		"Teka Lagu",
-		"Gerak bibir sebahagian lagu terkenal tanpa suara. Penonton meneka lagu apa itu.",
+		"Mainkan satu saat daripada sebuah lagu. Siapa dapat teka?",
 		""
 	],
 	"c130": [
@@ -303,11 +283,6 @@
 	"c134": [
 		"Mulut Penuh Air",
 		"Simpan seteguk air dalam mulut semasa seseorang bercerita lawak. Kalau tersembur, anda tersingkir.",
-		""
-	],
-	"c135": [
-		"Lidah Terjelir",
-		"Baca satu ayat dengan kuat sambil lidah terjelir.",
 		""
 	],
 	"c136": [
@@ -375,11 +350,6 @@
 		"Ambil gambar gula-gula kegemaran anda.",
 		""
 	],
-	"c149": [
-		"Pakaian Paling Hodoh Ibu Bapa",
-		"Ambil gambar pakaian paling hodoh milik ibu bapa anda.",
-		""
-	],
 	"c150": [
 		"Kostum Halloween",
 		"Tunjukkan kostum Halloween terbaik anda.",
@@ -430,21 +400,6 @@
 		"Sediakan sarapan di katil untuk seseorang di rumah.",
 		""
 	],
-	"c160": [
-		"Bawa Buah Tangan",
-		"Bawa buah tangan untuk semua orang di tempat kerja atau sekolah.",
-		""
-	],
-	"c161": [
-		"Buat Pesta",
-		"Adakan pesta.",
-		""
-	],
-	"c162": [
-		"Belanja Minum",
-		"Belanja kawan-kawan anda minum.",
-		""
-	],
 	"c163": [
 		"Cerita Lawak",
 		"Ceritakan sebuah lawak.",
@@ -493,11 +448,6 @@
 	"c172": [
 		"Main Gelung Tisu Tandas",
 		"Pastikan gelung tisu tandas kekal di udara dengan kaki, seperti bola sepak.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Baring kaku seperti papan di tempat paling gila di rumah anda.",
 		""
 	],
 	"c174": [
@@ -600,21 +550,6 @@
 		"Terjun gaya bola meriam.",
 		"Hanya di air yang dalam."
 	],
-	"c194": [
-		"Gelongsor Air",
-		"Meluncur menuruni gelongsor air.",
-		""
-	],
-	"c195": [
-		"Bermalam",
-		"Adakan acara bermalam.",
-		""
-	],
-	"c196": [
-		"Lompat Lopak",
-		"Lompat ke dalam lopak.",
-		""
-	],
 	"c197": [
 		"Jaga Belon Terapung",
 		"Pastikan belon kekal di udara tanpa menyentuh tanah.",
@@ -624,16 +559,6 @@
 		"Terjun Air Sejuk",
 		"Terjun ke dalam air sejuk.",
 		"Jangan seorang diri, dan hanya di tempat yang dibenarkan berenang."
-	],
-	"c199": [
-		"Roller Coaster",
-		"Naik roller coaster.",
-		""
-	],
-	"c200": [
-		"Trampolin",
-		"Melompat di atas trampolin.",
-		""
 	],
 	"c201": [
 		"Tertimbus dalam Pasir",
@@ -660,11 +585,6 @@
 		"Gosok belon pada rambut anda dan ambil gambar.",
 		""
 	],
-	"c206": [
-		"Rambut Palsu",
-		"Pakai rambut palsu.",
-		""
-	],
 	"c207": [
 		"Topi Paling Gila",
 		"Pakai topi paling gila.",
@@ -683,11 +603,6 @@
 	"c210": [
 		"Topi Renang",
 		"Pakai topi renang dan ambil swafoto.",
-		""
-	],
-	"c211": [
-		"Cermin Mata Hitam Dalam Rumah",
-		"Pakai cermin mata hitam di dalam rumah.",
 		""
 	],
 	"c212": [
@@ -710,11 +625,6 @@
 		"Letakkan buih pencukur pada tangan seseorang yang sedang tidur dan geletek hidungnya.",
 		""
 	],
-	"c216": [
-		"Ketulan Ais",
-		"Diam-diam jatuhkan seketul ais ke dalam baju seseorang.",
-		""
-	],
 	"c217": [
 		"Halimunan",
 		"Berlakon seolah-olah seseorang tidak kelihatan.",
@@ -733,11 +643,6 @@
 	"c220": [
 		"Serangga Palsu",
 		"Takutkan seseorang dengan serangga palsu.",
-		""
-	],
-	"c221": [
-		"Jatuh Palsu",
-		"Berlakon menjatuhkan sesuatu yang mahal.",
 		""
 	],
 	"c222": [
@@ -950,19 +855,9 @@
 		"Masak untuk seseorang.",
 		""
 	],
-	"c264": [
-		"Telefon Sahaja",
-		"Telefon seseorang, tanpa sebab.",
-		""
-	],
 	"c265": [
 		"Bantu Seseorang",
 		"Bantu seseorang, tanpa sebab.",
-		""
-	],
-	"c266": [
-		"Kongsi",
-		"Kongsi sesuatu yang sedap dengan seseorang.",
 		""
 	],
 	"c267": [
@@ -970,39 +865,334 @@
 		"Buat seseorang ketawa.",
 		""
 	],
-	"c268": [
-		"Cuma Ucap Terima Kasih",
-		"Ucap terima kasih kepada seseorang, tanpa sebab.",
+	"c275": [
+		"Klip GTA Paling Lucu",
+		"Muat naik klip GTA paling lucu anda.",
 		""
 	],
-	"c269": [
-		"Berpiknik",
-		"Pergi berpiknik.",
+	"c276": [
+		"Gangguan Permainan Paling Pelik",
+		"Tunjukkan gangguan paling pelik yang anda temui dalam permainan.",
 		""
 	],
-	"c270": [
-		"Malam Permainan",
-		"Adakan malam permainan.",
+	"c277": [
+		"GTA dalam Kehidupan Sebenar",
+		"Lakonkan detik GTA dalam kehidupan sebenar.",
 		""
 	],
-	"c271": [
-		"Malam Filem",
-		"Adakan malam filem.",
+	"c278": [
+		"Awak Ditahan",
+		"Buat tarian ILLIT: lambung topi, goyang kaki, tiup wisel dan tamatkan dengan pistol jari.",
 		""
 	],
-	"c272": [
-		"Maaf",
-		"Minta maaf kepada seseorang.",
+	"c279": [
+		"Hati Bisep",
+		"Buat bentuk hati bersama-sama dengan otot bisep anda.",
 		""
 	],
-	"c273": [
-		"Apa Khabar?",
-		"Tanya seseorang bagaimana keadaannya yang sebenar.",
+	"c280": [
+		"Sudah Tiba Masanya!",
+		"Tiru semula video It's time! Mariah Carey.",
 		""
 	],
-	"c274": [
-		"Saya Sayang Awak",
-		"Katakan \"saya sayang awak\" kepada seseorang, tanpa sebab.",
+	"c281": [
+		"Baju Sejuk Krismas Paling Hodoh",
+		"Pakai baju sejuk Krismas paling hodoh.",
+		""
+	],
+	"c282": [
+		"Haiwan dengan Topi Santa",
+		"Pakaikan topi Santa pada haiwan peliharaan anda.",
+		""
+	],
+	"c283": [
+		"Hadiah Palsu",
+		"Bungkus sesuatu yang bodoh dan berikan sebagai hadiah.",
+		""
+	],
+	"c284": [
+		"Pokok Krismas Manusia",
+		"Hias seseorang sebagai pokok Krismas.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Ketuk selembut mungkin dengan kuku pada sesuatu di sekeliling anda. Siapa membuat bunyi ketukan paling memuaskan?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Bisikkan tiga pujian kepada kamera.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Makan sesuatu yang rangup sedekat mungkin dengan mikrofon.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Berus perlahan-lahan mikrofon telefon anda dengan berus lembut. Siapa membuat bunyi berus paling menenangkan?",
+		""
+	],
+	"c289": [
+		"Peluk Abang Ipar Anda",
+		"Peluk abang ipar anda secara tiba-tiba.",
+		""
+	],
+	"c290": [
+		"Tiru monyet",
+		"Baling anak patung monyet ke udara. Semua orang mesti berposing tepat seperti cara ia mendarat.",
+		""
+	],
+	"c291": [
+		"Bercakap dengan mata",
+		"Katakan sesuatu tanpa kata-kata, hanya dengan mata anda. Penonton meneka maksud anda.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Buat tarian Krismas Jingle Bell Rock Brazil bersama-sama.",
+		""
+	],
+	"c293": [
+		"Biskut di muka",
+		"Letak biskut di dahi dan bawa ke mulut tanpa guna tangan.",
+		""
+	],
+	"c294": [
+		"Hidung kapas",
+		"Sapu sedikit jeli petroleum pada hidung dan pindahkan seberapa banyak bola kapas ke mangkuk lain dalam seminit, tanpa tangan.",
+		""
+	],
+	"c295": [
+		"Hantar oren",
+		"Hantar oren dari dagu ke dagu tanpa tangan. Kalau jatuh, mula semula.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Makan sebiji gula-gula Bean Boozled. Anda dapat rasa sedap atau yang menjijikkan?",
+		""
+	],
+	"c297": [
+		"Cabaran loghat",
+		"Sebut ayat yang sama dalam lima loghat berbeza. Yang mana paling menjadi?",
+		""
+	],
+	"c298": [
+		"Permainan kasut",
+		"Duduk belakang-membelakangi, setiap orang pegang satu kasut sendiri dan satu kasut orang lain. Setiap kali soalan ditanya, angkat kasut orang yang berkenaan.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Buat rentak cawan dari Cup Song dengan cawan di atas meja.",
+		""
+	],
+	"c300": [
+		"Gula-gula atau betul?",
+		"Seseorang letak dua benda di depan anda: satu makanan sebenar, satu lagi gula-gula jeli. Pilih satu dan gigit.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Buat Running Man: berlari di tempat, tetapi sebagai tarian.",
+		""
+	],
+	"c302": [
+		"Muka kena pengering rambut",
+		"Minta seseorang halakan pengering rambut atau peniup daun ke muka anda, dan rakam dalam gerak perlahan.",
+		""
+	],
+	"c303": [
+		"Lumba bawa telur",
+		"Lari ke garisan penamat dengan telur di atas sudu. Kalau jatuh, balik ke garisan mula.",
+		""
+	],
+	"c304": [
+		"Lumba tiga kaki",
+		"Ikat kaki anda dengan kaki orang lain dan lari bersama ke garisan penamat.",
+		""
+	],
+	"c305": [
+		"Floss",
+		"Buat floss: hayunkan lengan ke depan dan belakang melepasi pinggul, selaju yang boleh.",
+		""
+	],
+	"c306": [
+		"Kotak halimunan",
+		"Naik ke atas kotak yang tidak wujud: letak kaki di udara dan lompat melepasinya dengan kaki yang satu lagi.",
+		""
+	],
+	"c307": [
+		"Cincin Pringles",
+		"Bina cincin daripada Pringles yang boleh berdiri sendiri, tanpa gam.",
+		""
+	],
+	"c308": [
+		"Yoga berdua",
+		"Buat posing yoga berdua, contohnya menampung seseorang di udara dengan tapak kaki anda.",
+		""
+	],
+	"c309": [
+		"Solek dengan mata bertutup",
+		"Biar seseorang solek anda sambil matanya ditutup.",
+		""
+	],
+	"c310": [
+		"Pakaian bantal",
+		"Buat pakaian daripada bantal dengan tali pinggang di sekeliling, dan bergaya seperti di pentas peragaan.",
+		""
+	],
+	"c311": [
+		"Seni pankek",
+		"Buat pankek berbentuk muka, haiwan atau watak. Penonton meneka apa itu.",
+		""
+	],
+	"c312": [
+		"Tarian patung",
+		"Menari ikut muzik. Bila muzik berhenti, kaku terus. Siapa bergerak, terkeluar.",
+		""
+	],
+	"c313": [
+		"Rumah halia",
+		"Bina rumah biskut halia bersama, tetapi setiap orang hanya guna sebelah tangan.",
+		""
+	],
+	"c314": [
+		"Siapa paling kenal saya?",
+		"Minta dua orang, seperti ibu dan kawan baik anda, jawab soalan yang sama tentang anda. Siapa paling banyak betul?",
+		""
+	],
+	"c315": [
+		"Siapa paling mungkin…?",
+		"Berdua atau lebih, tanya soalan seperti \"Siapa paling mungkin sesat?\" dan semua tunjuk orang itu serentak.",
+		""
+	],
+	"c316": [
+		"Lumba kereta sorong",
+		"Seorang berjalan dengan tangan, seorang lagi pegang kakinya. Begitulah anda berlumba ke garisan penamat.",
+		""
+	],
+	"c317": [
+		"Perang ibu jari",
+		"Kaitkan jari anda dengan jari orang lain dan tekan ibu jarinya selama tiga saat.",
+		""
+	],
+	"c318": [
+		"Malaikat salji",
+		"Baring terlentang dalam salji dan buat malaikat salji. Rakam dari atas.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Main Jenga dan rakam saat menara itu runtuh.",
+		""
+	],
+	"c320": [
+		"Lumba dukung",
+		"Dukung seseorang di belakang anda dan berlumba dengan pasangan lain ke garisan penamat.",
+		""
+	],
+	"c321": [
+		"Tarian Apple",
+		"Buat tarian Apple dengan lagu Charli XCX.",
+		""
+	],
+	"c322": [
+		"Melukis dengan mata bertutup",
+		"Lukis sesuatu dengan mata bertutup. Penonton meneka apa yang sepatutnya dilukis.",
+		""
+	],
+	"c323": [
+		"Siapa kelip mata dulu?",
+		"Pandang tepat ke mata seseorang. Siapa yang kelip mata atau ketawa dulu, kalah.",
+		""
+	],
+	"c324": [
+		"Gusti lengan",
+		"Cabar ayah, datuk atau kawan anda yang paling kuat bergusti lengan.",
+		""
+	],
+	"c325": [
+		"Tarian Scuba",
+		"Buat tarian Scuba, tarian besar Piala Dunia tahun ini.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Buat tarian Party at the Beach di mana sahaja anda berada: di ruang tamu, di jalan atau dalam salji.",
+		""
+	],
+	"c327": [
+		"Tangkap pencuri",
+		"Tinggalkan sesuatu dan rakam kawan mana yang mengambilnya.",
+		""
+	],
+	"c329": [
+		"Tiket gores palsu",
+		"Beri seseorang tiket gores palsu dan rakam reaksinya.",
+		""
+	],
+	"c330": [
+		"Prank TV",
+		"Buat prank dengan TV: skrin pecah palsu, tukar saluran secara senyap atau yang lain.",
+		""
+	],
+	"c332": [
+		"Prank",
+		"Prank orang yang anda kenal dan rakam.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Buat orang yang anda kenal marah kerana perkara kecil dan rakamkan.",
+		""
+	],
+	"c334": [
+		"Sambung lagu",
+		"Nyanyikan sebahagian lagu kepada seseorang. Dia mesti menyambungnya.",
+		""
+	],
+	"c335": [
+		"Karaoke tanpa lirik",
+		"Nyanyikan lagu terkenal tanpa melihat liriknya.",
+		""
+	],
+	"c336": [
+		"Menyanyi di tempat awam",
+		"Menyanyi di luar dan rakam reaksi orang ramai.",
+		""
+	],
+	"c337": [
+		"Piano awam",
+		"Main piano awam dan rakam siapa yang turut serta.",
+		""
+	],
+	"c338": [
+		"Prank Telefon",
+		"Telefon kawan atau ahli keluarga dan kenakan mereka.",
+		"Tanya selepas itu sama ada anda boleh menyiarkannya."
+	],
+	"c339": [
+		"Telefon untuk ucap selamat malam",
+		"Telefon kawan hanya untuk ucap selamat malam.",
+		"Tanya selepas itu sama ada anda boleh menyiarkannya."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Katakan sesuatu yang lucu atau pedas tentang seseorang tanpa menyebut namanya. Kemudian berikan telefon kepada orang itu.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Sembur krim putar pada tangan anda, tepuk lengan dengan tangan sebelah lagi dan tangkap krim itu dengan mulut.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Susun dua botol air secara bertindih, buat gaya kung fu dan tendang sampai jatuh.",
 		""
 	],
 	"d001": [

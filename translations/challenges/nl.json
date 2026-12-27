@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Trek je raarste gezicht",
+		"Trek het raarste gezicht dat je kunt en maak er een selfie van. Scheel kijken, tong uit, varkensneus: alles mag. Hoe gekker, hoe meer sterren.",
+		""
+	],
 	"c002": [
 		"Citroen-pokerface",
 		"Bijt in een partje citroen en houd 10 seconden een strak gezicht. Eén grimas en je hebt verloren.",
 		""
 	],
-	"c003": [
-		"Kun jij dit?",
-		"Probeer deze vier: je tong rollen, één wenkbrauw optrekken, je oren bewegen en met je tong je neus raken. Hoeveel van de vier lukken?",
-		""
-	],
 	"c004": [
 		"Emoji-gezichten",
-		"Doe deze vijf emoji's na met alleen je gezicht, twee seconden per stuk: 😱 🤨 😴 🤢 😍",
+		"Doe deze vijf emoji's na met alleen je gezicht: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Voorwerp met een gezicht",
 		"Maak een foto van een voorwerp dat een gezicht lijkt te hebben.",
-		""
-	],
-	"c028": [
-		"Maan vasthouden",
-		"Maak een foto waarop je de maan tussen twee vingers vasthoudt.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Schrijf iemand een lief briefje.",
 		""
 	],
-	"c062": [
-		"Dankberichtje",
-		"Stuur iemand een berichtje om diegene te bedanken. Met één tik deel je het via WhatsApp.",
-		""
-	],
 	"c063": [
 		"Lang niet gesproken",
 		"Stuur iemand die je lang niet sprak een berichtje. Met één tik deel je het via WhatsApp.",
-		""
-	],
-	"c064": [
-		"Stiekeme klus",
-		"Doe stiekem een klusje dat normaal iemand anders in huis doet, en film de reactie als die het ontdekt.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Dubbele kin",
 		"Maak een selfie met de dikste dubbele kin die je kunt maken.",
-		""
-	],
-	"c105": [
-		"Neusgaten-selfie",
-		"Maak een selfie van onderaf, recht in je neusgaten.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Teken een nep-tattoo en laat iemand geloven dat hij echt is.",
 		""
 	],
-	"c122": [
-		"Waarom?",
-		"Zeg op alles wat iemand zegt \"waarom?\" en film het.",
-		""
-	],
 	"c123": [
 		"Nepverjaardag",
 		"Vertel bij het uit eten aan het restaurant dat iemand jarig is, terwijl die niet jarig is.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Raad het liedje",
-		"Playback een stukje van een bekend liedje zonder geluid. De kijkers raden welk liedje het is.",
+		"Laat één seconde van een liedje horen. Wie raadt het?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Mond vol water",
 		"Houd een slok water in je mond terwijl iemand moppen vertelt. Proest je, dan ben je af.",
-		""
-	],
-	"c135": [
-		"Tong uit",
-		"Lees een zin voor met je tong uit je mond.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"Maak een foto van je lievelingssnoep.",
 		""
 	],
-	"c149": [
-		"Lelijke kleren van je ouders",
-		"Maak een foto van de lelijkste kleren van je ouders.",
-		""
-	],
 	"c150": [
 		"Halloweenkostuum",
 		"Laat je beste halloweenkostuum zien.",
@@ -435,21 +400,6 @@
 		"Maak ontbijt op bed voor iemand thuis.",
 		""
 	],
-	"c160": [
-		"Trakteren",
-		"Trakteer op je werk of school.",
-		""
-	],
-	"c161": [
-		"Geef een feestje",
-		"Geef een feestje.",
-		""
-	],
-	"c162": [
-		"Rondje drinken",
-		"Geef een rondje drinken.",
-		""
-	],
 	"c163": [
 		"Vertel een mop",
 		"Vertel een mop.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"Wc-rol hooghouden",
 		"Houd een wc-rol hoog met je voet, net als een voetbal.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Lig stijf als een plank op de gekste plek in huis.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Spring een bommetje.",
 		"Alleen in diep water."
 	],
-	"c194": [
-		"Waterglijbaan",
-		"Glij van een waterglijbaan.",
-		""
-	],
-	"c195": [
-		"Pyjamafeest",
-		"Houd een pyjamafeest.",
-		""
-	],
-	"c196": [
-		"In een plas springen",
-		"Spring in een plas.",
-		""
-	],
 	"c197": [
 		"Ballon hooghouden",
 		"Houd een ballon hoog zonder dat hij de grond raakt.",
@@ -629,16 +559,6 @@
 		"Nieuwjaarsduik",
 		"Spring in koud water.",
 		"Nooit alleen, en alleen waar zwemmen mag."
-	],
-	"c199": [
-		"Achtbaan",
-		"Ga in een achtbaan.",
-		""
-	],
-	"c200": [
-		"Trampoline",
-		"Spring op een trampoline.",
-		""
 	],
 	"c201": [
 		"Ingraven",
@@ -665,11 +585,6 @@
 		"Wrijf een ballon over je haar en maak een foto.",
 		""
 	],
-	"c206": [
-		"Pruik",
-		"Zet een pruik op.",
-		""
-	],
 	"c207": [
 		"Gekste hoed",
 		"Zet de gekste hoed op.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Badmuts",
 		"Zet een badmuts op en maak een selfie.",
-		""
-	],
-	"c211": [
-		"Zonnebril binnen",
-		"Draag een zonnebril binnen.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Doe scheerschuim op de hand van iemand die slaapt en kietel zijn neus.",
 		""
 	],
-	"c216": [
-		"IJsblokje",
-		"Stop stiekem een ijsblokje in iemands shirt.",
-		""
-	],
 	"c217": [
 		"Onzichtbaar",
 		"Doe alsof iemand onzichtbaar is.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Nep-insect",
 		"Laat iemand schrikken met een nep-insect.",
-		""
-	],
-	"c221": [
-		"Nep-val",
-		"Doe alsof je iets duurs laat vallen.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Kook voor iemand.",
 		""
 	],
-	"c264": [
-		"Zomaar bellen",
-		"Bel iemand zomaar op.",
-		""
-	],
 	"c265": [
 		"Help iemand",
 		"Help iemand zomaar.",
-		""
-	],
-	"c266": [
-		"Delen",
-		"Deel iets lekkers met iemand.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Maak iemand aan het lachen.",
 		""
 	],
-	"c268": [
-		"Zomaar bedanken",
-		"Bedank iemand zomaar.",
+	"c275": [
+		"Grappigste GTA-clip",
+		"Upload je grappigste GTA-clip.",
 		""
 	],
-	"c269": [
-		"Picknick",
-		"Houd een picknick.",
+	"c276": [
+		"Raarste game-glitch",
+		"Laat je raarste glitch uit een game zien.",
 		""
 	],
-	"c270": [
-		"Spelletjesavond",
-		"Houd een spelletjesavond.",
+	"c277": [
+		"GTA in het echt",
+		"Speel een GTA-moment na in het echt.",
 		""
 	],
-	"c271": [
-		"Filmavond",
-		"Houd een filmavond.",
+	"c278": [
+		"You're Under Arrest",
+		"Doe de dans van ILLIT na: pet gooien, been schudden, fluitje en vingerpistool.",
 		""
 	],
-	"c272": [
-		"Sorry",
-		"Zeg sorry tegen iemand.",
+	"c279": [
+		"Spierballen-hart",
+		"Maak samen een hart met je spierballen.",
 		""
 	],
-	"c273": [
-		"Hoe gaat het?",
-		"Vraag iemand hoe het echt gaat.",
+	"c280": [
+		"It's time!",
+		"Doe het It's time!-filmpje van Mariah Carey na.",
 		""
 	],
-	"c274": [
-		"Ik hou van je",
-		"Zeg zomaar \"ik hou van je\" tegen iemand.",
+	"c281": [
+		"Lelijkste kersttrui",
+		"Trek de lelijkste kersttrui aan.",
+		""
+	],
+	"c282": [
+		"Huisdier met kerstmuts",
+		"Doe je huisdier een kerstmuts op.",
+		""
+	],
+	"c283": [
+		"Nepcadeau",
+		"Pak iets geks in en geef het als cadeau.",
+		""
+	],
+	"c284": [
+		"Menselijke kerstboom",
+		"Versier iemand als kerstboom.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Tik zo zacht als je kunt met je nagels op iets om je heen. Wie maakt het fijnste tikgeluid?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Fluister drie complimenten tegen de camera.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Eet iets knapperigs zo dicht mogelijk bij de microfoon.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Borstel met een zachte kwast of borstel langzaam over de microfoon van je telefoon. Wie maakt het fijnste borstelgeluid?",
+		""
+	],
+	"c289": [
+		"Knuffel je zwager",
+		"Geef je zwager zomaar een knuffel.",
+		""
+	],
+	"c290": [
+		"Doe de aap na",
+		"Gooi een knuffelaap in de lucht. Iedereen gaat precies zo liggen als hij landt.",
+		""
+	],
+	"c291": [
+		"Praten met je ogen",
+		"Vertel iets zonder woorden, alleen met je ogen. De kijkers raden wat je bedoelt.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Doe met z'n allen het Jingle Bell Rock Brazil-kerstdansje.",
+		""
+	],
+	"c293": [
+		"Koekje op je gezicht",
+		"Leg een koekje op je voorhoofd en krijg het zonder handen in je mond.",
+		""
+	],
+	"c294": [
+		"Watjesneus",
+		"Smeer wat vaseline op je neus en breng in één minuut zo veel mogelijk watjes naar een andere kom, zonder handen.",
+		""
+	],
+	"c295": [
+		"Sinaasappel doorgeven",
+		"Geef een sinaasappel door van kin naar kin, zonder handen. Valt hij, dan begin je opnieuw.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Eet een snoepboon uit Bean Boozled. Is het de lekkere smaak of de smerige?",
+		""
+	],
+	"c297": [
+		"Accent Challenge",
+		"Zeg dezelfde zin in vijf verschillende accenten. Welke lukt het best?",
+		""
+	],
+	"c298": [
+		"Het schoenenspel",
+		"Zit rug aan rug, elk met een schoen van jezelf en een van de ander. Bij elke vraag steek je de schoen op van wie het is.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Doe het bekertjesritme van de Cup Song na, met een beker op tafel.",
+		""
+	],
+	"c300": [
+		"Snoep of echt?",
+		"Iemand legt twee dingen voor je neer: één is echt, de ander is van snoep. Kies er een en neem een hap.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Doe de Running Man: rennen op de plek, maar dan als dansje.",
+		""
+	],
+	"c302": [
+		"Föhngezicht",
+		"Laat iemand een föhn of bladblazer op je gezicht richten en film het in slow motion.",
+		""
+	],
+	"c303": [
+		"Eierlopen",
+		"Ren met een ei op een lepel naar de finish. Valt het, dan moet je terug naar de start.",
+		""
+	],
+	"c304": [
+		"Driebeenrace",
+		"Bind je been vast aan dat van iemand anders en ren samen naar de finish.",
+		""
+	],
+	"c305": [
+		"De floss",
+		"Doe de floss: zwaai je armen heen en weer langs je heupen, zo snel als je kunt.",
+		""
+	],
+	"c306": [
+		"Onzichtbare doos",
+		"Stap op een doos die er niet is: zet je voet in de lucht en spring er met je andere been overheen.",
+		""
+	],
+	"c307": [
+		"Pringles-ring",
+		"Bouw een ring van Pringles die blijft staan, zonder lijm.",
+		""
+	],
+	"c308": [
+		"Yoga met z'n tweeën",
+		"Doe een yogahouding met z'n tweeën, zoals iemand op je voeten in de lucht houden.",
+		""
+	],
+	"c309": [
+		"Geblinddoekt opmaken",
+		"Laat iemand je opmaken terwijl die een blinddoek om heeft.",
+		""
+	],
+	"c310": [
+		"Kussen-outfit",
+		"Maak een outfit van een kussen met een riem eromheen en poseer alsof je op de catwalk staat.",
+		""
+	],
+	"c311": [
+		"Pannenkoekkunst",
+		"Bak een pannenkoek in de vorm van een gezicht, dier of figuur. De kijkers raden wat het is.",
+		""
+	],
+	"c312": [
+		"Stopdans",
+		"Dans op de muziek. Stopt de muziek, dan sta je stokstijf stil. Wie beweegt, is af.",
+		""
+	],
+	"c313": [
+		"Peperkoekhuisje",
+		"Bouw een peperkoekhuisje. Doe het samen, maar ieder met één hand.",
+		""
+	],
+	"c314": [
+		"Wie kent mij het best?",
+		"Laat twee mensen, zoals je moeder en je beste vriend, dezelfde vragen over jou beantwoorden. Wie heeft de meeste goed?",
+		""
+	],
+	"c315": [
+		"Wie zou het eerst...?",
+		"Stel met z'n tweeën of meer vragen als \"wie zou het eerst verdwalen?\" en wijs tegelijk naar wie het is.",
+		""
+	],
+	"c316": [
+		"Kruiwagenrace",
+		"Eén loopt op zijn handen, de ander houdt zijn benen vast. Zo racen jullie naar de finish.",
+		""
+	],
+	"c317": [
+		"Duimworstelen",
+		"Haak je vingers in die van een ander en druk zijn duim drie tellen omlaag.",
+		""
+	],
+	"c318": [
+		"Sneeuwengel",
+		"Ga op je rug in de sneeuw liggen en maak een sneeuwengel. Film het van bovenaf.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Speel Jenga en film het moment dat de toren valt.",
+		""
+	],
+	"c320": [
+		"Paardjerace",
+		"Neem iemand op je rug en race tegen een ander paar naar de finish.",
+		""
+	],
+	"c321": [
+		"Apple-dansje",
+		"Doe het Apple-dansje van Charli XCX na.",
+		""
+	],
+	"c322": [
+		"Blind tekenen",
+		"Teken iets met een blinddoek om. De kijkers raden wat het moest worden.",
+		""
+	],
+	"c323": [
+		"Wie knippert eerst?",
+		"Kijk iemand recht in de ogen. Wie het eerst knippert of lacht, heeft verloren.",
+		""
+	],
+	"c324": [
+		"Armworstelen",
+		"Daag je vader, opa of sterkste vriend uit voor armworstelen.",
+		""
+	],
+	"c325": [
+		"Scuba-dansje",
+		"Doe het Scuba-dansje na, het grote dansje van het WK van dit jaar.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Doe het Party at the Beach-dansje, waar je ook bent: in de huiskamer, op straat of in de sneeuw.",
+		""
+	],
+	"c327": [
+		"Betrap de dief",
+		"Laat iets liggen en film wie van je vrienden het pakt.",
+		""
+	],
+	"c329": [
+		"Nep kraslot",
+		"Geef iemand een nep kraslot en film de reactie.",
+		""
+	],
+	"c330": [
+		"Tv-prank",
+		"Haal een grap uit met de tv: een nep kapot scherm, stiekem zappen of iets anders.",
+		""
+	],
+	"c332": [
+		"Prank",
+		"Prank iemand die je kent en film het.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Maak iemand die je kent boos om iets kleins en film het.",
+		""
+	],
+	"c334": [
+		"Maak het liedje af",
+		"Zing een stukje voor een ander. Die moet verder zingen.",
+		""
+	],
+	"c335": [
+		"Karaoke zonder tekst",
+		"Zing een bekend liedje zonder de tekst erbij.",
+		""
+	],
+	"c336": [
+		"Zingen op straat",
+		"Zing buiten en film hoe mensen reageren.",
+		""
+	],
+	"c337": [
+		"Piano op straat",
+		"Speel op een openbare piano en film wie er meedoet.",
+		""
+	],
+	"c338": [
+		"Telefoongrap",
+		"Bel een vriend of familielid en haal een grap uit.",
+		"Vraag na afloop of je het mag plaatsen."
+	],
+	"c339": [
+		"Welterusten bellen",
+		"Bel een vriend, alleen om welterusten te zeggen.",
+		"Vraag na afloop of je het mag plaatsen."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Zeg iets grappigs of gemeens over iemand zonder zijn naam te noemen. Geef de telefoon dan aan die persoon.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Spuit slagroom op je hand, sla met je andere hand op je arm en vang de slagroom met je mond.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Zet twee flesjes water op elkaar, doe een kungfu-pose en schop ze eraf.",
 		""
 	],
 	"d001": [

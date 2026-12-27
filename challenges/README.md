@@ -1,14 +1,14 @@
 # Challenges
 
-The **202 challenges** everyone can do on Cogvivo. Film it or take a photo, post it, and the community gives your attempt 0 to 5 stars. Tap a title to open it in the app.
+The **239 challenges** everyone can do on Cogvivo. Film it or take a photo, post it, and the community gives your attempt 0 to 5 stars. Tap a title to open it in the app.
 
 There are also [21 duels](duels.md) to do against someone else, and [198 countries with five challenges each](countries/README.md).
 
 | # | Challenge | What to do |
 |---|---|---|
+| 000 | [Pull Your Weirdest Face](https://cogvivo.com/en/challenge/weird-face-000) | Pull the weirdest face you can and take a selfie. Cross your eyes, stick out your tongue, piggy nose: anything goes. The weirder, the more stars. |
 | 002 | [Lemon Poker Face](https://cogvivo.com/en/challenge/lemon-poker-face-002) | Bite into a lemon wedge and keep a straight face for 10 seconds. One grimace and you've lost. |
-| 003 | [Can You Do This?](https://cogvivo.com/en/challenge/can-you-do-this-003) | Try these four: roll your tongue, raise one eyebrow, wiggle your ears and touch your nose with your tongue. How many of the four can you do? |
-| 004 | [Emoji Faces](https://cogvivo.com/en/challenge/emoji-faces-004) | Copy these five emojis using only your face, two seconds each: 😱 🤨 😴 🤢 😍 |
+| 004 | [Emoji Faces](https://cogvivo.com/en/challenge/emoji-faces-004) | Copy these five emojis using only your face: 😱 🤨 😴 🤢 😍 |
 | 007 | [Slow Motion](https://cogvivo.com/en/challenge/slow-motion-007) | Do something completely ordinary, like combing your hair or pouring a glass, in extreme slow motion for 20 seconds, face included. |
 | 008 | [Guess the Sentence](https://cogvivo.com/en/challenge/guess-the-sentence-008) | Someone says a sentence without sound. You guess what they said. |
 | 010 | [Rewind](https://cogvivo.com/en/challenge/rewind-010) | Film something backwards, like taking your coat off, and play it in reverse so it looks almost normal. The more real it looks, the better. |
@@ -16,7 +16,6 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 016 | [What's Your Pet Thinking?](https://cogvivo.com/en/challenge/what-s-your-pet-thinking-016) | Film your pet, stuffed animal or houseplant and voice 20 seconds of what's going on in its head. |
 | 018 | [Live Sports Commentary](https://cogvivo.com/en/challenge/live-sports-commentary-018) | Give live sports commentary while someone does something everyday. |
 | 027 | [Object with a Face](https://cogvivo.com/en/challenge/object-with-a-face-027) | Take a photo of an object that seems to have a face. |
-| 028 | [Hold the Moon](https://cogvivo.com/en/challenge/hold-the-moon-028) | Take a photo where you hold the moon between two fingers. |
 | 029 | [Guess What It Is](https://cogvivo.com/en/challenge/guess-what-it-is-029) | Photograph something at home so close up that nobody can tell what it is, and let viewers guess. |
 | 033 | [Stop Motion](https://cogvivo.com/en/challenge/stop-motion-033) | Use at least 30 photos to make a stop-motion clip in which things on your table come to life by themselves. |
 | 039 | [Guess the Movie](https://cogvivo.com/en/challenge/guess-the-movie-039) | Act out a movie. Viewers guess which movie it is. |
@@ -26,9 +25,7 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 050 | [Guess Who I Am](https://cogvivo.com/en/challenge/guess-who-i-am-050) | Impersonate three people you know, like how they laugh or talk, and let them guess who's who. |
 | 051 | [Wave at a Stranger](https://cogvivo.com/en/challenge/wave-at-a-stranger-051) | Wave at a stranger and see if they wave back. |
 | 061 | [Sweet Note](https://cogvivo.com/en/challenge/sweet-note-061) | Write someone a sweet note. |
-| 062 | [Thank-You Message](https://cogvivo.com/en/challenge/thank-you-message-062) | Send someone a message to thank them. One tap shares it on WhatsApp. |
 | 063 | [Long Time No Talk](https://cogvivo.com/en/challenge/long-time-no-talk-063) | Send a message to someone you haven't talked to in a long time. One tap shares it on WhatsApp. |
-| 064 | [Secret Chore](https://cogvivo.com/en/challenge/secret-chore-064) | Secretly do a chore someone else at home usually does, and film their reaction when they find out. |
 | 077 | [Spoon on Your Nose](https://cogvivo.com/en/challenge/spoon-on-your-nose-077) | Hang a spoon from the tip of your nose. How many seconds does it stay there? |
 | 080 | [Bottle Flip](https://cogvivo.com/en/challenge/bottle-flip-080) | Flip a plastic bottle with a little water in it so it lands upright. How many in a row can you land? |
 | 094 | [Mirror Me](https://cogvivo.com/en/challenge/mirror-me-094) | For 30 seconds, copy everything the person facing you does, like a mirror, while they keep making it harder. |
@@ -38,7 +35,6 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 102 | [Celebrity Impression](https://cogvivo.com/en/challenge/celebrity-impression-102) | Do an impression of a famous person. |
 | 103 | [Childhood Photo](https://cogvivo.com/en/challenge/childhood-photo-103) | Share a photo of yourself as a kid. |
 | 104 | [Double Chin](https://cogvivo.com/en/challenge/double-chin-104) | Take a selfie with the biggest double chin you can make. |
-| 105 | [Nostril Selfie](https://cogvivo.com/en/challenge/nostril-selfie-105) | Take a selfie from below, straight up your nostrils. |
 | 106 | [Face on the Window](https://cogvivo.com/en/challenge/face-on-the-window-106) | Press your face flat against a window and have someone take a photo from the other side. |
 | 107 | [Tape Face](https://cogvivo.com/en/challenge/tape-face-107) | Stick a piece of tape over your nose and cheeks and take a selfie. |
 | 108 | [Finger Mustache](https://cogvivo.com/en/challenge/finger-mustache-108) | Draw a mustache on your finger and hold it under your nose. |
@@ -55,20 +51,18 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 119 | [Scare Someone](https://cogvivo.com/en/challenge/scare-someone-119) | Hide and give a friend or housemate a fright. Not when they're on the stairs. |
 | 120 | [Master Thief](https://cogvivo.com/en/challenge/master-thief-120) | Secretly take something from a friend without them noticing, then give it back. |
 | 121 | [Fake Tattoo](https://cogvivo.com/en/challenge/fake-tattoo-121) | Draw a fake tattoo and make someone believe it's real. |
-| 122 | [Why?](https://cogvivo.com/en/challenge/why-122) | Answer everything someone says with "why?" and film it. |
 | 123 | [Fake Birthday](https://cogvivo.com/en/challenge/fake-birthday-123) | When you eat out, tell the restaurant it's someone's birthday when it isn't. |
 | 124 | [Cracked Screen](https://cogvivo.com/en/challenge/cracked-screen-124) | Set a photo of a cracked screen as the wallpaper on the phone of someone at home. |
 | 125 | [Note on the Back](https://cogvivo.com/en/challenge/note-on-the-back-125) | Secretly stick a funny note on a friend's back. How long do they walk around with it? |
 | 126 | [Broken Mouse](https://cogvivo.com/en/challenge/broken-mouse-126) | Stick a note under someone's computer mouse so it stops working. |
 | 127 | [Photo Frame](https://cogvivo.com/en/challenge/photo-frame-127) | Put a photo of yourself in a picture frame at home and wait until someone notices. |
 | 128 | [Copycat](https://cogvivo.com/en/challenge/copycat-128) | For one minute, repeat everything your brother, sister or friend says. |
-| 129 | [Guess the Song](https://cogvivo.com/en/challenge/guess-the-song-129) | Lip-sync part of a well-known song without sound. Viewers guess which song it is. |
+| 129 | [Guess the Song](https://cogvivo.com/en/challenge/guess-the-song-129) | Play one second of a song. Who can guess it? |
 | 130 | [Blind Taste Test](https://cogvivo.com/en/challenge/blind-taste-test-130) | With your eyes closed, taste what someone gives you and guess what it is. |
 | 131 | [Who Am I?](https://cogvivo.com/en/challenge/who-am-i-131) | Stick a note with a famous name on your forehead and ask questions to guess who you are. |
 | 132 | [Quick Drawing](https://cogvivo.com/en/challenge/quick-drawing-132) | Draw something in 10 seconds. Viewers guess what it is. |
 | 133 | [Makeover by a Friend](https://cogvivo.com/en/challenge/makeover-by-a-friend-133) | Let a friend do your make-up. |
 | 134 | [Mouth Full of Water](https://cogvivo.com/en/challenge/mouth-full-of-water-134) | Keep a sip of water in your mouth while someone tells jokes. Spit it out and you're out. |
-| 135 | [Tongue Out](https://cogvivo.com/en/challenge/tongue-out-135) | Read a sentence aloud with your tongue sticking out. |
 | 136 | [Craziest Laugh](https://cogvivo.com/en/challenge/craziest-laugh-136) | Let out your craziest laugh. |
 | 137 | [Food Face](https://cogvivo.com/en/challenge/food-face-137) | Make a face out of the food on your plate. |
 | 138 | [Crazy Hairdo](https://cogvivo.com/en/challenge/crazy-hairdo-138) | Let someone do your hair in the craziest style. |
@@ -82,7 +76,6 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 146 | [Funny Street Find](https://cogvivo.com/en/challenge/funny-street-find-146) | Take a photo of something funny you see on the street. |
 | 147 | [Weirdest Food](https://cogvivo.com/en/challenge/weirdest-food-147) | Photograph your weirdest food. |
 | 148 | [Favorite Candy](https://cogvivo.com/en/challenge/favorite-candy-148) | Take a photo of your favorite candy. |
-| 149 | [Parents' Ugliest Clothes](https://cogvivo.com/en/challenge/parents-ugliest-clothes-149) | Take a photo of your parents' ugliest clothes. |
 | 150 | [Halloween Costume](https://cogvivo.com/en/challenge/halloween-costume-150) | Show your best Halloween costume. |
 | 151 | [Party Costume](https://cogvivo.com/en/challenge/party-costume-151) | Show your best party costume. |
 | 152 | [Odd Pair](https://cogvivo.com/en/challenge/odd-pair-152) | Wear two different shoes or socks. |
@@ -93,9 +86,6 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 157 | [Just-Because Gift](https://cogvivo.com/en/challenge/just-because-gift-157) | Buy someone a little gift, just because. |
 | 158 | [Emoji Message](https://cogvivo.com/en/challenge/emoji-message-158) | Send your parents a message with only emojis. |
 | 159 | [Breakfast in Bed](https://cogvivo.com/en/challenge/breakfast-in-bed-159) | Make breakfast in bed for someone at home. |
-| 160 | [Bring Treats](https://cogvivo.com/en/challenge/bring-treats-160) | Bring treats for everyone at work or school. |
-| 161 | [Throw a Party](https://cogvivo.com/en/challenge/throw-a-party-161) | Throw a party. |
-| 162 | [Buy a Round](https://cogvivo.com/en/challenge/buy-a-round-162) | Treat your friends to a round of drinks. |
 | 163 | [Tell a Joke](https://cogvivo.com/en/challenge/tell-a-joke-163) | Tell a joke. |
 | 164 | [Pillow Fight](https://cogvivo.com/en/challenge/pillow-fight-164) | Have a pillow fight with your brother, sister or friend. |
 | 165 | [Dance with Your Parents](https://cogvivo.com/en/challenge/dance-with-your-parents-165) | Do a dance together with your dad or mom. |
@@ -106,7 +96,6 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 170 | [Flip the Switch](https://cogvivo.com/en/challenge/flip-the-switch-170) | Lights off, lights on, and you and someone else are wearing each other's clothes. |
 | 171 | [10 Year Challenge](https://cogvivo.com/en/challenge/10-year-challenge-171) | Put a photo from 10 years ago next to a photo from now. |
 | 172 | [Toilet Roll Keepy-Uppy](https://cogvivo.com/en/challenge/toilet-roll-keepy-uppy-172) | Keep a toilet roll up with your foot, just like a football. |
-| 173 | [Planking](https://cogvivo.com/en/challenge/planking-173) | Lie stiff as a plank in the craziest spot in your home. |
 | 174 | [Whisper Challenge](https://cogvivo.com/en/challenge/whisper-challenge-174) | Put on headphones with loud music and guess what someone is saying to you. |
 | 175 | [Mentos & Cola](https://cogvivo.com/en/challenge/mentos-cola-175) | Drop Mentos into a bottle of cola. |
 | 176 | [Ghost Photoshoot](https://cogvivo.com/en/challenge/ghost-photoshoot-176) | Do a photoshoot with a sheet over your head and sunglasses on. |
@@ -127,34 +116,25 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 191 | [Hide and Seek](https://cogvivo.com/en/challenge/hide-and-seek-191) | Play hide and seek. |
 | 192 | [Snowball Fight](https://cogvivo.com/en/challenge/snowball-fight-192) | Have a snowball fight. |
 | 193 | [Cannonball](https://cogvivo.com/en/challenge/cannonball-193) | Do a cannonball jump. |
-| 194 | [Water Slide](https://cogvivo.com/en/challenge/water-slide-194) | Go down a water slide. |
-| 195 | [Sleepover](https://cogvivo.com/en/challenge/sleepover-195) | Have a sleepover. |
-| 196 | [Puddle Jump](https://cogvivo.com/en/challenge/puddle-jump-196) | Jump into a puddle. |
 | 197 | [Keep the Balloon Up](https://cogvivo.com/en/challenge/keep-the-balloon-up-197) | Keep a balloon in the air without letting it touch the ground. |
 | 198 | [Polar Plunge](https://cogvivo.com/en/challenge/polar-plunge-198) | Jump into cold water. |
-| 199 | [Roller Coaster](https://cogvivo.com/en/challenge/roller-coaster-199) | Ride a roller coaster. |
-| 200 | [Trampoline](https://cogvivo.com/en/challenge/trampoline-200) | Jump on a trampoline. |
 | 201 | [Buried in the Sand](https://cogvivo.com/en/challenge/buried-in-the-sand-201) | Get buried in the sand. |
 | 202 | [Keepy-Uppy](https://cogvivo.com/en/challenge/keepy-uppy-202) | How many times can you keep a ball up? |
 | 203 | [Morning Hair](https://cogvivo.com/en/challenge/morning-hair-203) | Take a selfie of your hair as soon as you wake up. |
 | 204 | [Tights Face](https://cogvivo.com/en/challenge/tights-face-204) | Pull a pair of tights over your head and take a selfie. |
 | 205 | [Balloon Hair](https://cogvivo.com/en/challenge/balloon-hair-205) | Rub a balloon on your hair and take a photo. |
-| 206 | [Wig](https://cogvivo.com/en/challenge/wig-206) | Put on a wig. |
 | 207 | [Craziest Hat](https://cogvivo.com/en/challenge/craziest-hat-207) | Put on the craziest hat. |
 | 208 | [Weirdest Sound](https://cogvivo.com/en/challenge/weirdest-sound-208) | Make the weirdest sound you can. |
 | 209 | [Cross-Eyed](https://cogvivo.com/en/challenge/cross-eyed-209) | Take a selfie while going cross-eyed. |
 | 210 | [Swim Cap](https://cogvivo.com/en/challenge/swim-cap-210) | Put on a swim cap and take a selfie. |
-| 211 | [Sunglasses Indoors](https://cogvivo.com/en/challenge/sunglasses-indoors-211) | Wear sunglasses indoors. |
 | 212 | [Googly Eyes](https://cogvivo.com/en/challenge/googly-eyes-212) | Stick googly eyes on something. |
 | 213 | [Fake Candy](https://cogvivo.com/en/challenge/fake-candy-213) | Give someone a candy that is secretly something else entirely. |
 | 214 | [Salt in the Sugar Bowl](https://cogvivo.com/en/challenge/salt-in-the-sugar-bowl-214) | Secretly swap the sugar for salt. |
 | 215 | [Shaving Foam](https://cogvivo.com/en/challenge/shaving-foam-215) | Put shaving foam on the hand of someone who's asleep and tickle their nose. |
-| 216 | [Ice Cube](https://cogvivo.com/en/challenge/ice-cube-216) | Secretly drop an ice cube down someone's shirt. |
 | 217 | [Invisible](https://cogvivo.com/en/challenge/invisible-217) | Pretend someone is invisible. |
 | 218 | [Wrong Name](https://cogvivo.com/en/challenge/wrong-name-218) | Keep calling someone by the wrong name. |
 | 219 | [Make Them Believe It](https://cogvivo.com/en/challenge/make-them-believe-it-219) | Make someone believe something that isn't true. |
 | 220 | [Fake Bug](https://cogvivo.com/en/challenge/fake-bug-220) | Scare someone with a fake bug. |
-| 221 | [Fake Drop](https://cogvivo.com/en/challenge/fake-drop-221) | Pretend to drop something expensive. |
 | 222 | [Water Pistol](https://cogvivo.com/en/challenge/water-pistol-222) | Squirt someone with a water pistol. |
 | 223 | [Whoopee Cushion](https://cogvivo.com/en/challenge/whoopee-cushion-223) | Set off a whoopee cushion. |
 | 224 | [What the Fluff](https://cogvivo.com/en/challenge/what-the-fluff-224) | Hold up a blanket, drop it and hide. What does your dog or cat do? |
@@ -197,17 +177,74 @@ There are also [21 duels](duels.md) to do against someone else, and [198 countri
 | 261 | [Hug](https://cogvivo.com/en/challenge/hug-261) | Give someone a hug, just because. |
 | 262 | [Flower](https://cogvivo.com/en/challenge/flower-262) | Give someone a flower. |
 | 263 | [Cook for Someone](https://cogvivo.com/en/challenge/cook-for-someone-263) | Cook for someone. |
-| 264 | [Just Call](https://cogvivo.com/en/challenge/just-call-264) | Call someone, just because. |
 | 265 | [Help Someone](https://cogvivo.com/en/challenge/help-someone-265) | Help someone, just because. |
-| 266 | [Share](https://cogvivo.com/en/challenge/share-266) | Share something tasty with someone. |
 | 267 | [Make Them Laugh](https://cogvivo.com/en/challenge/make-them-laugh-267) | Make someone laugh. |
-| 268 | [Just Say Thanks](https://cogvivo.com/en/challenge/just-say-thanks-268) | Thank someone, just because. |
-| 269 | [Picnic](https://cogvivo.com/en/challenge/picnic-269) | Have a picnic. |
-| 270 | [Game Night](https://cogvivo.com/en/challenge/game-night-270) | Have a game night. |
-| 271 | [Movie Night](https://cogvivo.com/en/challenge/movie-night-271) | Have a movie night. |
-| 272 | [Sorry](https://cogvivo.com/en/challenge/sorry-272) | Say sorry to someone. |
-| 273 | [How Are You?](https://cogvivo.com/en/challenge/how-are-you-273) | Ask someone how they're really doing. |
-| 274 | [I Love You](https://cogvivo.com/en/challenge/i-love-you-274) | Say "I love you" to someone, just because. |
+| 275 | [Funniest GTA Clip](https://cogvivo.com/en/challenge/funniest-gta-clip-275) | Upload your funniest GTA clip. |
+| 276 | [Weirdest Game Glitch](https://cogvivo.com/en/challenge/weirdest-game-glitch-276) | Show the weirdest glitch you've found in a game. |
+| 277 | [GTA in Real Life](https://cogvivo.com/en/challenge/gta-in-real-life-277) | Act out a GTA moment in real life. |
+| 278 | [You're Under Arrest](https://cogvivo.com/en/challenge/youre-under-arrest-278) | Do ILLIT's dance: toss the cap, shake your leg, blow the whistle and finish with a finger gun. |
+| 279 | [Bicep Heart](https://cogvivo.com/en/challenge/bicep-heart-279) | Make a heart together with your biceps. |
+| 280 | [It's time!](https://cogvivo.com/en/challenge/its-time-280) | Recreate Mariah Carey's It's time! video. |
+| 281 | [Ugliest Christmas Sweater](https://cogvivo.com/en/challenge/ugliest-christmas-sweater-281) | Put on the ugliest Christmas sweater. |
+| 282 | [Pet in a Santa Hat](https://cogvivo.com/en/challenge/pet-santa-hat-282) | Put a Santa hat on your pet. |
+| 283 | [Fake Present](https://cogvivo.com/en/challenge/fake-present-283) | Wrap up something silly and give it as a present. |
+| 284 | [Human Christmas Tree](https://cogvivo.com/en/challenge/human-christmas-tree-284) | Decorate someone as a Christmas tree. |
+| 285 | [ASMR Tapping](https://cogvivo.com/en/challenge/softest-tap-285) | Tap as softly as you can with your nails on something around you. Who makes the most satisfying tapping sound? |
+| 286 | [ASMR Whisper](https://cogvivo.com/en/challenge/whispered-compliment-286) | Whisper three compliments to the camera. |
+| 287 | [ASMR Eating](https://cogvivo.com/en/challenge/crunchy-bite-287) | Eat something crunchy as close to the microphone as you can. |
+| 288 | [ASMR Brush](https://cogvivo.com/en/challenge/brush-asmr-288) | Slowly brush over your phone's microphone with a soft brush. Who makes the most relaxing brushing sound? |
+| 289 | [Hug Your Brother-in-Law](https://cogvivo.com/en/challenge/hug-your-brother-in-law-289) | Give your brother-in-law a hug out of nowhere. |
+| 290 | [Copy the Monkey](https://cogvivo.com/en/challenge/copy-the-monkey-290) | Toss a stuffed monkey in the air. Everyone has to strike exactly the pose it lands in. |
+| 291 | [Talk With Your Eyes](https://cogvivo.com/en/challenge/talk-with-your-eyes-291) | Say something without words, using only your eyes. Viewers guess what you mean. |
+| 292 | [Jingle Bell Rock Brazil](https://cogvivo.com/en/challenge/jingle-bell-rock-brazil-292) | Get everyone together and do the Jingle Bell Rock Brazil Christmas dance. |
+| 293 | [Face the Cookie](https://cogvivo.com/en/challenge/face-the-cookie-293) | Put a cookie on your forehead and get it into your mouth without using your hands. |
+| 294 | [Nose Dive](https://cogvivo.com/en/challenge/nose-dive-294) | Put a little petroleum jelly on your nose and move as many cotton balls as you can to another bowl in one minute, no hands. |
+| 295 | [Pass the Orange](https://cogvivo.com/en/challenge/pass-the-orange-295) | Pass an orange from chin to chin without using your hands. If it drops, start over. |
+| 296 | [Bean Boozled](https://cogvivo.com/en/challenge/bean-boozled-296) | Eat a jelly bean from Bean Boozled. Did you get the tasty flavor or the gross one? |
+| 297 | [Accent Challenge](https://cogvivo.com/en/challenge/accent-challenge-297) | Say the same sentence in five different accents. Which one do you nail? |
+| 298 | [The Shoe Game](https://cogvivo.com/en/challenge/the-shoe-game-298) | Sit back to back, each holding one of your shoes and one of theirs. For every question, raise the shoe of whoever it fits. |
+| 299 | [Cup Song](https://cogvivo.com/en/challenge/cup-song-299) | Do the Cup Song rhythm with a cup on the table. |
+| 300 | [Gummy or Real?](https://cogvivo.com/en/challenge/gummy-vs-real-food-300) | Someone puts two things in front of you: one is real food, the other is candy. Pick one and take a bite. |
+| 301 | [Running Man](https://cogvivo.com/en/challenge/running-man-challenge-301) | Do the Running Man: running in place, but as a dance. |
+| 302 | [Leaf Blower Face](https://cogvivo.com/en/challenge/leaf-blower-face-302) | Have someone point a hair dryer or leaf blower at your face and film it in slow motion. |
+| 303 | [Egg and Spoon Race](https://cogvivo.com/en/challenge/egg-and-spoon-race-303) | Race to the finish with an egg on a spoon. If it falls, go back to the start. |
+| 304 | [Three-Legged Race](https://cogvivo.com/en/challenge/three-legged-race-304) | Tie your leg to someone else's and race to the finish together. |
+| 305 | [The Floss](https://cogvivo.com/en/challenge/floss-dance-305) | Do the floss: swing your arms back and forth past your hips, as fast as you can. |
+| 306 | [Invisible Box](https://cogvivo.com/en/challenge/invisible-box-306) | Step onto a box that isn't there: put your foot in the air and jump over it with your other leg. |
+| 307 | [Pringles Ring](https://cogvivo.com/en/challenge/pringles-ring-307) | Build a ring out of Pringles that stays standing, no glue. |
+| 308 | [Couples Yoga](https://cogvivo.com/en/challenge/couples-yoga-308) | Do a yoga pose for two, like balancing someone in the air on your feet. |
+| 309 | [Blindfolded Makeup](https://cogvivo.com/en/challenge/blindfolded-makeup-309) | Let someone do your makeup while they're blindfolded. |
+| 310 | [Pillow Challenge](https://cogvivo.com/en/challenge/pillow-challenge-310) | Make an outfit out of a pillow with a belt around it and pose like you're on the runway. |
+| 311 | [Pancake Art](https://cogvivo.com/en/challenge/pancake-art-311) | Make a pancake shaped like a face, animal or character. Viewers guess what it is. |
+| 312 | [Freeze Dance](https://cogvivo.com/en/challenge/freeze-dance-312) | Dance to the music. When it stops, freeze completely. Whoever moves is out. |
+| 313 | [Gingerbread House](https://cogvivo.com/en/challenge/gingerbread-house-313) | Build a gingerbread house. Do it together, but each of you can use only one hand. |
+| 314 | [Who Knows Me Better?](https://cogvivo.com/en/challenge/who-knows-me-better-314) | Have two people, like your mom and your best friend, answer the same questions about you. Who gets the most right? |
+| 315 | [Who's Most Likely To?](https://cogvivo.com/en/challenge/most-likely-to-315) | With two or more people, ask questions like "who's most likely to get lost?" and all point at the answer at the same time. |
+| 316 | [Wheelbarrow Race](https://cogvivo.com/en/challenge/wheelbarrow-race-316) | One walks on their hands while the other holds their legs. Race to the finish like that. |
+| 317 | [Thumb War](https://cogvivo.com/en/challenge/thumb-war-317) | Hook your fingers into someone else's and pin their thumb down for three seconds. |
+| 318 | [Snow Angel](https://cogvivo.com/en/challenge/snow-angel-318) | Lie on your back in the snow and make a snow angel. Film it from above. |
+| 319 | [Jenga](https://cogvivo.com/en/challenge/jenga-319) | Play Jenga and film the moment the tower falls. |
+| 320 | [Piggyback Race](https://cogvivo.com/en/challenge/piggyback-race-320) | Carry someone on your back and race another pair to the finish. |
+| 321 | [Apple Dance](https://cogvivo.com/en/challenge/apple-dance-321) | Do the Apple dance to the Charli XCX song. |
+| 322 | [Blindfold Drawing](https://cogvivo.com/en/challenge/blindfold-drawing-322) | Draw something while blindfolded. Viewers guess what it was supposed to be. |
+| 323 | [Staring Contest](https://cogvivo.com/en/challenge/staring-contest-323) | Look someone straight in the eyes. Whoever blinks or laughs first loses. |
+| 324 | [Arm Wrestling](https://cogvivo.com/en/challenge/arm-wrestling-324) | Challenge your dad, grandpa or strongest friend to an arm wrestle. |
+| 325 | [Scuba Dance](https://cogvivo.com/en/challenge/scuba-dance-325) | Do the Scuba dance, the big dance of this year's World Cup. |
+| 326 | [Party at the Beach](https://cogvivo.com/en/challenge/party-at-the-beach-326) | Do the Party at the Beach dance wherever you are: in the living room, on the street or in the snow. |
+| 327 | [Catch the Thief](https://cogvivo.com/en/challenge/catch-the-thief-327) | Leave something lying around and film which of your friends takes it. |
+| 329 | [Fake Lottery Ticket](https://cogvivo.com/en/challenge/fake-lottery-ticket-329) | Give someone a fake lottery ticket and film the reaction. |
+| 330 | [TV Prank](https://cogvivo.com/en/challenge/tv-prank-330) | Pull a prank with the TV: a fake broken screen, secretly switching channels or something else. |
+| 332 | [Prank](https://cogvivo.com/en/challenge/prank-332) | Prank someone you know and film it. |
+| 333 | [Ragebait](https://cogvivo.com/en/challenge/ragebait-333) | Make someone you know mad over something small and film it. |
+| 334 | [Finish the Lyrics](https://cogvivo.com/en/challenge/finish-the-lyrics-334) | Sing part of a song to someone. They have to keep singing. |
+| 335 | [Blind Karaoke](https://cogvivo.com/en/challenge/blind-karaoke-335) | Sing a well-known song without seeing the lyrics. |
+| 336 | [Singing in Public](https://cogvivo.com/en/challenge/singing-in-public-336) | Sing out in public and film how people react. |
+| 337 | [Public Piano](https://cogvivo.com/en/challenge/public-piano-337) | Play a public piano and film who joins in. |
+| 338 | [Prank Call](https://cogvivo.com/en/challenge/prank-call-338) | Call a friend or family member and play a prank on them. |
+| 339 | [Calling to Say Goodnight](https://cogvivo.com/en/challenge/calling-to-say-goodnight-339) | Call a friend just to say goodnight. |
+| 340 | [Passing the Phone](https://cogvivo.com/en/challenge/passing-the-phone-340) | Say something funny or mean about someone without saying their name. Then pass the phone to that person. |
+| 341 | [Whipped Cream Challenge](https://cogvivo.com/en/challenge/whipped-cream-challenge-341) | Squirt whipped cream on your hand, slap your arm with your other hand and catch the cream in your mouth. |
+| 342 | [Bottle Kick Challenge](https://cogvivo.com/en/challenge/bottle-kick-challenge-342) | Stack two water bottles on top of each other, strike a kung fu pose and kick them off. |
 
 These challenges also exist in 31 languages: see [translations/challenges](../translations/challenges/).
 

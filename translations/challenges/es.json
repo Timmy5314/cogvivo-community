@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Pon tu cara más rara",
+		"Pon la cara más rara que puedas y hazte un selfi. Bizquear, sacar la lengua, nariz de cerdito: todo vale. Cuanto más rara, más estrellas.",
+		""
+	],
 	"c002": [
 		"Cara de póker con limón",
 		"Muerde un gajo de limón y mantén la cara seria durante 10 segundos. Una mueca y pierdes.",
 		""
 	],
-	"c003": [
-		"¿Puedes hacer esto?",
-		"Prueba estas cuatro: enrollar la lengua, levantar una sola ceja, mover las orejas y tocarte la nariz con la lengua. ¿Cuántas te salen?",
-		""
-	],
 	"c004": [
 		"Caras de emoji",
-		"Imita estos cinco emojis solo con la cara, dos segundos cada uno: 😱 🤨 😴 🤢 😍",
+		"Imita estos cinco emojis solo con la cara: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Objeto con cara",
 		"Toma una foto de un objeto que parezca tener cara.",
-		""
-	],
-	"c028": [
-		"Sostén la luna",
-		"Toma una foto en la que sostienes la luna entre dos dedos.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Escríbele a alguien una notita bonita.",
 		""
 	],
-	"c062": [
-		"Mensaje de gracias",
-		"Mándale a alguien un mensaje para darle las gracias. Con un toque lo compartes por WhatsApp.",
-		""
-	],
 	"c063": [
 		"Hace mucho que no hablamos",
 		"Mándale un mensaje a alguien con quien no hablas desde hace mucho. Con un toque lo compartes por WhatsApp.",
-		""
-	],
-	"c064": [
-		"Tarea secreta",
-		"Haz a escondidas una tarea que en tu casa suele hacer otra persona, y graba su reacción cuando lo descubra.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Papada",
 		"Tómate una selfie con la papada más grande que puedas hacer.",
-		""
-	],
-	"c105": [
-		"Selfie de nariz",
-		"Tómate una selfie desde abajo, directo a tus fosas nasales.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Dibújate un tatuaje falso y haz que alguien crea que es real.",
 		""
 	],
-	"c122": [
-		"¿Por qué?",
-		"Responde «¿por qué?» a todo lo que diga alguien y grábalo.",
-		""
-	],
 	"c123": [
 		"Cumpleaños falso",
 		"Cuando salgas a comer, dile al restaurante que alguien cumple años aunque no sea cierto.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Adivina la canción",
-		"Haz playback de un pedazo de una canción conocida, sin sonido. Los espectadores adivinan cuál es.",
+		"Pon un segundo de una canción. ¿Quién la adivina?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Boca llena de agua",
 		"Aguanta un trago de agua en la boca mientras alguien cuenta chistes. Si lo escupes, pierdes.",
-		""
-	],
-	"c135": [
-		"Lengua de fuera",
-		"Lee una frase en voz alta con la lengua de fuera.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"Toma una foto de tu dulce favorito.",
 		""
 	],
-	"c149": [
-		"La ropa fea de tus papás",
-		"Toma una foto de la ropa más fea de tus papás.",
-		""
-	],
 	"c150": [
 		"Disfraz de Halloween",
 		"Enseña tu mejor disfraz de Halloween.",
@@ -435,21 +400,6 @@
 		"Prepárale a alguien de tu casa un desayuno en la cama.",
 		""
 	],
-	"c160": [
-		"Lleva algo rico",
-		"Lleva algo rico para todos al trabajo o a la escuela.",
-		""
-	],
-	"c161": [
-		"Haz una fiesta",
-		"Haz una fiesta.",
-		""
-	],
-	"c162": [
-		"Invita una ronda",
-		"Invítales una ronda de bebidas a tus amigos.",
-		""
-	],
 	"c163": [
 		"Cuenta un chiste",
 		"Cuenta un chiste.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"Dominadas con papel higiénico",
 		"Haz dominadas con un rollo de papel higiénico con el pie, como con un balón.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Túmbate tieso como una tabla en el sitio más loco de tu casa.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Tírate al agua haciendo la bomba.",
 		"Solo en agua profunda."
 	],
-	"c194": [
-		"Tobogán de agua",
-		"Tírate por un tobogán de agua.",
-		""
-	],
-	"c195": [
-		"Fiesta de pijamas",
-		"Haz una fiesta de pijamas.",
-		""
-	],
-	"c196": [
-		"Saltar en un charco",
-		"Salta en un charco.",
-		""
-	],
 	"c197": [
 		"Globo en el aire",
 		"Mantén un globo en el aire sin que toque el suelo.",
@@ -629,16 +559,6 @@
 		"Chapuzón helado",
 		"Salta al agua fría.",
 		"Nunca solo, y solo donde se pueda nadar."
-	],
-	"c199": [
-		"Montaña rusa",
-		"Súbete a una montaña rusa.",
-		""
-	],
-	"c200": [
-		"Trampolín",
-		"Salta en un trampolín.",
-		""
 	],
 	"c201": [
 		"Enterrado en la arena",
@@ -665,11 +585,6 @@
 		"Frota un globo en tu pelo y toma una foto.",
 		""
 	],
-	"c206": [
-		"Peluca",
-		"Ponte una peluca.",
-		""
-	],
 	"c207": [
 		"El sombrero más loco",
 		"Ponte el sombrero más loco.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Gorro de natación",
 		"Ponte un gorro de natación y tómate una selfie.",
-		""
-	],
-	"c211": [
-		"Lentes de sol dentro",
-		"Lleva lentes de sol dentro de casa.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Pon espuma de afeitar en la mano de alguien que duerme y hazle cosquillas en la nariz.",
 		""
 	],
-	"c216": [
-		"Cubo de hielo",
-		"Mete a escondidas un cubo de hielo en la camiseta de alguien.",
-		""
-	],
 	"c217": [
 		"Invisible",
 		"Haz como si alguien fuera invisible.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Bicho falso",
 		"Asusta a alguien con un bicho falso.",
-		""
-	],
-	"c221": [
-		"Caída falsa",
-		"Haz como si se te cayera algo caro.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Cocina para alguien.",
 		""
 	],
-	"c264": [
-		"Llamar porque sí",
-		"Llama a alguien porque sí.",
-		""
-	],
 	"c265": [
 		"Ayuda a alguien",
 		"Ayuda a alguien porque sí.",
-		""
-	],
-	"c266": [
-		"Compartir",
-		"Comparte algo rico con alguien.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Haz reír a alguien.",
 		""
 	],
-	"c268": [
-		"Dar las gracias porque sí",
-		"Dale las gracias a alguien porque sí.",
+	"c275": [
+		"El clip de GTA más gracioso",
+		"Sube tu clip de GTA más gracioso.",
 		""
 	],
-	"c269": [
-		"Pícnic",
-		"Haz un pícnic.",
+	"c276": [
+		"El glitch más raro",
+		"Enseña el glitch más raro que hayas visto en un juego.",
 		""
 	],
-	"c270": [
-		"Noche de juegos",
-		"Haz una noche de juegos.",
+	"c277": [
+		"GTA en la vida real",
+		"Recrea un momento de GTA en la vida real.",
 		""
 	],
-	"c271": [
-		"Noche de películas",
-		"Haz una noche de películas.",
+	"c278": [
+		"You're Under Arrest",
+		"Haz el baile de ILLIT: lanza la gorra, sacude la pierna, toca el silbato y termina con una pistola de dedos.",
 		""
 	],
-	"c272": [
-		"Perdón",
-		"Pídele perdón a alguien.",
+	"c279": [
+		"Corazón de bíceps",
+		"Haz un corazón con los bíceps junto a otra persona.",
 		""
 	],
-	"c273": [
-		"¿Cómo estás?",
-		"Pregúntale a alguien cómo está de verdad.",
+	"c280": [
+		"It's time!",
+		"Recrea el vídeo It's time! de Mariah Carey.",
 		""
 	],
-	"c274": [
-		"Te quiero",
-		"Dile «te quiero» a alguien porque sí.",
+	"c281": [
+		"El suéter navideño más feo",
+		"Ponte el suéter navideño más feo.",
+		""
+	],
+	"c282": [
+		"Mascota con gorro de Papá Noel",
+		"Ponle un gorro de Papá Noel a tu mascota.",
+		""
+	],
+	"c283": [
+		"Regalo falso",
+		"Envuelve algo absurdo y dalo como regalo.",
+		""
+	],
+	"c284": [
+		"Árbol de Navidad humano",
+		"Decora a alguien como árbol de Navidad.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Golpea lo más suave que puedas con las uñas sobre algo a tu alrededor. ¿Quién hace el sonido más satisfactorio?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Susurra tres cumplidos a la cámara.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Come algo crujiente lo más cerca posible del micrófono.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Pasa despacio una brocha suave por el micrófono del móvil. ¿Quién hace el sonido más relajante?",
+		""
+	],
+	"c289": [
+		"Abraza a tu cuñado",
+		"Abraza a tu cuñado porque sí.",
+		""
+	],
+	"c290": [
+		"Imita al mono",
+		"Lanza un mono de peluche al aire. Todos tienen que ponerse exactamente en la postura en la que cae.",
+		""
+	],
+	"c291": [
+		"Habla con los ojos",
+		"Di algo sin palabras, solo con los ojos. Los espectadores adivinan lo que quieres decir.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Haced todos juntos el baile navideño de Jingle Bell Rock Brazil.",
+		""
+	],
+	"c293": [
+		"Galleta en la cara",
+		"Ponte una galleta en la frente y llévala hasta la boca sin usar las manos.",
+		""
+	],
+	"c294": [
+		"Nariz de algodón",
+		"Ponte un poco de vaselina en la nariz y lleva todas las bolitas de algodón que puedas a otro bol en un minuto, sin manos.",
+		""
+	],
+	"c295": [
+		"Pasa la naranja",
+		"Pasad una naranja de barbilla a barbilla, sin manos. Si se cae, volvéis a empezar.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Cómete una gominola de Bean Boozled. ¿Te ha tocado el sabor rico o el asqueroso?",
+		""
+	],
+	"c297": [
+		"Reto de acentos",
+		"Di la misma frase con cinco acentos distintos. ¿Cuál te sale mejor?",
+		""
+	],
+	"c298": [
+		"El juego del zapato",
+		"Sentaos espalda con espalda, cada uno con un zapato suyo y uno del otro. En cada pregunta, levantad el zapato de quien sea.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Haz el ritmo del vaso de la Cup Song, con un vaso sobre la mesa.",
+		""
+	],
+	"c300": [
+		"¿Gominola o real?",
+		"Alguien te pone dos cosas delante: una es comida de verdad y la otra es una gominola. Elige una y dale un mordisco.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Haz el Running Man: correr sin moverte del sitio, pero bailando.",
+		""
+	],
+	"c302": [
+		"Cara de secador",
+		"Pide a alguien que te apunte a la cara con un secador o un soplador de hojas y grábalo a cámara lenta.",
+		""
+	],
+	"c303": [
+		"Carrera del huevo",
+		"Corre hasta la meta con un huevo en una cuchara. Si se cae, vuelves a la salida.",
+		""
+	],
+	"c304": [
+		"Carrera de tres piernas",
+		"Átate la pierna a la de otra persona y corred juntos hasta la meta.",
+		""
+	],
+	"c305": [
+		"El floss",
+		"Haz el floss: mueve los brazos de un lado a otro pasando por las caderas, lo más rápido que puedas.",
+		""
+	],
+	"c306": [
+		"La caja invisible",
+		"Súbete a una caja que no existe: pon el pie en el aire y salta por encima con la otra pierna.",
+		""
+	],
+	"c307": [
+		"Anillo de Pringles",
+		"Construye un anillo de Pringles que se mantenga en pie, sin pegamento.",
+		""
+	],
+	"c308": [
+		"Yoga en pareja",
+		"Haced una postura de yoga entre dos, como sostener a alguien en el aire con los pies.",
+		""
+	],
+	"c309": [
+		"Maquillaje a ciegas",
+		"Deja que alguien te maquille con los ojos vendados.",
+		""
+	],
+	"c310": [
+		"Look de almohada",
+		"Hazte un look con una almohada y un cinturón alrededor, y posa como en una pasarela.",
+		""
+	],
+	"c311": [
+		"Arte con tortitas",
+		"Haz una tortita con forma de cara, animal o personaje. Los espectadores adivinan qué es.",
+		""
+	],
+	"c312": [
+		"Baile de estatuas",
+		"Baila con la música. Cuando se pare, quédate totalmente congelado. Quien se mueva, queda eliminado.",
+		""
+	],
+	"c313": [
+		"Casita de jengibre",
+		"Construye una casita de jengibre. Hacedlo juntos, pero cada uno con una sola mano.",
+		""
+	],
+	"c314": [
+		"¿Quién me conoce mejor?",
+		"Haz que dos personas, como tu madre y tu mejor amigo, respondan las mismas preguntas sobre ti. ¿Quién acierta más?",
+		""
+	],
+	"c315": [
+		"¿Quién es más probable que…?",
+		"Entre dos o más, haced preguntas como «¿Quién es más probable que se pierda?» y señalad todos a la vez a la persona.",
+		""
+	],
+	"c316": [
+		"Carrera de carretillas",
+		"Uno camina con las manos y el otro le sujeta las piernas. Así corréis hasta la meta.",
+		""
+	],
+	"c317": [
+		"Guerra de pulgares",
+		"Engancha tus dedos con los de otra persona y aplasta su pulgar durante tres segundos.",
+		""
+	],
+	"c318": [
+		"Ángel de nieve",
+		"Túmbate boca arriba en la nieve y haz un ángel. Grábalo desde arriba.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Juega al Jenga y graba el momento en que cae la torre.",
+		""
+	],
+	"c320": [
+		"Carrera a caballito",
+		"Lleva a alguien a caballito y haced una carrera contra otra pareja hasta la meta.",
+		""
+	],
+	"c321": [
+		"Baile de Apple",
+		"Haz el baile de Apple con la canción de Charli XCX.",
+		""
+	],
+	"c322": [
+		"Dibujo a ciegas",
+		"Dibuja algo con los ojos vendados. Los espectadores adivinan qué tenía que ser.",
+		""
+	],
+	"c323": [
+		"¿Quién parpadea primero?",
+		"Mira a alguien directamente a los ojos. Quien parpadee o se ría primero, pierde.",
+		""
+	],
+	"c324": [
+		"Pulso",
+		"Reta a tu padre, a tu abuelo o a tu amigo más fuerte a un pulso.",
+		""
+	],
+	"c325": [
+		"Baile Scuba",
+		"Haz el baile Scuba, el gran baile del Mundial de este año.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Haz el baile de Party at the Beach estés donde estés: en el salón, en la calle o en la nieve.",
+		""
+	],
+	"c327": [
+		"Pilla al ladrón",
+		"Deja algo a la vista y graba cuál de tus amigos se lo lleva.",
+		""
+	],
+	"c329": [
+		"Boleto de lotería falso",
+		"Dale a alguien un boleto de lotería falso y graba su reacción.",
+		""
+	],
+	"c330": [
+		"Broma con la tele",
+		"Haz una broma con la tele: una pantalla rota falsa, cambiar de canal a escondidas u otra cosa.",
+		""
+	],
+	"c332": [
+		"Broma",
+		"Hazle una broma a alguien que conozcas y grábala.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Saca de quicio a alguien que conozcas por una tontería y grábalo.",
+		""
+	],
+	"c334": [
+		"Termina la canción",
+		"Cántale a alguien un trozo de una canción. Tiene que seguir cantando.",
+		""
+	],
+	"c335": [
+		"Karaoke sin letra",
+		"Canta una canción conocida sin ver la letra.",
+		""
+	],
+	"c336": [
+		"Cantar en la calle",
+		"Canta en la calle y graba cómo reacciona la gente.",
+		""
+	],
+	"c337": [
+		"Piano en la calle",
+		"Toca un piano público y graba quién se une.",
+		""
+	],
+	"c338": [
+		"Broma telefónica",
+		"Llama a un amigo o a alguien de tu familia y gástale una broma.",
+		"Pregunta después si puedes publicarlo."
+	],
+	"c339": [
+		"Llamar para dar las buenas noches",
+		"Llama a un amigo solo para darle las buenas noches.",
+		"Pregunta después si puedes publicarlo."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Di algo gracioso o cruel sobre alguien sin decir su nombre. Luego pásale el móvil a esa persona.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Échate nata montada en la mano, date un golpe en el brazo con la otra mano y atrapa la nata con la boca.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Pon dos botellas de agua una encima de otra, haz una pose de kung-fu y derríbalas de una patada.",
 		""
 	],
 	"d001": [

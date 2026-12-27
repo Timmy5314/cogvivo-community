@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Udělej nejdivnější obličej",
+		"Udělej ten nejdivnější obličej, jaký zvládneš, a vyfoť si selfie. Šilhej, vypláznutý jazyk, prasečí nos: všechno platí. Čím divnější, tím víc hvězd.",
+		""
+	],
 	"c002": [
 		"Citronový pokerface",
 		"Zakousni se do měsíčku citronu a udrž 10 sekund vážnou tvář. Jedna grimasa a prohráváš.",
 		""
 	],
-	"c003": [
-		"Dokážeš to?",
-		"Zkus těchto čtyř věcí: stočit jazyk do trubičky, zvednout jedno obočí, pohnout ušima a dotknout se jazykem nosu. Kolik z nich zvládneš?",
-		""
-	],
 	"c004": [
 		"Emoji obličeje",
-		"Napodob těchto pět emoji jen obličejem, každé dvě sekundy: 😱 🤨 😴 🤢 😍",
+		"Napodob těchto pět emoji jen obličejem: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Věc s obličejem",
 		"Vyfoť předmět, který vypadá, jako by měl obličej.",
-		""
-	],
-	"c028": [
-		"Drž měsíc",
-		"Vyfoť se, jak držíš měsíc mezi dvěma prsty.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Napiš někomu milý vzkaz.",
 		""
 	],
-	"c062": [
-		"Zpráva s poděkováním",
-		"Pošli někomu zprávu, ve které mu poděkuješ. Jedním klepnutím ji sdílíš na WhatsAppu.",
-		""
-	],
 	"c063": [
 		"Dlouho ticho",
 		"Napiš někomu, s kým ses dlouho neslyšel(a). Jedním klepnutím to sdílíš na WhatsAppu.",
-		""
-	],
-	"c064": [
-		"Tajná povinnost",
-		"Tajně udělej domácí práci, kterou obvykle dělá někdo jiný, a natoč, jak zareaguje, když na to přijde.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Dvojitá brada",
 		"Udělej selfie s co největší dvojitou bradou.",
-		""
-	],
-	"c105": [
-		"Selfie z nosních dírek",
-		"Vyfoť selfie zespodu, přímo do nosních dírek.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Nakresli si falešné tetování a přesvědč někoho, že je pravé.",
 		""
 	],
-	"c122": [
-		"Proč?",
-		"Na všechno, co někdo řekne, odpovídej „proč?“ a natoč to.",
-		""
-	],
 	"c123": [
 		"Falešné narozeniny",
 		"Když jdeš do restaurace, řekni obsluze, že má někdo narozeniny, i když nemá.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Uhodni písničku",
-		"Bez zvuku zahraj pusou část známé písničky. Diváci hádají, která to je.",
+		"Pusť jednu vteřinu písničky. Kdo ji uhodne?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Pusa plná vody",
 		"Drž v puse doušek vody, zatímco ti někdo vypráví vtipy. Když ji vyplivneš, jsi venku.",
-		""
-	],
-	"c135": [
-		"Jazyk ven",
-		"Přečti nahlas větu s vyplazeným jazykem.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"Vyfoť svou oblíbenou sladkost.",
 		""
 	],
-	"c149": [
-		"Nejošklivější oblečení rodičů",
-		"Vyfoť nejošklivější oblečení svých rodičů.",
-		""
-	],
 	"c150": [
 		"Halloweenský kostým",
 		"Ukaž svůj nejlepší halloweenský kostým.",
@@ -435,21 +400,6 @@
 		"Připrav někomu doma snídani do postele.",
 		""
 	],
-	"c160": [
-		"Přines něco dobrého",
-		"Přines něco dobrého pro všechny v práci nebo ve škole.",
-		""
-	],
-	"c161": [
-		"Uspořádej párty",
-		"Uspořádej párty.",
-		""
-	],
-	"c162": [
-		"Pozvi na rundu",
-		"Pozvi kamarády na rundu pití.",
-		""
-	],
 	"c163": [
 		"Řekni vtip",
 		"Řekni vtip.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"Kopaná s rolí toaletního papíru",
 		"Udrž nohou roli toaletního papíru ve vzduchu jako fotbalový míč.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Lehni si ztuhle jako prkno na nejbláznivější místo ve svém domově.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Skoč do vody „bombou“.",
 		"Jen do hluboké vody."
 	],
-	"c194": [
-		"Vodní skluzavka",
-		"Sjeď vodní skluzavku.",
-		""
-	],
-	"c195": [
-		"Přespávačka",
-		"Uspořádejte přespávačku.",
-		""
-	],
-	"c196": [
-		"Skok do kaluže",
-		"Skoč do kaluže.",
-		""
-	],
 	"c197": [
 		"Udrž balónek",
 		"Udrž nafouknutý balónek ve vzduchu, aby se nedotkl země.",
@@ -629,16 +559,6 @@
 		"Skok do studené vody",
 		"Skoč do studené vody.",
 		"Nikdy sám/sama a jen tam, kde je koupání povoleno."
-	],
-	"c199": [
-		"Horská dráha",
-		"Svez se na horské dráze.",
-		""
-	],
-	"c200": [
-		"Trampolína",
-		"Skákej na trampolíně.",
-		""
 	],
 	"c201": [
 		"Zakopaný v písku",
@@ -665,11 +585,6 @@
 		"Třeň balónkem o vlasy a vyfoť se.",
 		""
 	],
-	"c206": [
-		"Paruka",
-		"Nasaď si paruku.",
-		""
-	],
 	"c207": [
 		"Nejbláznivější klobouk",
 		"Nasaď si ten nejbláznivější klobouk.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Plavecká čepice",
 		"Nasaď si plaveckou čepici a udělej selfie.",
-		""
-	],
-	"c211": [
-		"Brýle v místnosti",
-		"Měj v místnosti sluneční brýle.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Nastříkej spícímu člověku do dlaně holicí pěnu a pošimrej ho na nose.",
 		""
 	],
-	"c216": [
-		"Kostka ledu",
-		"Tajně někomu hoď kostku ledu za tričko.",
-		""
-	],
 	"c217": [
 		"Neviditelný",
 		"Dělej, že je někdo neviditelný.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Falešný brouk",
 		"Vyděs někoho falešným broukem.",
-		""
-	],
-	"c221": [
-		"Falešné upuštění",
-		"Předstírej, že jsi upustil(a) něco drahého.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Uvař pro někoho.",
 		""
 	],
-	"c264": [
-		"Prostě zavolej",
-		"Zavolej někomu, jen tak.",
-		""
-	],
 	"c265": [
 		"Pomoz někomu",
 		"Pomoz někomu, jen tak.",
-		""
-	],
-	"c266": [
-		"Rozděl se",
-		"Rozděl se s někým o něco dobrého.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Rozesměj někoho.",
 		""
 	],
-	"c268": [
-		"Řekni prostě díky",
-		"Poděkuj někomu, jen tak.",
+	"c275": [
+		"Nejvtipnější klip z GTA",
+		"Nahraj svůj nejvtipnější klip z GTA.",
 		""
 	],
-	"c269": [
-		"Piknik",
-		"Uspořádej piknik.",
+	"c276": [
+		"Nejdivnější glitch ve hře",
+		"Ukaž nejdivnější glitch ze hry.",
 		""
 	],
-	"c270": [
-		"Herní večer",
-		"Uspořádej herní večer.",
+	"c277": [
+		"GTA ve skutečnosti",
+		"Zahraj moment z GTA ve skutečném životě.",
 		""
 	],
-	"c271": [
-		"Filmový večer",
-		"Uspořádej filmový večer.",
+	"c278": [
+		"You're Under Arrest",
+		"Zatanči tanec ILLIT: hoď čepicí, zatřes nohou, zapískej a zakonči pistolí z prstů.",
 		""
 	],
-	"c272": [
-		"Promiň",
-		"Řekni někomu promiň.",
+	"c279": [
+		"Srdce z bicepsů",
+		"Udělej s někým srdce z bicepsů.",
 		""
 	],
-	"c273": [
-		"Jak se máš?",
-		"Zeptej se někoho, jak se opravdu má.",
+	"c280": [
+		"It's time!",
+		"Zahraj video It's time! od Mariah Carey.",
 		""
 	],
-	"c274": [
-		"Miluju tě",
-		"Řekni někomu „miluju tě“, jen tak.",
+	"c281": [
+		"Nejošklivější vánoční svetr",
+		"Obleč si nejošklivější vánoční svetr.",
+		""
+	],
+	"c282": [
+		"Mazlíček s čepicí Santy",
+		"Nasaď svému mazlíčkovi čepici Santy.",
+		""
+	],
+	"c283": [
+		"Falešný dárek",
+		"Zabal něco bláznivého a dej to jako dárek.",
+		""
+	],
+	"c284": [
+		"Lidský vánoční stromeček",
+		"Ozdob někoho jako vánoční stromeček.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Ťukej nehty co nejjemněji na něco kolem sebe. Kdo udělá nejpříjemnější zvuk?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Pošeptej do kamery tři komplimenty.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Sněz něco křupavého co nejblíž u mikrofonu.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Pomalu přejížděj měkkým štětcem přes mikrofon telefonu. Kdo udělá nejuklidňující zvuk?",
+		""
+	],
+	"c289": [
+		"Obejmi švagra",
+		"Obejmi švagra jen tak.",
+		""
+	],
+	"c290": [
+		"Napodob opičku",
+		"Vyhoď plyšovou opičku do vzduchu. Všichni si musí lehnout přesně tak, jak dopadne.",
+		""
+	],
+	"c291": [
+		"Mluv očima",
+		"Řekni něco beze slov, jen očima. Diváci hádají, co tím myslíš.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Zatancujte si všichni spolu vánoční tanec Jingle Bell Rock Brazil.",
+		""
+	],
+	"c293": [
+		"Sušenka na obličeji",
+		"Polož si sušenku na čelo a dostaň ji do pusy bez rukou.",
+		""
+	],
+	"c294": [
+		"Vatový nos",
+		"Natři si nos trochou vazelíny a za minutu přenes co nejvíc vatových kuliček do jiné misky, bez rukou.",
+		""
+	],
+	"c295": [
+		"Pošli pomeranč",
+		"Posílejte si pomeranč od brady k bradě, bez rukou. Když spadne, začínáte znovu.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Sněz fazolku z Bean Boozled. Trefil ses do dobré chuti, nebo do nechutné?",
+		""
+	],
+	"c297": [
+		"Výzva s přízvuky",
+		"Řekni stejnou větu s pěti různými přízvuky. Který ti jde nejlíp?",
+		""
+	],
+	"c298": [
+		"Botová hra",
+		"Sedněte si zády k sobě, každý s jednou svou botou a jednou botou toho druhého. U každé otázky zvedněte botu toho, na koho to sedí.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Zopakuj rytmus s kelímkem z Cup Song, s kelímkem na stole.",
+		""
+	],
+	"c300": [
+		"Želé, nebo pravé?",
+		"Někdo před tebe položí dvě věci: jedna je pravé jídlo, druhá želé bonbon. Vyber jednu a kousni.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Zatancuj Running Mana: běh na místě, ale jako tanec.",
+		""
+	],
+	"c302": [
+		"Obličej pod fénem",
+		"Ať ti někdo namíří do obličeje fén nebo foukač listí a natoč to zpomaleně.",
+		""
+	],
+	"c303": [
+		"Běh s vajíčkem",
+		"Doběhni do cíle s vajíčkem na lžíci. Když spadne, vracíš se na start.",
+		""
+	],
+	"c304": [
+		"Běh na třech nohách",
+		"Přivaž si nohu k noze někoho jiného a běžte spolu do cíle.",
+		""
+	],
+	"c305": [
+		"Floss",
+		"Zatancuj floss: kmitej rukama sem a tam kolem boků, co nejrychleji to jde.",
+		""
+	],
+	"c306": [
+		"Neviditelná krabice",
+		"Stoupni si na krabici, která neexistuje: dej nohu do vzduchu a druhou nohou přes ni přeskoč.",
+		""
+	],
+	"c307": [
+		"Prsten z Pringles",
+		"Postav z Pringles prsten, který sám stojí, bez lepidla.",
+		""
+	],
+	"c308": [
+		"Jóga ve dvou",
+		"Udělejte jógovou pozici ve dvou, třeba držení někoho ve vzduchu na chodidlech.",
+		""
+	],
+	"c309": [
+		"Líčení naslepo",
+		"Nech se nalíčit od někoho, kdo má zavázané oči.",
+		""
+	],
+	"c310": [
+		"Outfit z polštáře",
+		"Udělej si outfit z polštáře přepásaného páskem a pózuj jako na mole.",
+		""
+	],
+	"c311": [
+		"Palačinkové umění",
+		"Upeč palačinku ve tvaru obličeje, zvířete nebo postavičky. Diváci hádají, co to je.",
+		""
+	],
+	"c312": [
+		"Tanec soch",
+		"Tancuj do hudby. Když hudba přestane, úplně ztuhni. Kdo se pohne, vypadává.",
+		""
+	],
+	"c313": [
+		"Perníková chaloupka",
+		"Postavte perníkovou chaloupku spolu, ale každý jen jednou rukou.",
+		""
+	],
+	"c314": [
+		"Kdo mě zná líp?",
+		"Ať dva lidi, třeba tvoje máma a nejlepší kamarád, odpoví na stejné otázky o tobě. Kdo jich má víc správně?",
+		""
+	],
+	"c315": [
+		"Kdo by spíš…?",
+		"Ve dvou nebo víc si dávejte otázky jako „Kdo by se spíš ztratil?“ a všichni najednou ukažte na toho člověka.",
+		""
+	],
+	"c316": [
+		"Závod trakařů",
+		"Jeden jde po rukou, druhý mu drží nohy. Takhle závodíte do cíle.",
+		""
+	],
+	"c317": [
+		"Palcová válka",
+		"Zahákni prsty do prstů někoho jiného a přimáčkni mu palec na tři vteřiny.",
+		""
+	],
+	"c318": [
+		"Sněžný anděl",
+		"Lehni si na záda do sněhu a udělej sněžného anděla. Natoč to shora.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Hraj Jengu a natoč chvíli, kdy věž spadne.",
+		""
+	],
+	"c320": [
+		"Závod na zádech",
+		"Vezmi někoho na záda a závoď s jinou dvojicí do cíle.",
+		""
+	],
+	"c321": [
+		"Tanec na Apple",
+		"Zatancuj tanec na píseň Apple od Charli XCX.",
+		""
+	],
+	"c322": [
+		"Kreslení naslepo",
+		"Nakresli něco se zavázanýma očima. Diváci hádají, co to mělo být.",
+		""
+	],
+	"c323": [
+		"Kdo mrkne první?",
+		"Podívej se někomu přímo do očí. Kdo první mrkne nebo se zasměje, prohrál.",
+		""
+	],
+	"c324": [
+		"Páka",
+		"Vyzvi tátu, dědu nebo nejsilnějšího kamaráda na páku.",
+		""
+	],
+	"c325": [
+		"Tanec Scuba",
+		"Zatancuj Scubu, velký tanec letošního mistrovství světa ve fotbale.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Zatancuj Party at the Beach, ať jsi kdekoli: v obýváku, na ulici nebo ve sněhu.",
+		""
+	],
+	"c327": [
+		"Chyť zloděje",
+		"Nech něco ležet a natoč, kdo z kamarádů si to vezme.",
+		""
+	],
+	"c329": [
+		"Falešný stírací los",
+		"Dej někomu falešný stírací los a natoč reakci.",
+		""
+	],
+	"c330": [
+		"Prank s televizí",
+		"Udělej prank s televizí: falešná rozbitá obrazovka, tajné přepínání kanálů nebo něco jiného.",
+		""
+	],
+	"c332": [
+		"Prank",
+		"Udělej prank někomu, koho znáš, a natoč to.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Naštvi někoho, koho znáš, nějakou maličkostí a natoč to.",
+		""
+	],
+	"c334": [
+		"Dozpívej písničku",
+		"Zazpívej někomu kousek písničky. Ten musí zpívat dál.",
+		""
+	],
+	"c335": [
+		"Karaoke bez textu",
+		"Zazpívej známou písničku, bez textu před očima.",
+		""
+	],
+	"c336": [
+		"Zpívání na ulici",
+		"Zpívej venku a natoč, jak lidé reagují.",
+		""
+	],
+	"c337": [
+		"Piano na ulici",
+		"Zahraj na veřejné piano a natoč, kdo se přidá.",
+		""
+	],
+	"c338": [
+		"Vtípek po telefonu",
+		"Zavolej kamarádovi nebo někomu z rodiny a vystřel si z něj.",
+		"Potom se zeptej, jestli to můžeš zveřejnit."
+	],
+	"c339": [
+		"Zavolat a popřát dobrou noc",
+		"Zavolej kamarádovi, jen abys mu popřál dobrou noc.",
+		"Potom se zeptej, jestli to můžeš zveřejnit."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Řekni o někom něco vtipného nebo zlého, ale neříkej jeho jméno. Pak mu podej telefon.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Nastříkej si šlehačku na ruku, druhou rukou se plácni do předloktí a chyť šlehačku do pusy.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Postav dvě lahve vody na sebe, udělej kung-fu pózu a skopni je.",
 		""
 	],
 	"d001": [

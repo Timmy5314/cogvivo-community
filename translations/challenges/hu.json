@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Vágd a legfurcsább pofát",
+		"Vágd a lehető legfurcsább pofát, és készíts egy szelfit. Kancsalíts, nyújtsd ki a nyelved, malacorr: bármi mehet. Minél furcsább, annál több csillag.",
+		""
+	],
 	"c002": [
 		"Citrom pókerarc",
 		"Harapj bele egy citromkarélyba, és tartsd az arcod komolyan 10 másodpercig. Egy fintor, és vesztettél.",
 		""
 	],
-	"c003": [
-		"Meg tudod csinálni?",
-		"Próbáld ki ezt a négyet: nyelvcsavarás, fél szemöldök felhúzása, fülmozgatás és az orr megérintése a nyelveddel. Hányat tudsz a négyből?",
-		""
-	],
 	"c004": [
 		"Emoji-arcok",
-		"Utánozd ezt az öt emojit csak az arcoddal, egyenként két másodpercig: 😱 🤨 😴 🤢 😍",
+		"Utánozd ezt az öt emojit csak az arcoddal: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Arcos tárgy",
 		"Fotózz le egy tárgyat, amelynek arca van.",
-		""
-	],
-	"c028": [
-		"Fogd meg a Holdat",
-		"Készíts fotót, amelyen két ujjad közt tartod a Holdat.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Írj valakinek egy kedves üzenetet.",
 		""
 	],
-	"c062": [
-		"Köszönő üzenet",
-		"Küldj valakinek üzenetet, hogy megköszönd neki. Egy koppintással megosztod WhatsAppon.",
-		""
-	],
 	"c063": [
 		"Rég beszéltünk",
 		"Írj valakinek, akivel rég nem beszéltél. Egy koppintással megosztod WhatsAppon.",
-		""
-	],
-	"c064": [
-		"Titkos házimunka",
-		"Titokban csináld meg azt a házimunkát, amit otthon általában valaki más szokott, és filmezd le a reakcióját, amikor rájön.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Dupla áll",
 		"Készíts szelfit a lehető legnagyobb dupla állal.",
-		""
-	],
-	"c105": [
-		"Orrlyuk-szelfi",
-		"Készíts alulról szelfit, egyenesen az orrlyukaidba.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Rajzolj egy hamis tetoválást, és hitesd el valakivel, hogy valódi.",
 		""
 	],
-	"c122": [
-		"Miért?",
-		"Válaszolj mindenre, amit valaki mond, azzal, hogy „miért?”, és filmezd le.",
-		""
-	],
 	"c123": [
 		"Hamis születésnap",
 		"Amikor étterembe mész, mondd azt a személyzetnek, hogy valakinek születésnapja van, pedig nincs.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Találd ki a dalt",
-		"Játssz el hang nélkül, szájmozgással egy ismert dal egy részét. A nézők kitalálják, melyik dal az.",
+		"Játssz le egy másodpercet egy dalból. Ki találja ki?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Szájban a víz",
 		"Tarts egy korty vizet a szádban, miközben valaki vicceket mesél. Ha kiköpöd, kiestél.",
-		""
-	],
-	"c135": [
-		"Nyelv kinn",
-		"Olvass fel egy mondatot hangosan kinyújtott nyelvvel.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"Fotózd le a kedvenc édességedet.",
 		""
 	],
-	"c149": [
-		"A szülők legrondább ruhái",
-		"Fotózd le a szüleid legrondább ruháit.",
-		""
-	],
 	"c150": [
 		"Halloween-jelmez",
 		"Mutasd meg a legjobb Halloween-jelmezedet.",
@@ -435,21 +400,6 @@
 		"Készíts reggelit az ágyba valakinek otthon.",
 		""
 	],
-	"c160": [
-		"Hozz nyalánkságot",
-		"Hozz nyalánkságot mindenkinek a munkahelyen vagy az iskolában.",
-		""
-	],
-	"c161": [
-		"Rendezz bulit",
-		"Rendezz egy bulit.",
-		""
-	],
-	"c162": [
-		"Fizess egy kört",
-		"Hívd meg a barátaidat egy körre.",
-		""
-	],
 	"c163": [
 		"Mesélj egy viccet",
 		"Mesélj el egy viccet.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"WC-papír labdázás",
 		"Tartsd a levegőben a wc-papír gurigát a lábaddal, mint egy focilabdát.",
-		""
-	],
-	"c173": [
-		"Deszkapóz",
-		"Feküdj merev deszkaként otthonod legőrültebb helyén.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Ugorj be egy bombaugrással.",
 		"Csak mély vízbe."
 	],
-	"c194": [
-		"Vízicsúszda",
-		"Csússz le egy vízicsúszdán.",
-		""
-	],
-	"c195": [
-		"Pizsamaparti",
-		"Rendezz pizsamapartit.",
-		""
-	],
-	"c196": [
-		"Pocsolyaugrás",
-		"Ugorj bele egy pocsolyába.",
-		""
-	],
 	"c197": [
 		"Tartsd fenn a lufit",
 		"Tarts egy lufit a levegőben úgy, hogy ne érjen földet.",
@@ -629,16 +559,6 @@
 		"Hideg vízbe ugrás",
 		"Ugorj bele a hideg vízbe.",
 		"Soha ne egyedül, és csak ott, ahol szabad fürdeni."
-	],
-	"c199": [
-		"Hullámvasút",
-		"Menj egy hullámvasúton.",
-		""
-	],
-	"c200": [
-		"Trambulin",
-		"Ugrálj egy trambulinon.",
-		""
 	],
 	"c201": [
 		"Homokba temetve",
@@ -665,11 +585,6 @@
 		"Dörzsölj egy lufit a hajadhoz, és készíts fotót.",
 		""
 	],
-	"c206": [
-		"Paróka",
-		"Vegyél fel egy parókát.",
-		""
-	],
 	"c207": [
 		"A legőrültebb kalap",
 		"Vedd fel a legőrültebb kalapot.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Úszósapka",
 		"Vegyél fel egy úszósapkát, és készíts szelfit.",
-		""
-	],
-	"c211": [
-		"Napszemüveg bent",
-		"Viselj napszemüveget szobában.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Fújj borotvahabot egy alvó ember kezére, és csiklandozd meg az orrát.",
 		""
 	],
-	"c216": [
-		"Jégkocka",
-		"Titokban ejts egy jégkockát valaki pólója alá.",
-		""
-	],
 	"c217": [
 		"Láthatatlan",
 		"Tégy úgy, mintha valaki láthatatlan lenne.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Hamis bogár",
 		"Ijessz meg valakit egy hamis bogárral.",
-		""
-	],
-	"c221": [
-		"Hamis leejtés",
-		"Tégy úgy, mintha leejtenél valami drágát.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Főzz valakinek.",
 		""
 	],
-	"c264": [
-		"Csak felhívom",
-		"Hívj fel valakit csak úgy.",
-		""
-	],
 	"c265": [
 		"Segíts valakinek",
 		"Segíts valakinek csak úgy.",
-		""
-	],
-	"c266": [
-		"Oszd meg",
-		"Oszd meg valakivel valami finomat.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Nevettess meg valakit.",
 		""
 	],
-	"c268": [
-		"Csak köszönöm",
-		"Köszönj meg valamit valakinek csak úgy.",
+	"c275": [
+		"A legviccesebb GTA-klip",
+		"Töltsd fel a legviccesebb GTA-klipedet.",
 		""
 	],
-	"c269": [
-		"Piknik",
-		"Rendezzetek pikniket.",
+	"c276": [
+		"A legfurcsább játékhiba",
+		"Mutasd meg a legfurcsább glitchet, amit egy játékban találtál.",
 		""
 	],
-	"c270": [
-		"Játékest",
-		"Tartsatok játékestet.",
+	"c277": [
+		"GTA a valóságban",
+		"Játssz el egy GTA-pillanatot a valóságban.",
 		""
 	],
-	"c271": [
-		"Filmest",
-		"Tartsatok filmestet.",
+	"c278": [
+		"You're Under Arrest",
+		"Táncold el az ILLIT táncát: sapkadobás, lábrázás, síp és ujjpisztoly.",
 		""
 	],
-	"c272": [
-		"Bocsánat",
-		"Kérj bocsánatot valakitől.",
+	"c279": [
+		"Bicepszszív",
+		"Formálj valakivel együtt szívet a bicepszetekkel.",
 		""
 	],
-	"c273": [
-		"Hogy vagy?",
-		"Kérdezd meg valakitől, hogy tényleg hogy van.",
+	"c280": [
+		"It's time!",
+		"Játszd el Mariah Carey It's time!-videóját.",
 		""
 	],
-	"c274": [
-		"Szeretlek",
-		"Mondd azt valakinek, hogy „szeretlek”, csak úgy.",
+	"c281": [
+		"A legrondább karácsonyi pulóver",
+		"Vedd fel a legrondább karácsonyi pulóvert.",
+		""
+	],
+	"c282": [
+		"Kisállat mikulássapkában",
+		"Tegyél mikulássapkát a kisállatodra.",
+		""
+	],
+	"c283": [
+		"Kamu ajándék",
+		"Csomagolj be valami bolondságot, és add oda ajándékba.",
+		""
+	],
+	"c284": [
+		"Emberi karácsonyfa",
+		"Díszíts fel valakit karácsonyfának.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Kopogj a körmöddel olyan gyengéden, ahogy csak tudsz valamin a közeledben. Ki adja a legkellemesebb hangot?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Suttogj három bókot a kamerába.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Egyél valami ropogósat a lehető legközelebb a mikrofonhoz.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Húzz végig lassan egy puha ecsetet a telefonod mikrofonján. Ki adja a legnyugtatóbb hangot?",
+		""
+	],
+	"c289": [
+		"Öleld meg a sógorodat",
+		"Öleld meg a sógorodat csak úgy.",
+		""
+	],
+	"c290": [
+		"Utánozd a majmot",
+		"Dobj fel egy plüssmajmot. Mindenkinek pontosan abba a pózba kell helyezkednie, ahogy leesik.",
+		""
+	],
+	"c291": [
+		"Beszélj a szemeddel",
+		"Mondj valamit szavak nélkül, csak a szemeddel. A nézők kitalálják, mire gondolsz.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Táncoljátok el együtt a Jingle Bell Rock Brazil karácsonyi táncot.",
+		""
+	],
+	"c293": [
+		"Keksz az arcodon",
+		"Tegyél egy kekszet a homlokodra, és juttasd a szádba kéz nélkül.",
+		""
+	],
+	"c294": [
+		"Vattaorr",
+		"Kenj egy kis vazelint az orrodra, és egy perc alatt vigyél át minél több vattapamacsot egy másik tálba, kéz nélkül.",
+		""
+	],
+	"c295": [
+		"Add tovább a narancsot",
+		"Adjátok tovább a narancsot állról állra, kéz nélkül. Ha leesik, kezditek elölről.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Egyél egy Bean Boozled cukorkát. A finom ízt kaptad vagy az undorítót?",
+		""
+	],
+	"c297": [
+		"Akcentus-kihívás",
+		"Mondd el ugyanazt a mondatot öt különböző akcentussal. Melyik megy a legjobban?",
+		""
+	],
+	"c298": [
+		"Cipős játék",
+		"Üljetek háttal egymásnak, mindenkinél legyen egy saját és egy a másiktól származó cipő. Minden kérdésnél annak a cipőjét emeljétek fel, akire igaz.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Csináld meg a Cup Song poharas ritmusát egy pohárral az asztalon.",
+		""
+	],
+	"c300": [
+		"Gumicukor vagy igazi?",
+		"Valaki két dolgot tesz eléd: az egyik igazi étel, a másik gumicukor. Válassz egyet, és harapj bele.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Csináld a Running Mant: helyben futás, de táncként.",
+		""
+	],
+	"c302": [
+		"Hajszárító-arc",
+		"Valaki irányítson egy hajszárítót vagy lombfúvót az arcodra, és vedd fel lassítva.",
+		""
+	],
+	"c303": [
+		"Tojásfutás",
+		"Fuss célba egy tojással egy kanálon. Ha leesik, vissza kell menned a rajthoz.",
+		""
+	],
+	"c304": [
+		"Háromlábú futás",
+		"Kösd össze a lábad valaki máséval, és fussatok együtt célba.",
+		""
+	],
+	"c305": [
+		"Floss",
+		"Csináld a flosst: lendítsd a karodat előre-hátra a csípőd mellett, amilyen gyorsan csak tudod.",
+		""
+	],
+	"c306": [
+		"Láthatatlan doboz",
+		"Lépj fel egy dobozra, ami nincs is ott: tedd a lábad a levegőbe, és ugord át a másik lábaddal.",
+		""
+	],
+	"c307": [
+		"Pringles-gyűrű",
+		"Építs egy önállóan megálló gyűrűt Pringlesből, ragasztó nélkül.",
+		""
+	],
+	"c308": [
+		"Páros jóga",
+		"Csináljatok egy kétszemélyes jógapózt, például tarts valakit a levegőben a talpadon.",
+		""
+	],
+	"c309": [
+		"Bekötött szemes smink",
+		"Sminkeljen ki valaki, akinek be van kötve a szeme.",
+		""
+	],
+	"c310": [
+		"Párnaruha",
+		"Csinálj ruhát egy párnából és egy övből, és pózolj, mintha kifutón lennél.",
+		""
+	],
+	"c311": [
+		"Palacsintaművészet",
+		"Süss egy arc, állat vagy figura alakú palacsintát. A nézők kitalálják, mi az.",
+		""
+	],
+	"c312": [
+		"Szoborjáték tánccal",
+		"Táncolj a zenére. Ha megáll a zene, teljesen merevedj le. Aki mozdul, kiesik.",
+		""
+	],
+	"c313": [
+		"Mézeskalácsház",
+		"Építsetek együtt mézeskalácsházat, de mindenki csak egy kézzel.",
+		""
+	],
+	"c314": [
+		"Ki ismer jobban?",
+		"Két ember, például az anyukád és a legjobb barátod, válaszoljon ugyanazokra a kérdésekre rólad. Kinek lesz több helyes?",
+		""
+	],
+	"c315": [
+		"Ki lenne a legvalószínűbb, hogy…?",
+		"Ketten vagy többen tegyetek fel olyan kérdéseket, mint „Ki tévedne el a legvalószínűbben?”, és egyszerre mutassatok rá az illetőre.",
+		""
+	],
+	"c316": [
+		"Talicskaverseny",
+		"Az egyik a kezén jár, a másik a lábát fogja. Így fussatok célba.",
+		""
+	],
+	"c317": [
+		"Hüvelykujj-birkózás",
+		"Akaszd össze az ujjaidat valaki máséval, és szorítsd le a hüvelykujját három másodpercre.",
+		""
+	],
+	"c318": [
+		"Hóangyal",
+		"Feküdj hanyatt a hóban, és csinálj hóangyalt. Vedd fel felülről.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Játssz Jengát, és vedd fel azt a pillanatot, amikor a torony ledől.",
+		""
+	],
+	"c320": [
+		"Hátonviteles verseny",
+		"Vegyél valakit a hátadra, és versenyezz egy másik párral a célig.",
+		""
+	],
+	"c321": [
+		"Apple-tánc",
+		"Csináld meg az Apple-táncot Charli XCX dalára.",
+		""
+	],
+	"c322": [
+		"Rajzolás bekötött szemmel",
+		"Rajzolj valamit bekötött szemmel. A nézők kitalálják, minek kellett volna lennie.",
+		""
+	],
+	"c323": [
+		"Ki pislog először?",
+		"Nézz valakinek egyenesen a szemébe. Aki először pislog vagy nevet, veszített.",
+		""
+	],
+	"c324": [
+		"Szkander",
+		"Hívd ki apukádat, nagypapádat vagy a legerősebb barátodat szkanderre.",
+		""
+	],
+	"c325": [
+		"Scuba-tánc",
+		"Csináld meg a Scuba-táncot, az idei foci-vb nagy táncát.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Táncold el a Party at the Beach-et, bárhol is vagy: a nappaliban, az utcán vagy a hóban.",
+		""
+	],
+	"c327": [
+		"Kapd el a tolvajt",
+		"Hagyj elöl valamit, és vedd fel, melyik barátod viszi el.",
+		""
+	],
+	"c329": [
+		"Hamis kaparós sorsjegy",
+		"Adj valakinek egy hamis kaparós sorsjegyet, és vedd fel a reakcióját.",
+		""
+	],
+	"c330": [
+		"Tévés prank",
+		"Csinálj egy pranket a tévével: hamis törött képernyő, titkos csatornaváltás vagy valami más.",
+		""
+	],
+	"c332": [
+		"Prank",
+		"Szívass meg valakit, akit ismersz, és vedd fel.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Bosszants fel valakit, akit ismersz, egy aprósággal, és vedd fel.",
+		""
+	],
+	"c334": [
+		"Fejezd be a dalt",
+		"Énekelj el valakinek egy részletet egy dalból. Neki kell folytatnia.",
+		""
+	],
+	"c335": [
+		"Karaoke szöveg nélkül",
+		"Énekelj el egy ismert dalt úgy, hogy nem látod a szövegét.",
+		""
+	],
+	"c336": [
+		"Éneklés az utcán",
+		"Énekelj az utcán, és vedd fel, hogyan reagálnak az emberek.",
+		""
+	],
+	"c337": [
+		"Utcazongora",
+		"Játssz egy köztéri zongorán, és vedd fel, ki csatlakozik.",
+		""
+	],
+	"c338": [
+		"Telefonos tréfa",
+		"Hívd fel egy barátodat vagy egy családtagodat, és tréfáld meg.",
+		"Utána kérdezd meg, közzéteheted-e."
+	],
+	"c339": [
+		"Hívd fel, és mondj jó éjszakát",
+		"Hívd fel egy barátodat, csak hogy jó éjszakát kívánj neki.",
+		"Utána kérdezd meg, közzéteheted-e."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Mondj valakiről valami vicceset vagy gonoszat anélkül, hogy kimondanád a nevét. Aztán add oda neki a telefont.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Nyomj tejszínhabot a kezedre, üss a karodra a másik kezeddel, és kapd el a habot a száddal.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Tegyél két vizespalackot egymásra, vegyél fel egy kungfupózt, és rúgd le őket.",
 		""
 	],
 	"d001": [

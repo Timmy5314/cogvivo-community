@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Pull Your Weirdest Face",
+		"Pull the weirdest face you can and take a selfie. Cross your eyes, stick out your tongue, piggy nose: anything goes. The weirder, the more stars.",
+		""
+	],
 	"c002": [
 		"Lemon Poker Face",
 		"Bite into a lemon wedge and keep a straight face for 10 seconds. One grimace and you've lost.",
 		""
 	],
-	"c003": [
-		"Can You Do This?",
-		"Try these four: roll your tongue, raise one eyebrow, wiggle your ears and touch your nose with your tongue. How many of the four can you do?",
-		""
-	],
 	"c004": [
 		"Emoji Faces",
-		"Copy these five emojis using only your face, two seconds each: 😱 🤨 😴 🤢 😍",
+		"Copy these five emojis using only your face: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Object with a Face",
 		"Take a photo of an object that seems to have a face.",
-		""
-	],
-	"c028": [
-		"Hold the Moon",
-		"Take a photo where you hold the moon between two fingers.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Write someone a sweet note.",
 		""
 	],
-	"c062": [
-		"Thank-You Message",
-		"Send someone a message to thank them. One tap shares it on WhatsApp.",
-		""
-	],
 	"c063": [
 		"Long Time No Talk",
 		"Send a message to someone you haven't talked to in a long time. One tap shares it on WhatsApp.",
-		""
-	],
-	"c064": [
-		"Secret Chore",
-		"Secretly do a chore someone else at home usually does, and film their reaction when they find out.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Double Chin",
 		"Take a selfie with the biggest double chin you can make.",
-		""
-	],
-	"c105": [
-		"Nostril Selfie",
-		"Take a selfie from below, straight up your nostrils.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Draw a fake tattoo and make someone believe it's real.",
 		""
 	],
-	"c122": [
-		"Why?",
-		"Answer everything someone says with \"why?\" and film it.",
-		""
-	],
 	"c123": [
 		"Fake Birthday",
 		"When you eat out, tell the restaurant it's someone's birthday when it isn't.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Guess the Song",
-		"Lip-sync part of a well-known song without sound. Viewers guess which song it is.",
+		"Play one second of a song. Who can guess it?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Mouth Full of Water",
 		"Keep a sip of water in your mouth while someone tells jokes. Spit it out and you're out.",
-		""
-	],
-	"c135": [
-		"Tongue Out",
-		"Read a sentence aloud with your tongue sticking out.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"Take a photo of your favorite candy.",
 		""
 	],
-	"c149": [
-		"Parents' Ugliest Clothes",
-		"Take a photo of your parents' ugliest clothes.",
-		""
-	],
 	"c150": [
 		"Halloween Costume",
 		"Show your best Halloween costume.",
@@ -435,21 +400,6 @@
 		"Make breakfast in bed for someone at home.",
 		""
 	],
-	"c160": [
-		"Bring Treats",
-		"Bring treats for everyone at work or school.",
-		""
-	],
-	"c161": [
-		"Throw a Party",
-		"Throw a party.",
-		""
-	],
-	"c162": [
-		"Buy a Round",
-		"Treat your friends to a round of drinks.",
-		""
-	],
 	"c163": [
 		"Tell a Joke",
 		"Tell a joke.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"Toilet Roll Keepy-Uppy",
 		"Keep a toilet roll up with your foot, just like a football.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Lie stiff as a plank in the craziest spot in your home.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Do a cannonball jump.",
 		"Only in deep water."
 	],
-	"c194": [
-		"Water Slide",
-		"Go down a water slide.",
-		""
-	],
-	"c195": [
-		"Sleepover",
-		"Have a sleepover.",
-		""
-	],
-	"c196": [
-		"Puddle Jump",
-		"Jump into a puddle.",
-		""
-	],
 	"c197": [
 		"Keep the Balloon Up",
 		"Keep a balloon in the air without letting it touch the ground.",
@@ -629,16 +559,6 @@
 		"Polar Plunge",
 		"Jump into cold water.",
 		"Never alone, and only where swimming is allowed."
-	],
-	"c199": [
-		"Roller Coaster",
-		"Ride a roller coaster.",
-		""
-	],
-	"c200": [
-		"Trampoline",
-		"Jump on a trampoline.",
-		""
 	],
 	"c201": [
 		"Buried in the Sand",
@@ -665,11 +585,6 @@
 		"Rub a balloon on your hair and take a photo.",
 		""
 	],
-	"c206": [
-		"Wig",
-		"Put on a wig.",
-		""
-	],
 	"c207": [
 		"Craziest Hat",
 		"Put on the craziest hat.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Swim Cap",
 		"Put on a swim cap and take a selfie.",
-		""
-	],
-	"c211": [
-		"Sunglasses Indoors",
-		"Wear sunglasses indoors.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Put shaving foam on the hand of someone who's asleep and tickle their nose.",
 		""
 	],
-	"c216": [
-		"Ice Cube",
-		"Secretly drop an ice cube down someone's shirt.",
-		""
-	],
 	"c217": [
 		"Invisible",
 		"Pretend someone is invisible.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Fake Bug",
 		"Scare someone with a fake bug.",
-		""
-	],
-	"c221": [
-		"Fake Drop",
-		"Pretend to drop something expensive.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Cook for someone.",
 		""
 	],
-	"c264": [
-		"Just Call",
-		"Call someone, just because.",
-		""
-	],
 	"c265": [
 		"Help Someone",
 		"Help someone, just because.",
-		""
-	],
-	"c266": [
-		"Share",
-		"Share something tasty with someone.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Make someone laugh.",
 		""
 	],
-	"c268": [
-		"Just Say Thanks",
-		"Thank someone, just because.",
+	"c275": [
+		"Funniest GTA Clip",
+		"Upload your funniest GTA clip.",
 		""
 	],
-	"c269": [
-		"Picnic",
-		"Have a picnic.",
+	"c276": [
+		"Weirdest Game Glitch",
+		"Show the weirdest glitch you've found in a game.",
 		""
 	],
-	"c270": [
-		"Game Night",
-		"Have a game night.",
+	"c277": [
+		"GTA in Real Life",
+		"Act out a GTA moment in real life.",
 		""
 	],
-	"c271": [
-		"Movie Night",
-		"Have a movie night.",
+	"c278": [
+		"You're Under Arrest",
+		"Do ILLIT's dance: toss the cap, shake your leg, blow the whistle and finish with a finger gun.",
 		""
 	],
-	"c272": [
-		"Sorry",
-		"Say sorry to someone.",
+	"c279": [
+		"Bicep Heart",
+		"Make a heart together with your biceps.",
 		""
 	],
-	"c273": [
-		"How Are You?",
-		"Ask someone how they're really doing.",
+	"c280": [
+		"It's time!",
+		"Recreate Mariah Carey's It's time! video.",
 		""
 	],
-	"c274": [
-		"I Love You",
-		"Say \"I love you\" to someone, just because.",
+	"c281": [
+		"Ugliest Christmas Sweater",
+		"Put on the ugliest Christmas sweater.",
+		""
+	],
+	"c282": [
+		"Pet in a Santa Hat",
+		"Put a Santa hat on your pet.",
+		""
+	],
+	"c283": [
+		"Fake Present",
+		"Wrap up something silly and give it as a present.",
+		""
+	],
+	"c284": [
+		"Human Christmas Tree",
+		"Decorate someone as a Christmas tree.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Tap as softly as you can with your nails on something around you. Who makes the most satisfying tapping sound?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Whisper three compliments to the camera.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Eat something crunchy as close to the microphone as you can.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Slowly brush over your phone's microphone with a soft brush. Who makes the most relaxing brushing sound?",
+		""
+	],
+	"c289": [
+		"Hug Your Brother-in-Law",
+		"Give your brother-in-law a hug out of nowhere.",
+		""
+	],
+	"c290": [
+		"Copy the Monkey",
+		"Toss a stuffed monkey in the air. Everyone has to strike exactly the pose it lands in.",
+		""
+	],
+	"c291": [
+		"Talk With Your Eyes",
+		"Say something without words, using only your eyes. Viewers guess what you mean.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Get everyone together and do the Jingle Bell Rock Brazil Christmas dance.",
+		""
+	],
+	"c293": [
+		"Face the Cookie",
+		"Put a cookie on your forehead and get it into your mouth without using your hands.",
+		""
+	],
+	"c294": [
+		"Nose Dive",
+		"Put a little petroleum jelly on your nose and move as many cotton balls as you can to another bowl in one minute, no hands.",
+		""
+	],
+	"c295": [
+		"Pass the Orange",
+		"Pass an orange from chin to chin without using your hands. If it drops, start over.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Eat a jelly bean from Bean Boozled. Did you get the tasty flavor or the gross one?",
+		""
+	],
+	"c297": [
+		"Accent Challenge",
+		"Say the same sentence in five different accents. Which one do you nail?",
+		""
+	],
+	"c298": [
+		"The Shoe Game",
+		"Sit back to back, each holding one of your shoes and one of theirs. For every question, raise the shoe of whoever it fits.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Do the Cup Song rhythm with a cup on the table.",
+		""
+	],
+	"c300": [
+		"Gummy or Real?",
+		"Someone puts two things in front of you: one is real food, the other is candy. Pick one and take a bite.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Do the Running Man: running in place, but as a dance.",
+		""
+	],
+	"c302": [
+		"Leaf Blower Face",
+		"Have someone point a hair dryer or leaf blower at your face and film it in slow motion.",
+		""
+	],
+	"c303": [
+		"Egg and Spoon Race",
+		"Race to the finish with an egg on a spoon. If it falls, go back to the start.",
+		""
+	],
+	"c304": [
+		"Three-Legged Race",
+		"Tie your leg to someone else's and race to the finish together.",
+		""
+	],
+	"c305": [
+		"The Floss",
+		"Do the floss: swing your arms back and forth past your hips, as fast as you can.",
+		""
+	],
+	"c306": [
+		"Invisible Box",
+		"Step onto a box that isn't there: put your foot in the air and jump over it with your other leg.",
+		""
+	],
+	"c307": [
+		"Pringles Ring",
+		"Build a ring out of Pringles that stays standing, no glue.",
+		""
+	],
+	"c308": [
+		"Couples Yoga",
+		"Do a yoga pose for two, like balancing someone in the air on your feet.",
+		""
+	],
+	"c309": [
+		"Blindfolded Makeup",
+		"Let someone do your makeup while they're blindfolded.",
+		""
+	],
+	"c310": [
+		"Pillow Challenge",
+		"Make an outfit out of a pillow with a belt around it and pose like you're on the runway.",
+		""
+	],
+	"c311": [
+		"Pancake Art",
+		"Make a pancake shaped like a face, animal or character. Viewers guess what it is.",
+		""
+	],
+	"c312": [
+		"Freeze Dance",
+		"Dance to the music. When it stops, freeze completely. Whoever moves is out.",
+		""
+	],
+	"c313": [
+		"Gingerbread House",
+		"Build a gingerbread house. Do it together, but each of you can use only one hand.",
+		""
+	],
+	"c314": [
+		"Who Knows Me Better?",
+		"Have two people, like your mom and your best friend, answer the same questions about you. Who gets the most right?",
+		""
+	],
+	"c315": [
+		"Who's Most Likely To?",
+		"With two or more people, ask questions like \"who's most likely to get lost?\" and all point at the answer at the same time.",
+		""
+	],
+	"c316": [
+		"Wheelbarrow Race",
+		"One walks on their hands while the other holds their legs. Race to the finish like that.",
+		""
+	],
+	"c317": [
+		"Thumb War",
+		"Hook your fingers into someone else's and pin their thumb down for three seconds.",
+		""
+	],
+	"c318": [
+		"Snow Angel",
+		"Lie on your back in the snow and make a snow angel. Film it from above.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Play Jenga and film the moment the tower falls.",
+		""
+	],
+	"c320": [
+		"Piggyback Race",
+		"Carry someone on your back and race another pair to the finish.",
+		""
+	],
+	"c321": [
+		"Apple Dance",
+		"Do the Apple dance to the Charli XCX song.",
+		""
+	],
+	"c322": [
+		"Blindfold Drawing",
+		"Draw something while blindfolded. Viewers guess what it was supposed to be.",
+		""
+	],
+	"c323": [
+		"Staring Contest",
+		"Look someone straight in the eyes. Whoever blinks or laughs first loses.",
+		""
+	],
+	"c324": [
+		"Arm Wrestling",
+		"Challenge your dad, grandpa or strongest friend to an arm wrestle.",
+		""
+	],
+	"c325": [
+		"Scuba Dance",
+		"Do the Scuba dance, the big dance of this year's World Cup.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Do the Party at the Beach dance wherever you are: in the living room, on the street or in the snow.",
+		""
+	],
+	"c327": [
+		"Catch the Thief",
+		"Leave something lying around and film which of your friends takes it.",
+		""
+	],
+	"c329": [
+		"Fake Lottery Ticket",
+		"Give someone a fake lottery ticket and film the reaction.",
+		""
+	],
+	"c330": [
+		"TV Prank",
+		"Pull a prank with the TV: a fake broken screen, secretly switching channels or something else.",
+		""
+	],
+	"c332": [
+		"Prank",
+		"Prank someone you know and film it.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Make someone you know mad over something small and film it.",
+		""
+	],
+	"c334": [
+		"Finish the Lyrics",
+		"Sing part of a song to someone. They have to keep singing.",
+		""
+	],
+	"c335": [
+		"Blind Karaoke",
+		"Sing a well-known song without seeing the lyrics.",
+		""
+	],
+	"c336": [
+		"Singing in Public",
+		"Sing out in public and film how people react.",
+		""
+	],
+	"c337": [
+		"Public Piano",
+		"Play a public piano and film who joins in.",
+		""
+	],
+	"c338": [
+		"Prank Call",
+		"Call a friend or family member and play a prank on them.",
+		"Ask afterwards whether you can post it."
+	],
+	"c339": [
+		"Calling to Say Goodnight",
+		"Call a friend just to say goodnight.",
+		"Ask afterwards whether you can post it."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Say something funny or mean about someone without saying their name. Then pass the phone to that person.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Squirt whipped cream on your hand, slap your arm with your other hand and catch the cream in your mouth.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Stack two water bottles on top of each other, strike a kung fu pose and kick them off.",
 		""
 	],
 	"d001": [

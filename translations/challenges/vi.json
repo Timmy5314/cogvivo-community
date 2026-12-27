@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Làm mặt kỳ quặc nhất",
+		"Làm khuôn mặt kỳ quặc nhất có thể rồi chụp selfie. Lác mắt, lè lưỡi, mũi heo: gì cũng được. Càng kỳ quặc càng nhiều sao.",
+		""
+	],
 	"c002": [
 		"Mặt lạnh với chanh",
 		"Cắn một miếng chanh và giữ vẻ mặt nghiêm túc trong 10 giây. Nhăn mặt một cái là thua.",
 		""
 	],
-	"c003": [
-		"Bạn làm được không?",
-		"Thử bốn việc này: cuộn lưỡi, nhướng một bên lông mày, ngoáy tai và chạm lưỡi vào mũi. Bạn làm được mấy việc?",
-		""
-	],
 	"c004": [
 		"Mặt emoji",
-		"Chỉ dùng khuôn mặt bắt chước năm emoji này, mỗi cái hai giây: 😱 🤨 😴 🤢 😍",
+		"Chỉ dùng khuôn mặt bắt chước năm emoji này: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Đồ vật có mặt",
 		"Chụp ảnh một đồ vật trông như có khuôn mặt.",
-		""
-	],
-	"c028": [
-		"Cầm mặt trăng",
-		"Chụp một tấm ảnh bạn cầm mặt trăng giữa hai ngón tay.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Viết một mẩu giấy ngọt ngào cho ai đó.",
 		""
 	],
-	"c062": [
-		"Tin nhắn cảm ơn",
-		"Gửi tin nhắn cảm ơn ai đó. Một chạm là chia sẻ qua WhatsApp.",
-		""
-	],
 	"c063": [
 		"Lâu rồi không nói chuyện",
 		"Nhắn tin cho một người đã lâu bạn không nói chuyện. Một chạm là chia sẻ qua WhatsApp.",
-		""
-	],
-	"c064": [
-		"Việc nhà bí mật",
-		"Lén làm một việc nhà mà người khác trong nhà thường làm, và quay lại phản ứng của họ khi phát hiện ra.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Cằm đôi",
 		"Chụp selfie với cái cằm đôi to nhất bạn có thể làm.",
-		""
-	],
-	"c105": [
-		"Selfie lỗ mũi",
-		"Chụp selfie từ phía dưới, thẳng vào lỗ mũi.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Vẽ một hình xăm giả và làm ai đó tin là thật.",
 		""
 	],
-	"c122": [
-		"Tại sao?",
-		"Đáp lại mọi điều ai đó nói bằng \"tại sao?\" và quay lại.",
-		""
-	],
 	"c123": [
 		"Sinh nhật giả",
 		"Khi đi ăn ngoài, nói với nhà hàng hôm nay là sinh nhật ai đó dù không phải.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Đoán bài hát",
-		"Hát nhép một đoạn bài hát nổi tiếng không có tiếng. Người xem đoán đó là bài nào.",
+		"Bật một giây của một bài hát. Ai đoán được?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Ngậm đầy nước",
 		"Ngậm một ngụm nước trong miệng trong khi ai đó kể chuyện cười. Phun ra là bị loại.",
-		""
-	],
-	"c135": [
-		"Lè lưỡi",
-		"Đọc to một câu trong khi lè lưỡi ra.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"Chụp ảnh loại kẹo yêu thích của bạn.",
 		""
 	],
-	"c149": [
-		"Đồ xấu nhất của bố mẹ",
-		"Chụp ảnh bộ đồ xấu nhất của bố mẹ bạn.",
-		""
-	],
 	"c150": [
 		"Hóa trang Halloween",
 		"Khoe bộ hóa trang Halloween đẹp nhất của bạn.",
@@ -435,21 +400,6 @@
 		"Làm bữa sáng trên giường cho một người trong nhà.",
 		""
 	],
-	"c160": [
-		"Mang quà vặt",
-		"Mang đồ ăn vặt cho mọi người ở chỗ làm hoặc ở trường.",
-		""
-	],
-	"c161": [
-		"Tổ chức tiệc",
-		"Tổ chức một bữa tiệc.",
-		""
-	],
-	"c162": [
-		"Khao một vòng",
-		"Khao bạn bè một vòng đồ uống.",
-		""
-	],
 	"c163": [
 		"Kể chuyện cười",
 		"Kể một câu chuyện cười.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"Tâng cuộn giấy vệ sinh",
 		"Tâng một cuộn giấy vệ sinh bằng chân, như tâng bóng đá.",
-		""
-	],
-	"c173": [
-		"Nằm thẳng như tấm ván",
-		"Nằm cứng đơ như tấm ván ở chỗ điên nhất trong nhà.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Nhảy bom xuống nước.",
 		"Chỉ ở chỗ nước sâu."
 	],
-	"c194": [
-		"Cầu trượt nước",
-		"Trượt cầu trượt nước.",
-		""
-	],
-	"c195": [
-		"Ngủ lại nhà bạn",
-		"Tổ chức một đêm ngủ lại cùng bạn bè.",
-		""
-	],
-	"c196": [
-		"Nhảy vũng nước",
-		"Nhảy vào vũng nước.",
-		""
-	],
 	"c197": [
 		"Giữ bóng bay",
 		"Giữ một quả bóng bay trên không mà không cho chạm đất.",
@@ -629,16 +559,6 @@
 		"Nhảy xuống nước lạnh",
 		"Nhảy xuống nước lạnh.",
 		"Không bao giờ đi một mình, và chỉ ở nơi được phép bơi."
-	],
-	"c199": [
-		"Tàu lượn siêu tốc",
-		"Đi tàu lượn siêu tốc.",
-		""
-	],
-	"c200": [
-		"Nhảy bạt lò xo",
-		"Nhảy trên bạt lò xo.",
-		""
 	],
 	"c201": [
 		"Chôn trong cát",
@@ -665,11 +585,6 @@
 		"Chà bóng bay lên tóc và chụp ảnh.",
 		""
 	],
-	"c206": [
-		"Tóc giả",
-		"Đội một bộ tóc giả.",
-		""
-	],
 	"c207": [
 		"Chiếc mũ điên nhất",
 		"Đội chiếc mũ điên nhất.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Mũ bơi",
 		"Đội mũ bơi và chụp selfie.",
-		""
-	],
-	"c211": [
-		"Kính râm trong nhà",
-		"Đeo kính râm trong nhà.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Bôi bọt cạo râu lên tay người đang ngủ rồi cù vào mũi họ.",
 		""
 	],
-	"c216": [
-		"Cục đá",
-		"Lén thả một cục đá vào trong áo ai đó.",
-		""
-	],
 	"c217": [
 		"Tàng hình",
 		"Giả vờ như ai đó vô hình.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Con bọ giả",
 		"Hù ai đó bằng một con bọ giả.",
-		""
-	],
-	"c221": [
-		"Làm rơi giả",
-		"Giả vờ làm rơi một món đồ đắt tiền.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Nấu ăn cho ai đó.",
 		""
 	],
-	"c264": [
-		"Gọi chơi thôi",
-		"Gọi cho ai đó, không vì lý do gì.",
-		""
-	],
 	"c265": [
 		"Giúp ai đó",
 		"Giúp ai đó, không vì lý do gì.",
-		""
-	],
-	"c266": [
-		"Chia sẻ",
-		"Chia sẻ món gì đó ngon với ai đó.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Làm ai đó bật cười.",
 		""
 	],
-	"c268": [
-		"Chỉ nói cảm ơn",
-		"Cảm ơn ai đó, không vì lý do gì.",
+	"c275": [
+		"Clip GTA hài nhất",
+		"Đăng clip GTA hài nhất của bạn.",
 		""
 	],
-	"c269": [
-		"Dã ngoại",
-		"Đi dã ngoại.",
+	"c276": [
+		"Lỗi game kỳ quặc nhất",
+		"Khoe lỗi kỳ quặc nhất bạn gặp trong game.",
 		""
 	],
-	"c270": [
-		"Đêm chơi game",
-		"Tổ chức một đêm chơi game.",
+	"c277": [
+		"GTA ngoài đời thật",
+		"Diễn lại một khoảnh khắc GTA ngoài đời thật.",
 		""
 	],
-	"c271": [
-		"Đêm xem phim",
-		"Tổ chức một đêm xem phim.",
+	"c278": [
+		"You're Under Arrest",
+		"Nhảy theo vũ điệu của ILLIT: tung mũ, rung chân, thổi còi và kết thúc bằng súng ngón tay.",
 		""
 	],
-	"c272": [
-		"Xin lỗi",
-		"Nói lời xin lỗi với ai đó.",
+	"c279": [
+		"Trái tim cơ bắp",
+		"Cùng ai đó tạo hình trái tim bằng bắp tay.",
 		""
 	],
-	"c273": [
-		"Bạn khỏe không?",
-		"Hỏi xem ai đó thật sự đang thế nào.",
+	"c280": [
+		"It's time!",
+		"Diễn lại video It's time! của Mariah Carey.",
 		""
 	],
-	"c274": [
-		"Nói lời yêu thương",
-		"Nói \"tôi yêu bạn\" với ai đó, không vì lý do gì.",
+	"c281": [
+		"Áo len Giáng sinh xấu nhất",
+		"Mặc chiếc áo len Giáng sinh xấu nhất.",
+		""
+	],
+	"c282": [
+		"Thú cưng đội mũ ông già Noel",
+		"Đội mũ ông già Noel cho thú cưng của bạn.",
+		""
+	],
+	"c283": [
+		"Quà giả",
+		"Gói một thứ kỳ cục và tặng như quà.",
+		""
+	],
+	"c284": [
+		"Cây thông Noel người",
+		"Trang trí ai đó thành cây thông Noel.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Dùng móng tay gõ thật nhẹ lên một đồ vật quanh bạn. Ai tạo ra âm thanh dễ chịu nhất?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Thì thầm ba lời khen vào camera.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Ăn một món giòn rụm càng gần micro càng tốt.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Chải nhẹ một chiếc cọ mềm thật chậm lên micro điện thoại. Ai tạo ra âm thanh thư giãn nhất?",
+		""
+	],
+	"c289": [
+		"Ôm anh rể",
+		"Tự nhiên ôm anh rể một cái.",
+		""
+	],
+	"c290": [
+		"Bắt chước chú khỉ",
+		"Tung một chú khỉ bông lên cao. Mọi người phải tạo dáng y hệt như lúc nó rơi xuống.",
+		""
+	],
+	"c291": [
+		"Nói bằng mắt",
+		"Nói điều gì đó không cần lời, chỉ bằng đôi mắt. Người xem đoán xem bạn muốn nói gì.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Cùng nhau nhảy điệu Giáng sinh Jingle Bell Rock Brazil.",
+		""
+	],
+	"c293": [
+		"Bánh quy trên mặt",
+		"Đặt một chiếc bánh quy lên trán và đưa nó vào miệng mà không dùng tay.",
+		""
+	],
+	"c294": [
+		"Mũi bông gòn",
+		"Bôi một chút vaseline lên mũi và chuyển càng nhiều viên bông gòn càng tốt sang bát khác trong một phút, không dùng tay.",
+		""
+	],
+	"c295": [
+		"Chuyền quả cam",
+		"Chuyền một quả cam từ cằm sang cằm, không dùng tay. Rơi là làm lại từ đầu.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Ăn một viên kẹo Bean Boozled. Bạn trúng vị ngon hay vị kinh khủng?",
+		""
+	],
+	"c297": [
+		"Thử thách giọng vùng miền",
+		"Nói cùng một câu bằng năm giọng khác nhau. Giọng nào bạn nói chuẩn nhất?",
+		""
+	],
+	"c298": [
+		"Trò chơi chiếc giày",
+		"Ngồi tựa lưng vào nhau, mỗi người cầm một chiếc giày của mình và một chiếc của người kia. Mỗi câu hỏi, giơ giày của người đúng với câu trả lời.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Làm lại nhịp cốc của Cup Song với một chiếc cốc trên bàn.",
+		""
+	],
+	"c300": [
+		"Kẹo dẻo hay đồ thật?",
+		"Ai đó đặt hai thứ trước mặt bạn: một là đồ ăn thật, một là kẹo dẻo. Chọn một và cắn.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Nhảy Running Man: chạy tại chỗ, nhưng thành điệu nhảy.",
+		""
+	],
+	"c302": [
+		"Mặt trước máy sấy",
+		"Nhờ ai đó chĩa máy sấy tóc hoặc máy thổi lá vào mặt bạn và quay chậm lại.",
+		""
+	],
+	"c303": [
+		"Chạy giữ trứng",
+		"Chạy về đích với một quả trứng trên thìa. Rơi là quay lại vạch xuất phát.",
+		""
+	],
+	"c304": [
+		"Chạy ba chân",
+		"Buộc chân bạn với chân người khác và cùng chạy về đích.",
+		""
+	],
+	"c305": [
+		"Điệu floss",
+		"Nhảy floss: vung tay qua lại hai bên hông nhanh nhất có thể.",
+		""
+	],
+	"c306": [
+		"Chiếc hộp tàng hình",
+		"Bước lên một chiếc hộp không tồn tại: đặt chân lên không trung rồi nhảy qua bằng chân kia.",
+		""
+	],
+	"c307": [
+		"Vòng Pringles",
+		"Xếp một chiếc vòng bằng Pringles tự đứng được, không dùng keo.",
+		""
+	],
+	"c308": [
+		"Yoga đôi",
+		"Làm một tư thế yoga cho hai người, như nâng ai đó lên không bằng bàn chân.",
+		""
+	],
+	"c309": [
+		"Trang điểm bịt mắt",
+		"Để ai đó bịt mắt trang điểm cho bạn.",
+		""
+	],
+	"c310": [
+		"Trang phục gối",
+		"Làm bộ đồ từ một chiếc gối có thắt lưng quanh, rồi tạo dáng như trên sàn diễn.",
+		""
+	],
+	"c311": [
+		"Nghệ thuật bánh pancake",
+		"Làm bánh pancake hình khuôn mặt, con vật hoặc nhân vật. Người xem đoán đó là gì.",
+		""
+	],
+	"c312": [
+		"Nhảy đứng hình",
+		"Nhảy theo nhạc. Khi nhạc dừng, đứng im hoàn toàn. Ai cử động là bị loại.",
+		""
+	],
+	"c313": [
+		"Nhà bánh gừng",
+		"Cùng nhau làm một ngôi nhà bánh gừng, nhưng mỗi người chỉ dùng một tay.",
+		""
+	],
+	"c314": [
+		"Ai hiểu tôi nhất?",
+		"Nhờ hai người, như mẹ và bạn thân của bạn, trả lời cùng những câu hỏi về bạn. Ai đúng nhiều hơn?",
+		""
+	],
+	"c315": [
+		"Ai có khả năng nhất…?",
+		"Hai người trở lên, hỏi những câu như \"Ai có khả năng bị lạc nhất?\" rồi tất cả cùng chỉ vào người đó.",
+		""
+	],
+	"c316": [
+		"Đua xe cút kít",
+		"Một người đi bằng tay, người kia giữ chân. Cứ thế đua về đích.",
+		""
+	],
+	"c317": [
+		"Đấu ngón cái",
+		"Móc ngón tay với người khác và đè ngón cái của họ xuống trong ba giây.",
+		""
+	],
+	"c318": [
+		"Thiên thần tuyết",
+		"Nằm ngửa trên tuyết và làm thiên thần tuyết. Quay từ trên xuống.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Chơi Jenga và quay lại khoảnh khắc tòa tháp sụp đổ.",
+		""
+	],
+	"c320": [
+		"Đua cõng nhau",
+		"Cõng ai đó trên lưng và đua với một cặp khác về đích.",
+		""
+	],
+	"c321": [
+		"Điệu nhảy Apple",
+		"Nhảy điệu Apple theo bài hát của Charli XCX.",
+		""
+	],
+	"c322": [
+		"Vẽ bịt mắt",
+		"Bịt mắt và vẽ một thứ gì đó. Người xem đoán xem đáng lẽ nó là gì.",
+		""
+	],
+	"c323": [
+		"Ai chớp mắt trước?",
+		"Nhìn thẳng vào mắt ai đó. Ai chớp mắt hoặc cười trước là thua.",
+		""
+	],
+	"c324": [
+		"Vật tay",
+		"Thách bố, ông hoặc người bạn khỏe nhất vật tay với bạn.",
+		""
+	],
+	"c325": [
+		"Điệu nhảy Scuba",
+		"Nhảy điệu Scuba, điệu nhảy đình đám của World Cup năm nay.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Nhảy Party at the Beach dù bạn đang ở đâu: phòng khách, ngoài đường hay trong tuyết.",
+		""
+	],
+	"c327": [
+		"Bắt quả tang kẻ trộm",
+		"Để một món đồ ở đó và quay xem người bạn nào lấy nó.",
+		""
+	],
+	"c329": [
+		"Vé cào giả",
+		"Đưa ai đó một tấm vé cào giả và quay lại phản ứng.",
+		""
+	],
+	"c330": [
+		"Prank tivi",
+		"Làm một trò prank với tivi: màn hình vỡ giả, lén đổi kênh hoặc trò khác.",
+		""
+	],
+	"c332": [
+		"Prank",
+		"Prank một người bạn quen và quay lại.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Chọc tức một người bạn quen vì một chuyện nhỏ và quay lại.",
+		""
+	],
+	"c334": [
+		"Hát tiếp bài hát",
+		"Hát một đoạn cho ai đó nghe. Người đó phải hát tiếp.",
+		""
+	],
+	"c335": [
+		"Karaoke không lời",
+		"Hát một bài nổi tiếng mà không nhìn lời.",
+		""
+	],
+	"c336": [
+		"Hát ngoài phố",
+		"Hát ngoài đường và quay lại phản ứng của mọi người.",
+		""
+	],
+	"c337": [
+		"Piano đường phố",
+		"Chơi đàn piano công cộng và quay lại ai tham gia cùng.",
+		""
+	],
+	"c338": [
+		"Gọi điện trêu bạn",
+		"Gọi cho một người bạn hoặc người nhà và trêu họ một phen.",
+		"Sau đó hỏi xem có được đăng không."
+	],
+	"c339": [
+		"Gọi điện chúc ngủ ngon",
+		"Gọi cho một người bạn chỉ để chúc ngủ ngon.",
+		"Sau đó hỏi xem có được đăng không."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Nói điều gì đó hài hước hoặc cà khịa về một người mà không nói tên. Sau đó đưa điện thoại cho người đó.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Xịt kem tươi lên tay, lấy tay kia đập vào cánh tay rồi há miệng hứng kem.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Chồng hai chai nước lên nhau, tạo dáng kung fu rồi đá văng chúng đi.",
 		""
 	],
 	"d001": [

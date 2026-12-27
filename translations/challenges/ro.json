@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Fă cea mai ciudată față",
+		"Fă cea mai ciudată față de care ești în stare și fă-ți un selfie. Ochii încrucișați, limba scoasă, nas de purcel: orice merge. Cu cât mai ciudat, cu atât mai multe stele.",
+		""
+	],
 	"c002": [
 		"Fața de poker cu lămâie",
 		"Mușcă dintr-o felie de lămâie și păstrează o față serioasă 10 secunde. O strâmbătură și ai pierdut.",
 		""
 	],
-	"c003": [
-		"Tu poți asta?",
-		"Încearcă aceste patru: rulează limba, ridică o sprânceană, mișcă urechile și atinge-ți nasul cu limba. Câte din cele patru poți?",
-		""
-	],
 	"c004": [
 		"Fețe emoji",
-		"Imită aceste cinci emoji doar cu fața, câte două secunde fiecare: 😱 🤨 😴 🤢 😍",
+		"Imită aceste cinci emoji doar cu fața: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Obiect cu față",
 		"Fotografiază un obiect care pare să aibă o față.",
-		""
-	],
-	"c028": [
-		"Ține luna",
-		"Fă o poză în care ții luna între două degete.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Scrie-i cuiva un bilețel dulce.",
 		""
 	],
-	"c062": [
-		"Mesaj de mulțumire",
-		"Trimite cuiva un mesaj ca să-i mulțumești. Cu o atingere îl partajezi pe WhatsApp.",
-		""
-	],
 	"c063": [
 		"Mult timp fără veste",
 		"Trimite un mesaj cuiva cu care nu ai mai vorbit de mult timp. Cu o atingere îl partajezi pe WhatsApp.",
-		""
-	],
-	"c064": [
-		"Treabă pe ascuns",
-		"Fă pe ascuns o treabă pe care o face de obicei altcineva din casă și filmează-i reacția când află.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Bărbie dublă",
 		"Fă un selfie cu cea mai mare bărbie dublă pe care o poți face.",
-		""
-	],
-	"c105": [
-		"Selfie în nări",
-		"Fă un selfie de jos, direct în nări.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Desenează un tatuaj fals și fă pe cineva să creadă că e adevărat.",
 		""
 	],
-	"c122": [
-		"De ce?",
-		"Răspunde la tot ce spune cineva cu „de ce?” și filmează.",
-		""
-	],
 	"c123": [
 		"Zi de naștere falsă",
 		"Când mănânci la restaurant, spune-le că e ziua cuiva, deși nu e.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Ghicește melodia",
-		"Mimează cu buzele o parte dintr-o melodie cunoscută, fără sunet. Spectatorii ghicesc ce melodie este.",
+		"Pune o secundă dintr-o melodie. Cine o ghicește?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Gura plină cu apă",
 		"Ține o gură de apă în gură în timp ce cineva spune glume. Dacă o scuipi, ești eliminat.",
-		""
-	],
-	"c135": [
-		"Cu limba scoasă",
-		"Citește o propoziție cu voce tare cu limba scoasă.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"Fă o poză cu dulciurile tale preferate.",
 		""
 	],
-	"c149": [
-		"Cele mai urâte haine ale părinților",
-		"Fotografiază cele mai urâte haine ale părinților tăi.",
-		""
-	],
 	"c150": [
 		"Costum de Halloween",
 		"Arată-ți cel mai bun costum de Halloween.",
@@ -435,21 +400,6 @@
 		"Pregătește micul dejun la pat pentru cineva din casă.",
 		""
 	],
-	"c160": [
-		"Adu dulciuri",
-		"Adu dulciuri pentru toți de la serviciu sau de la școală.",
-		""
-	],
-	"c161": [
-		"Dă o petrecere",
-		"Dă o petrecere.",
-		""
-	],
-	"c162": [
-		"Dă o rundă",
-		"Fă cinste prietenilor cu o rundă de băuturi.",
-		""
-	],
 	"c163": [
 		"Spune o glumă",
 		"Spune o glumă.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"Rola de hârtie igienică în aer",
 		"Ține în aer o rolă de hârtie igienică cu piciorul, exact ca pe o minge de fotbal.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Întinde-te țeapăn ca o scândură în cel mai nebun loc din casă.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Fă o săritură în apă ca o ghiulea.",
 		"Doar în apă adâncă."
 	],
-	"c194": [
-		"Tobogan cu apă",
-		"Dă-te pe un tobogan cu apă.",
-		""
-	],
-	"c195": [
-		"Pijama party",
-		"Fă o pijama party.",
-		""
-	],
-	"c196": [
-		"Sări în baltă",
-		"Sari într-o baltă.",
-		""
-	],
 	"c197": [
 		"Ține balonul sus",
 		"Ține un balon în aer fără să-l lași să atingă pământul.",
@@ -629,16 +559,6 @@
 		"Baie în apă rece",
 		"Sari în apă rece.",
 		"Niciodată singur și doar unde ai voie să înoți."
-	],
-	"c199": [
-		"Montagne russe",
-		"Urcă într-un montagne russe.",
-		""
-	],
-	"c200": [
-		"Trambulină",
-		"Sari pe o trambulină.",
-		""
 	],
 	"c201": [
 		"Îngropat în nisip",
@@ -665,11 +585,6 @@
 		"Freacă un balon de păr și fă o poză.",
 		""
 	],
-	"c206": [
-		"Perucă",
-		"Pune-ți o perucă.",
-		""
-	],
 	"c207": [
 		"Cea mai nebună pălărie",
 		"Pune-ți cea mai nebună pălărie.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Cască de înot",
 		"Pune-ți o cască de înot și fă un selfie.",
-		""
-	],
-	"c211": [
-		"Ochelari de soare în casă",
-		"Poartă ochelari de soare în casă.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Pune spumă de ras pe mâna cuiva care doarme și gâdilă-l pe nas.",
 		""
 	],
-	"c216": [
-		"Cub de gheață",
-		"Strecoară pe ascuns un cub de gheață pe sub tricoul cuiva.",
-		""
-	],
 	"c217": [
 		"Invizibil",
 		"Preface-te că cineva e invizibil.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Gânganie falsă",
 		"Sperie pe cineva cu o gânganie falsă.",
-		""
-	],
-	"c221": [
-		"Scăpat de mână",
-		"Preface-te că ai scăpat ceva scump.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Gătește pentru cineva.",
 		""
 	],
-	"c264": [
-		"Doar un telefon",
-		"Sună pe cineva, doar așa.",
-		""
-	],
 	"c265": [
 		"Ajută pe cineva",
 		"Ajută pe cineva, doar așa.",
-		""
-	],
-	"c266": [
-		"Împarte",
-		"Împarte ceva gustos cu cineva.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Fă pe cineva să râdă.",
 		""
 	],
-	"c268": [
-		"Doar mulțumesc",
-		"Mulțumește cuiva, doar așa.",
+	"c275": [
+		"Cel mai amuzant clip din GTA",
+		"Încarcă cel mai amuzant clip al tău din GTA.",
 		""
 	],
-	"c269": [
-		"Picnic",
-		"Fă un picnic.",
+	"c276": [
+		"Cel mai ciudat glitch dintr-un joc",
+		"Arată cel mai ciudat glitch pe care l-ai găsit într-un joc.",
 		""
 	],
-	"c270": [
-		"Seară de jocuri",
-		"Fă o seară de jocuri.",
+	"c277": [
+		"GTA în viața reală",
+		"Joacă un moment din GTA în viața reală.",
 		""
 	],
-	"c271": [
-		"Seară de film",
-		"Fă o seară de film.",
+	"c278": [
+		"You're Under Arrest",
+		"Fă dansul ILLIT: aruncă șapca, scutură piciorul, fluieră și încheie cu un pistol din degete.",
 		""
 	],
-	"c272": [
-		"Iartă-mă",
-		"Cere-i iertare cuiva.",
+	"c279": [
+		"Inimă din bicepși",
+		"Fă o inimă din bicepși împreună cu cineva.",
 		""
 	],
-	"c273": [
-		"Ce mai faci?",
-		"Întreabă pe cineva cum se simte cu adevărat.",
+	"c280": [
+		"It's time!",
+		"Refă clipul It's time! al lui Mariah Carey.",
 		""
 	],
-	"c274": [
-		"Te iubesc",
-		"Spune „te iubesc” cuiva, doar așa.",
+	"c281": [
+		"Cel mai urât pulover de Crăciun",
+		"Pune-ți cel mai urât pulover de Crăciun.",
+		""
+	],
+	"c282": [
+		"Animal de companie cu căciulă de Moș Crăciun",
+		"Pune-i animalului tău o căciulă de Moș Crăciun.",
+		""
+	],
+	"c283": [
+		"Cadou fals",
+		"Împachetează ceva trăsnit și dă-l cadou.",
+		""
+	],
+	"c284": [
+		"Brad de Crăciun uman",
+		"Împodobește pe cineva ca pe un brad de Crăciun.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Ciocănește cât de blând poți cu unghiile pe ceva din jurul tău. Cine face cel mai plăcut sunet?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Șoptește trei complimente către cameră.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Mănâncă ceva crocant cât mai aproape de microfon.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Trece încet o pensulă moale peste microfonul telefonului. Cine face cel mai liniștitor sunet?",
+		""
+	],
+	"c289": [
+		"Îmbrățișează-ți cumnatul",
+		"Îmbrățișează-ți cumnatul din senin.",
+		""
+	],
+	"c290": [
+		"Imită maimuța",
+		"Aruncă o maimuță de pluș în aer. Toată lumea trebuie să ia exact poziția în care aterizează.",
+		""
+	],
+	"c291": [
+		"Vorbește din ochi",
+		"Spune ceva fără cuvinte, doar din ochi. Cei care se uită ghicesc ce vrei să spui.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Faceți toți împreună dansul de Crăciun Jingle Bell Rock Brazil.",
+		""
+	],
+	"c293": [
+		"Biscuitul de pe față",
+		"Pune un biscuit pe frunte și du-l până în gură fără mâini.",
+		""
+	],
+	"c294": [
+		"Nas de vată",
+		"Pune puțină vaselină pe nas și mută cât mai multe bile de vată într-un alt bol într-un minut, fără mâini.",
+		""
+	],
+	"c295": [
+		"Dă portocala mai departe",
+		"Dați o portocală din bărbie în bărbie, fără mâini. Dacă cade, începeți de la capăt.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Mănâncă o jeleu-fasole din Bean Boozled. Ți-a picat gustul bun sau cel scârbos?",
+		""
+	],
+	"c297": [
+		"Provocarea accentelor",
+		"Spune aceeași propoziție cu cinci accente diferite. Care îți iese cel mai bine?",
+		""
+	],
+	"c298": [
+		"Jocul pantofilor",
+		"Stați spate în spate, fiecare cu un pantof al lui și unul al celuilalt. La fiecare întrebare ridicați pantoful celui care se potrivește.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Fă ritmul cu paharul din Cup Song, cu un pahar pe masă.",
+		""
+	],
+	"c300": [
+		"Jeleu sau real?",
+		"Cineva îți pune în față două lucruri: unul e mâncare adevărată, celălalt e jeleu. Alege unul și mușcă.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Fă Running Man: alergi pe loc, dar ca un dans.",
+		""
+	],
+	"c302": [
+		"Fața la uscător",
+		"Roagă pe cineva să-ți îndrepte spre față un uscător de păr sau o suflantă de frunze și filmează cu încetinitorul.",
+		""
+	],
+	"c303": [
+		"Cursa cu oul",
+		"Aleargă până la final cu un ou într-o lingură. Dacă îl scapi, te întorci la start.",
+		""
+	],
+	"c304": [
+		"Cursa în trei picioare",
+		"Leagă-ți piciorul de al altcuiva și alergați împreună până la final.",
+		""
+	],
+	"c305": [
+		"Floss",
+		"Fă floss-ul: balansează brațele înainte și înapoi pe lângă șolduri, cât de repede poți.",
+		""
+	],
+	"c306": [
+		"Cutia invizibilă",
+		"Urcă pe o cutie care nu există: pune piciorul în aer și sari peste ea cu celălalt picior.",
+		""
+	],
+	"c307": [
+		"Inel din Pringles",
+		"Construiește un inel din Pringles care stă singur în picioare, fără lipici.",
+		""
+	],
+	"c308": [
+		"Yoga în doi",
+		"Faceți o poziție de yoga în doi, de exemplu să ții pe cineva în aer pe tălpi.",
+		""
+	],
+	"c309": [
+		"Machiaj legat la ochi",
+		"Lasă pe cineva legat la ochi să te machieze.",
+		""
+	],
+	"c310": [
+		"Ținută din pernă",
+		"Fă-ți o ținută dintr-o pernă cu o curea în jur și pozează ca pe podium.",
+		""
+	],
+	"c311": [
+		"Artă din clătite",
+		"Fă o clătită în formă de față, animal sau personaj. Cei care se uită ghicesc ce e.",
+		""
+	],
+	"c312": [
+		"Dansul statuilor",
+		"Dansează pe muzică. Când se oprește, încremenești complet. Cine se mișcă iese din joc.",
+		""
+	],
+	"c313": [
+		"Căsuța de turtă dulce",
+		"Construiți împreună o căsuță de turtă dulce, dar fiecare doar cu o mână.",
+		""
+	],
+	"c314": [
+		"Cine mă cunoaște mai bine?",
+		"Pune două persoane, de exemplu mama ta și cel mai bun prieten, să răspundă la aceleași întrebări despre tine. Cine are mai multe corecte?",
+		""
+	],
+	"c315": [
+		"Cine ar fi mai probabil să…?",
+		"În doi sau mai mulți, puneți întrebări ca „Cine ar fi mai probabil să se rătăcească?” și arătați toți în același timp spre persoana respectivă.",
+		""
+	],
+	"c316": [
+		"Cursa cu roaba",
+		"Unul merge pe mâini, celălalt îi ține picioarele. Așa alergați până la final.",
+		""
+	],
+	"c317": [
+		"Războiul degetelor mari",
+		"Prinde-ți degetele de ale altcuiva și ține-i degetul mare apăsat trei secunde.",
+		""
+	],
+	"c318": [
+		"Înger de zăpadă",
+		"Întinde-te pe spate în zăpadă și fă un înger. Filmează de sus.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Joacă Jenga și filmează momentul în care cade turnul.",
+		""
+	],
+	"c320": [
+		"Cursa în cârcă",
+		"Ia pe cineva în cârcă și întreceți-vă cu altă pereche până la final.",
+		""
+	],
+	"c321": [
+		"Dansul Apple",
+		"Fă dansul Apple pe melodia lui Charli XCX.",
+		""
+	],
+	"c322": [
+		"Desen legat la ochi",
+		"Desenează ceva legat la ochi. Cei care se uită ghicesc ce trebuia să fie.",
+		""
+	],
+	"c323": [
+		"Cine clipește primul?",
+		"Uită-te cuiva drept în ochi. Cine clipește sau râde primul a pierdut.",
+		""
+	],
+	"c324": [
+		"Skandenberg",
+		"Provoacă-ți tatăl, bunicul sau cel mai puternic prieten la skandenberg.",
+		""
+	],
+	"c325": [
+		"Dansul Scuba",
+		"Fă dansul Scuba, marele dans al Campionatului Mondial de anul acesta.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Fă dansul Party at the Beach oriunde ai fi: în sufragerie, pe stradă sau în zăpadă.",
+		""
+	],
+	"c327": [
+		"Prinde hoțul",
+		"Lasă ceva la vedere și filmează care dintre prieteni îl ia.",
+		""
+	],
+	"c329": [
+		"Loz fals",
+		"Dă-i cuiva un loz fals și filmează reacția.",
+		""
+	],
+	"c330": [
+		"Farsă cu televizorul",
+		"Fă o farsă cu televizorul: un ecran spart fals, schimbat canalul pe ascuns sau altceva.",
+		""
+	],
+	"c332": [
+		"Farsă",
+		"Fă-i o farsă cuiva pe care îl cunoști și filmează.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Enervează pe cineva cunoscut cu un lucru mărunt și filmează.",
+		""
+	],
+	"c334": [
+		"Continuă melodia",
+		"Cântă-i cuiva o bucată dintr-o melodie. Persoana trebuie să cânte mai departe.",
+		""
+	],
+	"c335": [
+		"Karaoke fără versuri",
+		"Cântă o melodie cunoscută fără să vezi versurile.",
+		""
+	],
+	"c336": [
+		"Cântă pe stradă",
+		"Cântă afară și filmează cum reacționează oamenii.",
+		""
+	],
+	"c337": [
+		"Pian pe stradă",
+		"Cântă la un pian public și filmează cine ți se alătură.",
+		""
+	],
+	"c338": [
+		"Farsă la telefon",
+		"Sună un prieten sau pe cineva din familie și fă-i o farsă.",
+		"Întreabă după aceea dacă poți posta."
+	],
+	"c339": [
+		"Sună să spui noapte bună",
+		"Sună un prieten doar ca să-i spui noapte bună.",
+		"Întreabă după aceea dacă poți posta."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Spune ceva amuzant sau răutăcios despre cineva, fără să-i spui numele. Apoi dă-i telefonul acelei persoane.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Pune frișcă pe mână, lovește-ți antebrațul cu cealaltă mână și prinde frișca cu gura.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Pune două sticle de apă una peste alta, fă o poziție de kung fu și dă-le jos cu o lovitură de picior.",
 		""
 	],
 	"d001": [

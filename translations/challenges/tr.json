@@ -1,18 +1,18 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"En tuhaf yüz ifadeni yap",
+		"Yapabildiğin en tuhaf yüz ifadesini yap ve bir selfie çek. Şaşı bakmak, dil çıkarmak, domuz burnu: her şey serbest. Ne kadar tuhaf, o kadar çok yıldız.",
+		""
+	],
 	"c002": [
 		"Limonlu poker yüzü",
 		"Bir dilim limonu ısır ve 10 saniye boyunca yüzünü ciddi tut. Tek bir yüz buruşturma ve kaybettin.",
 		""
 	],
-	"c003": [
-		"Sen bunu yapabilir misin?",
-		"Şu dördünü dene: dilini rulo yap, tek kaşını kaldır, kulaklarını oynat ve dilinle burnuna dokun. Kaçını yapabiliyorsun?",
-		""
-	],
 	"c004": [
 		"Emoji yüzleri",
-		"Bu beş emojiyi sadece yüzünle taklit et, her biri iki saniye: 😱 🤨 😴 🤢 😍",
+		"Bu beş emojiyi sadece yüzünle taklit et: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -48,11 +48,6 @@
 	"c027": [
 		"Yüzü olan eşya",
 		"Yüzü varmış gibi görünen bir eşyanın fotoğrafını çek.",
-		""
-	],
-	"c028": [
-		"Ayı tut",
-		"Ayı iki parmağının arasında tuttuğun bir fotoğraf çek.",
 		""
 	],
 	"c029": [
@@ -100,19 +95,9 @@
 		"Birine tatlı bir not yaz.",
 		""
 	],
-	"c062": [
-		"Teşekkür mesajı",
-		"Birine teşekkür etmek için mesaj gönder. Tek dokunuşla WhatsApp'ta paylaşırsın.",
-		""
-	],
 	"c063": [
 		"Uzun zamandır konuşmadık",
 		"Uzun zamandır konuşmadığın birine mesaj gönder. Tek dokunuşla WhatsApp'ta paylaşırsın.",
-		""
-	],
-	"c064": [
-		"Gizli ev işi",
-		"Evde normalde başkasının yaptığı bir işi gizlice yap ve fark ettiğinde verdiği tepkiyi çek.",
 		""
 	],
 	"c077": [
@@ -158,11 +143,6 @@
 	"c104": [
 		"Gıdı",
 		"Yapabildiğin en büyük gıdıyla bir selfie çek.",
-		""
-	],
-	"c105": [
-		"Burun deliği selfie'si",
-		"Aşağıdan, tam burun deliklerine doğru bir selfie çek.",
 		""
 	],
 	"c106": [
@@ -245,11 +225,6 @@
 		"Kendine sahte bir dövme çiz ve birini gerçek olduğuna inandır.",
 		""
 	],
-	"c122": [
-		"Neden?",
-		"Birinin söylediği her şeye “Neden?” diye cevap ver ve bunu videoya çek.",
-		""
-	],
 	"c123": [
 		"Sahte doğum günü",
 		"Dışarıda yemek yerken restorana birinin doğum günü olduğunu söyle, aslında olmasa da.",
@@ -282,7 +257,7 @@
 	],
 	"c129": [
 		"Şarkıyı tahmin et",
-		"Bilinen bir şarkının bir kısmına sessizce playback yap. İzleyenler hangi şarkı olduğunu tahmin eder.",
+		"Bir şarkının bir saniyesini dinlet. Kim bilecek?",
 		""
 	],
 	"c130": [
@@ -308,11 +283,6 @@
 	"c134": [
 		"Ağız dolusu su",
 		"Biri fıkra anlatırken ağzında bir yudum su tut. Püskürtürsen kaybedersin.",
-		""
-	],
-	"c135": [
-		"Dil dışarıda",
-		"Dilin dışarıdayken bir cümleyi yüksek sesle oku.",
 		""
 	],
 	"c136": [
@@ -380,11 +350,6 @@
 		"En sevdiğin şekerin fotoğrafını çek.",
 		""
 	],
-	"c149": [
-		"Ailenin çirkin kıyafetleri",
-		"Annenle babanın en çirkin kıyafetlerinin fotoğrafını çek.",
-		""
-	],
 	"c150": [
 		"Cadılar Bayramı kostümü",
 		"En iyi Cadılar Bayramı kostümünü göster.",
@@ -435,21 +400,6 @@
 		"Evden birine yatakta kahvaltı hazırla.",
 		""
 	],
-	"c160": [
-		"İkram et",
-		"İşe ya da okula herkes için güzel bir şey götür.",
-		""
-	],
-	"c161": [
-		"Parti ver",
-		"Bir parti ver.",
-		""
-	],
-	"c162": [
-		"Bir tur ısmarla",
-		"Arkadaşlarına birer içecek ısmarla.",
-		""
-	],
 	"c163": [
 		"Fıkra anlat",
 		"Bir fıkra anlat.",
@@ -498,11 +448,6 @@
 	"c172": [
 		"Tuvalet kâğıdıyla top sektirme",
 		"Bir tuvalet kâğıdı rulosunu ayağınla top gibi havada tut.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Evdeki en çılgın yere tahta gibi dümdüz uzan.",
 		""
 	],
 	"c174": [
@@ -605,21 +550,6 @@
 		"Suya bomba gibi atla.",
 		"Sadece derin suya."
 	],
-	"c194": [
-		"Su kaydırağı",
-		"Bir su kaydırağından kay.",
-		""
-	],
-	"c195": [
-		"Pijama partisi",
-		"Bir pijama partisi yap.",
-		""
-	],
-	"c196": [
-		"Su birikintisine atla",
-		"Bir su birikintisine atla.",
-		""
-	],
 	"c197": [
 		"Balonu havada tut",
 		"Bir balonu yere değdirmeden havada tut.",
@@ -629,16 +559,6 @@
 		"Buz gibi suya dalış",
 		"Soğuk suya atla.",
 		"Asla yalnız değil ve sadece yüzmenin serbest olduğu yerde."
-	],
-	"c199": [
-		"Hız treni",
-		"Hız trenine bin.",
-		""
-	],
-	"c200": [
-		"Trambolin",
-		"Trambolinde zıpla.",
-		""
 	],
 	"c201": [
 		"Kuma gömülmek",
@@ -665,11 +585,6 @@
 		"Saçına balon sürt ve fotoğraf çek.",
 		""
 	],
-	"c206": [
-		"Peruk",
-		"Bir peruk tak.",
-		""
-	],
 	"c207": [
 		"En çılgın şapka",
 		"En çılgın şapkayı tak.",
@@ -688,11 +603,6 @@
 	"c210": [
 		"Bone",
 		"Bir yüzücü bonesi tak ve selfie çek.",
-		""
-	],
-	"c211": [
-		"İçeride güneş gözlüğü",
-		"İçeride güneş gözlüğü tak.",
 		""
 	],
 	"c212": [
@@ -715,11 +625,6 @@
 		"Uyuyan birinin eline tıraş köpüğü koy ve burnunu gıdıkla.",
 		""
 	],
-	"c216": [
-		"Buz küpü",
-		"Gizlice birinin tişörtüne buz küpü at.",
-		""
-	],
 	"c217": [
 		"Görünmez",
 		"Biri görünmezmiş gibi davran.",
@@ -738,11 +643,6 @@
 	"c220": [
 		"Sahte böcek",
 		"Birini sahte bir böcekle korkut.",
-		""
-	],
-	"c221": [
-		"Sahte düşürme",
-		"Pahalı bir şeyi düşürüyormuş gibi yap.",
 		""
 	],
 	"c222": [
@@ -955,19 +855,9 @@
 		"Birine yemek yap.",
 		""
 	],
-	"c264": [
-		"Öylesine ara",
-		"Birini öylesine ara.",
-		""
-	],
 	"c265": [
 		"Birine yardım et",
 		"Birine öylesine yardım et.",
-		""
-	],
-	"c266": [
-		"Paylaş",
-		"Lezzetli bir şeyi biriyle paylaş.",
 		""
 	],
 	"c267": [
@@ -975,39 +865,334 @@
 		"Birini güldür.",
 		""
 	],
-	"c268": [
-		"Öylesine teşekkür et",
-		"Birine öylesine teşekkür et.",
+	"c275": [
+		"En komik GTA klibi",
+		"En komik GTA klibini yükle.",
 		""
 	],
-	"c269": [
-		"Piknik",
-		"Bir piknik yap.",
+	"c276": [
+		"En tuhaf oyun glitch'i",
+		"Bir oyunda karşına çıkan en tuhaf glitch'i göster.",
 		""
 	],
-	"c270": [
-		"Oyun gecesi",
-		"Bir oyun gecesi yap.",
+	"c277": [
+		"Gerçek hayatta GTA",
+		"Bir GTA anını gerçek hayatta canlandır.",
 		""
 	],
-	"c271": [
-		"Film gecesi",
-		"Bir film gecesi yap.",
+	"c278": [
+		"You're Under Arrest",
+		"ILLIT'in dansını yap: şapkayı fırlat, bacağını salla, düdüğü çal ve parmak tabancayla bitir.",
 		""
 	],
-	"c272": [
-		"Özür",
-		"Birinden özür dile.",
+	"c279": [
+		"Pazı kalbi",
+		"Biriyle birlikte pazılarınızla bir kalp yap.",
 		""
 	],
-	"c273": [
-		"Nasılsın?",
-		"Birine gerçekten nasıl olduğunu sor.",
+	"c280": [
+		"It's time!",
+		"Mariah Carey'nin It's time! videosunu canlandır.",
 		""
 	],
-	"c274": [
-		"Seni seviyorum",
-		"Birine öylesine \"seni seviyorum\" de.",
+	"c281": [
+		"En çirkin Noel kazağı",
+		"En çirkin Noel kazağını giy.",
+		""
+	],
+	"c282": [
+		"Noel Baba şapkalı evcil hayvan",
+		"Evcil hayvanına bir Noel Baba şapkası tak.",
+		""
+	],
+	"c283": [
+		"Sahte hediye",
+		"Saçma bir şeyi paketle ve hediye olarak ver.",
+		""
+	],
+	"c284": [
+		"İnsan Noel ağacı",
+		"Birini Noel ağacı gibi süsle.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Tırnaklarınla etrafındaki bir şeye olabildiğince yumuşak tıklat. En tatmin edici sesi kim çıkaracak?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Kameraya üç iltifat fısılda.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Çıtır bir şeyi mikrofona olabildiğince yakın ye.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Yumuşak bir fırçayı telefonunun mikrofonu üzerinde yavaşça gezdir. En rahatlatıcı sesi kim çıkaracak?",
+		""
+	],
+	"c289": [
+		"Eniştene sarıl",
+		"Eniştene durup dururken sarıl.",
+		""
+	],
+	"c290": [
+		"Maymunu taklit et",
+		"Pelüş bir maymunu havaya at. Herkes tam onun düştüğü pozu vermek zorunda.",
+		""
+	],
+	"c291": [
+		"Gözlerinle konuş",
+		"Kelime kullanmadan, sadece gözlerinle bir şey söyle. İzleyenler ne demek istediğini tahmin etsin.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Hep birlikte Jingle Bell Rock Brazil yılbaşı dansını yapın.",
+		""
+	],
+	"c293": [
+		"Yüzündeki kurabiye",
+		"Alnına bir kurabiye koy ve elini kullanmadan ağzına götür.",
+		""
+	],
+	"c294": [
+		"Pamuk burun",
+		"Burnuna biraz vazelin sür ve bir dakikada elini kullanmadan mümkün olduğunca çok pamuğu başka bir kâseye taşı.",
+		""
+	],
+	"c295": [
+		"Portakalı geçir",
+		"Bir portakalı elsiz, çeneden çeneye geçirin. Düşerse baştan başlayın.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Bean Boozled'dan bir şeker ye. Lezzetli tat mı geldi, iğrenç olan mı?",
+		""
+	],
+	"c297": [
+		"Aksan challenge",
+		"Aynı cümleyi beş farklı aksanla söyle. Hangisini en iyi yapıyorsun?",
+		""
+	],
+	"c298": [
+		"Ayakkabı oyunu",
+		"Sırt sırta oturun, herkesin elinde bir kendi ayakkabısı, bir de diğerininki olsun. Her soruda kime uyuyorsa onun ayakkabısını kaldırın.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Masada bir bardakla Cup Song'un bardak ritmini yap.",
+		""
+	],
+	"c300": [
+		"Jelibon mu gerçek mi?",
+		"Biri önüne iki şey koyar: Biri gerçek yemek, diğeri jelibon. Birini seç ve ısır.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Running Man'i yap: Yerinde koşmak ama dans olarak.",
+		""
+	],
+	"c302": [
+		"Fön makinesi yüzü",
+		"Biri yüzüne fön makinesi ya da yaprak üfleyici tutsun ve ağır çekimde çek.",
+		""
+	],
+	"c303": [
+		"Kaşıkta yumurta yarışı",
+		"Kaşıkta bir yumurtayla bitişe koş. Düşerse başa dönersin.",
+		""
+	],
+	"c304": [
+		"Üç ayaklı yarış",
+		"Bacağını başka birinin bacağına bağla ve birlikte bitişe koşun.",
+		""
+	],
+	"c305": [
+		"Floss dansı",
+		"Floss yap: Kollarını kalçalarının önünden ve arkasından olabildiğince hızlı salla.",
+		""
+	],
+	"c306": [
+		"Görünmez kutu",
+		"Olmayan bir kutuya çık: Ayağını havaya koy ve diğer bacağınla üstünden atla.",
+		""
+	],
+	"c307": [
+		"Pringles halkası",
+		"Yapıştırıcı kullanmadan, ayakta duran bir Pringles halkası yap.",
+		""
+	],
+	"c308": [
+		"Çift yogası",
+		"İki kişi bir yoga pozu yapın, mesela birini ayaklarının üstünde havada tutmak.",
+		""
+	],
+	"c309": [
+		"Gözü bağlı makyaj",
+		"Gözleri bağlı biri sana makyaj yapsın.",
+		""
+	],
+	"c310": [
+		"Yastık kombini",
+		"Bir yastık ve etrafına bir kemerle kıyafet yap, podyumdaymış gibi poz ver.",
+		""
+	],
+	"c311": [
+		"Pankek sanatı",
+		"Yüz, hayvan ya da karakter şeklinde bir pankek yap. İzleyenler ne olduğunu tahmin etsin.",
+		""
+	],
+	"c312": [
+		"Heykel dansı",
+		"Müzikle dans et. Müzik durunca tamamen donakal. Kıpırdayan elenir.",
+		""
+	],
+	"c313": [
+		"Zencefilli ev",
+		"Zencefilli kurabiyeden bir ev yapın. Birlikte yapın ama herkes tek eliyle.",
+		""
+	],
+	"c314": [
+		"Beni kim daha iyi tanıyor?",
+		"Annen ve en iyi arkadaşın gibi iki kişi seninle ilgili aynı soruları cevaplasın. Kim daha çok bilecek?",
+		""
+	],
+	"c315": [
+		"Kim daha büyük ihtimalle…?",
+		"İki ya da daha fazla kişiyle \"Kim daha büyük ihtimalle kaybolur?\" gibi sorular sorun ve hep birlikte aynı anda o kişiyi gösterin.",
+		""
+	],
+	"c316": [
+		"El arabası yarışı",
+		"Biri elleriyle yürür, diğeri bacaklarını tutar. Böyle bitişe koşun.",
+		""
+	],
+	"c317": [
+		"Başparmak güreşi",
+		"Parmaklarını başka birinin parmaklarına kenetle ve onun başparmağını üç saniye bastır.",
+		""
+	],
+	"c318": [
+		"Kar meleği",
+		"Karda sırtüstü yat ve kar meleği yap. Yukarıdan çek.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Jenga oyna ve kulenin yıkıldığı anı çek.",
+		""
+	],
+	"c320": [
+		"Sırtta taşıma yarışı",
+		"Birini sırtına al ve başka bir çiftle bitişe kadar yarış.",
+		""
+	],
+	"c321": [
+		"Apple dansı",
+		"Charli XCX'in şarkısıyla Apple dansını yap.",
+		""
+	],
+	"c322": [
+		"Gözü bağlı çizim",
+		"Gözlerin bağlıyken bir şey çiz. İzleyenler ne olması gerektiğini tahmin etsin.",
+		""
+	],
+	"c323": [
+		"İlk kim göz kırpacak?",
+		"Birinin gözlerinin içine bak. İlk göz kırpan ya da gülen kaybeder.",
+		""
+	],
+	"c324": [
+		"Bilek güreşi",
+		"Babana, dedene ya da en güçlü arkadaşına bilek güreşinde meydan oku.",
+		""
+	],
+	"c325": [
+		"Scuba dansı",
+		"Bu yılki Dünya Kupası'nın büyük dansı Scuba'yı yap.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Nerede olursan ol Party at the Beach dansını yap: salonda, sokakta ya da karda.",
+		""
+	],
+	"c327": [
+		"Hırsızı yakala",
+		"Ortada bir şey bırak ve arkadaşlarından hangisinin aldığını çek.",
+		""
+	],
+	"c329": [
+		"Sahte kazı kazan",
+		"Birine sahte bir kazı kazan ver ve tepkisini çek.",
+		""
+	],
+	"c330": [
+		"Televizyon şakası",
+		"Televizyonla bir şaka yap: sahte kırık ekran, gizlice kanal değiştirme ya da başka bir şey.",
+		""
+	],
+	"c332": [
+		"Şaka",
+		"Tanıdığın birine şaka yap ve videoya çek.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Tanıdığın birini ufacık bir şeyle kızdır ve videoya çek.",
+		""
+	],
+	"c334": [
+		"Şarkıyı tamamla",
+		"Birine şarkının bir kısmını söyle. Devamını o söylesin.",
+		""
+	],
+	"c335": [
+		"Sözsüz karaoke",
+		"Bilinen bir şarkıyı sözlerine bakmadan söyle.",
+		""
+	],
+	"c336": [
+		"Sokakta şarkı söyle",
+		"Dışarıda şarkı söyle ve insanların tepkisini çek.",
+		""
+	],
+	"c337": [
+		"Sokak piyanosu",
+		"Halka açık bir piyanoda çal ve kimin katıldığını çek.",
+		""
+	],
+	"c338": [
+		"Telefon şakası",
+		"Bir arkadaşını ya da ailenden birini ara ve ona şaka yap.",
+		"Sonra paylaşıp paylaşamayacağını sor."
+	],
+	"c339": [
+		"İyi geceler demek için ara",
+		"Bir arkadaşını sadece iyi geceler demek için ara.",
+		"Sonra paylaşıp paylaşamayacağını sor."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Biri hakkında adını söylemeden komik ya da iğneleyici bir şey söyle. Sonra telefonu o kişiye ver.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Eline krem şanti sık, diğer elinle koluna vur ve kremayı ağzınla yakala.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"İki su şişesini üst üste koy, bir kung fu pozu ver ve tekmeyle devir.",
 		""
 	],
 	"d001": [

@@ -1,5 +1,10 @@
 {
 	"_about": "Per challenge or duel: [title, rule, note]. An empty note means none. Keys follow challenges/README.md and challenges/duels.md.",
+	"c000": [
+		"Træk din skøreste grimasse",
+		"Lav den skøreste grimasse, du kan, og tag en selfie. Skæl med øjnene, stik tungen ud, grisenæse: alt er tilladt. Jo skørere, jo flere stjerner.",
+		""
+	],
 	"c002": [
 		"Citron-pokerface",
 		"Bid i en citronbåd, og hold ansigtet roligt i 10 sekunder. Én grimasse, og du har tabt.",
@@ -7,7 +12,7 @@
 	],
 	"c004": [
 		"Emoji-ansigter",
-		"Kopiér disse fem emojis kun med dit ansigt, to sekunder hver: 😱 🤨 😴 🤢 😍",
+		"Kopiér disse fem emojis kun med dit ansigt: 😱 🤨 😴 🤢 😍",
 		""
 	],
 	"c007": [
@@ -43,11 +48,6 @@
 	"c027": [
 		"Ting med ansigt",
 		"Tag et foto af en ting, der ser ud, som om den har et ansigt.",
-		""
-	],
-	"c028": [
-		"Hold månen",
-		"Tag et foto, hvor du holder månen mellem to fingre.",
 		""
 	],
 	"c029": [
@@ -95,19 +95,9 @@
 		"Skriv en sød lille seddel til en.",
 		""
 	],
-	"c062": [
-		"Tak-besked",
-		"Send en besked til en for at sige tak. Ét tryk deler den på WhatsApp.",
-		""
-	],
 	"c063": [
 		"Længe siden sidst",
 		"Send en besked til en, du ikke har snakket med længe. Ét tryk deler den på WhatsApp.",
-		""
-	],
-	"c064": [
-		"Hemmelig husholdningsopgave",
-		"Gør i al hemmelighed en opgave derhjemme, som en anden normalt tager sig af, og film reaktionen, når vedkommende opdager det.",
 		""
 	],
 	"c077": [
@@ -153,11 +143,6 @@
 	"c104": [
 		"Dobbelthage",
 		"Tag en selfie med den største dobbelthage, du kan lave.",
-		""
-	],
-	"c105": [
-		"Næsebors-selfie",
-		"Tag en selfie nedefra, lige op i dine næsebor.",
 		""
 	],
 	"c106": [
@@ -240,11 +225,6 @@
 		"Tegn en falsk tatovering, og få en til at tro, at den er ægte.",
 		""
 	],
-	"c122": [
-		"Hvorfor?",
-		"Svar på alt, en anden siger, med “hvorfor?”, og film det.",
-		""
-	],
 	"c123": [
 		"Falsk fødselsdag",
 		"Når du spiser ude, så fortæl restauranten, at det er en fødselsdag, selvom det ikke er det.",
@@ -277,7 +257,7 @@
 	],
 	"c129": [
 		"Gæt sangen",
-		"Lav lipsync til en del af en velkendt sang uden lyd. Seerne gætter, hvilken sang det er.",
+		"Afspil ét sekund af en sang. Hvem gætter den?",
 		""
 	],
 	"c130": [
@@ -303,11 +283,6 @@
 	"c134": [
 		"Mund fuld af vand",
 		"Hold en tår vand i munden, mens en fortæller vittigheder. Spytter du det ud, er du ude.",
-		""
-	],
-	"c135": [
-		"Tungen ud",
-		"Læs en sætning højt med tungen stikkende ud.",
 		""
 	],
 	"c136": [
@@ -375,11 +350,6 @@
 		"Tag et foto af dit yndlingsslik.",
 		""
 	],
-	"c149": [
-		"Forældrenes grimmeste tøj",
-		"Tag et foto af dine forældres grimmeste tøj.",
-		""
-	],
 	"c150": [
 		"Halloween-kostume",
 		"Vis dit bedste Halloween-kostume.",
@@ -430,21 +400,6 @@
 		"Lav morgenmad på sengen til en derhjemme.",
 		""
 	],
-	"c160": [
-		"Tag godter med",
-		"Tag godter med til alle på arbejdet eller i skolen.",
-		""
-	],
-	"c161": [
-		"Hold en fest",
-		"Hold en fest.",
-		""
-	],
-	"c162": [
-		"Giv en omgang",
-		"Giv dine venner en omgang.",
-		""
-	],
 	"c163": [
 		"Fortæl en vittighed",
 		"Fortæl en vittighed.",
@@ -493,11 +448,6 @@
 	"c172": [
 		"Toiletrulle-jonglering",
 		"Hold en toiletrulle oppe med foden, ligesom en fodbold.",
-		""
-	],
-	"c173": [
-		"Planking",
-		"Læg dig stiv som en planke på det skøreste sted derhjemme.",
 		""
 	],
 	"c174": [
@@ -600,21 +550,6 @@
 		"Hop en kanonkugle.",
 		"Kun i dybt vand."
 	],
-	"c194": [
-		"Vandrutsjebane",
-		"Tag en tur ned ad en vandrutsjebane.",
-		""
-	],
-	"c195": [
-		"Overnatning",
-		"Hold en overnatningsfest.",
-		""
-	],
-	"c196": [
-		"Pytspring",
-		"Hop i en vandpyt.",
-		""
-	],
 	"c197": [
 		"Hold ballonen oppe",
 		"Hold en ballon i luften uden at lade den røre gulvet.",
@@ -624,16 +559,6 @@
 		"Vinterbadning",
 		"Hop i koldt vand.",
 		"Aldrig alene, og kun hvor det er tilladt at bade."
-	],
-	"c199": [
-		"Rutsjebane",
-		"Tag en tur i en rutsjebane.",
-		""
-	],
-	"c200": [
-		"Trampolin",
-		"Hop på en trampolin.",
-		""
 	],
 	"c201": [
 		"Begravet i sandet",
@@ -660,11 +585,6 @@
 		"Gnid en ballon mod dit hår, og tag et foto.",
 		""
 	],
-	"c206": [
-		"Paryk",
-		"Tag en paryk på.",
-		""
-	],
 	"c207": [
 		"Skøreste hat",
 		"Tag den skøreste hat på.",
@@ -683,11 +603,6 @@
 	"c210": [
 		"Badehætte",
 		"Tag en badehætte på, og tag en selfie.",
-		""
-	],
-	"c211": [
-		"Solbriller indendørs",
-		"Bær solbriller indendørs.",
 		""
 	],
 	"c212": [
@@ -710,11 +625,6 @@
 		"Put barberskum i hånden på en, der sover, og kildr vedkommende på næsen.",
 		""
 	],
-	"c216": [
-		"Isterning",
-		"Slip i hemmelighed en isterning ned i en andens trøje.",
-		""
-	],
 	"c217": [
 		"Usynlig",
 		"Lad, som om en er usynlig.",
@@ -733,11 +643,6 @@
 	"c220": [
 		"Falsk insekt",
 		"Skræm en med et falsk insekt.",
-		""
-	],
-	"c221": [
-		"Falsk tab",
-		"Lad, som om du taber noget dyrt.",
 		""
 	],
 	"c222": [
@@ -950,19 +855,9 @@
 		"Lav mad til en.",
 		""
 	],
-	"c264": [
-		"Bare ring",
-		"Ring til en, bare sådan.",
-		""
-	],
 	"c265": [
 		"Hjælp en",
 		"Hjælp en, bare sådan.",
-		""
-	],
-	"c266": [
-		"Del",
-		"Del noget lækkert med en.",
 		""
 	],
 	"c267": [
@@ -970,39 +865,334 @@
 		"Få en til at grine.",
 		""
 	],
-	"c268": [
-		"Bare sig tak",
-		"Sig tak til en, bare sådan.",
+	"c275": [
+		"Sjoveste GTA-klip",
+		"Upload dit sjoveste GTA-klip.",
 		""
 	],
-	"c269": [
-		"Skovtur",
-		"Tag på skovtur.",
+	"c276": [
+		"Mærkeligste spilfejl",
+		"Vis den mærkeligste fejl, du har fundet i et spil.",
 		""
 	],
-	"c270": [
-		"Spilaften",
-		"Hold en spilaften.",
+	"c277": [
+		"GTA i virkeligheden",
+		"Spil et GTA-øjeblik frem i virkeligheden.",
 		""
 	],
-	"c271": [
-		"Filmaften",
-		"Hold en filmaften.",
+	"c278": [
+		"Du er anholdt",
+		"Lav ILLIT's dans: kast kasketten, ryst benet, blæs i fløjten, og afslut med en fingerpistol.",
 		""
 	],
-	"c272": [
-		"Undskyld",
-		"Sig undskyld til en.",
+	"c279": [
+		"Biceps-hjerte",
+		"Lav et hjerte sammen med jeres biceps.",
 		""
 	],
-	"c273": [
-		"Hvordan har du det?",
-		"Spørg en, hvordan vedkommende egentlig har det.",
+	"c280": [
+		"Det er tid!",
+		"Genskab Mariah Careys It's time!-video.",
 		""
 	],
-	"c274": [
-		"Jeg elsker dig",
-		"Sig “jeg elsker dig” til en, bare sådan.",
+	"c281": [
+		"Grimmeste julesweater",
+		"Tag den grimmeste julesweater på.",
+		""
+	],
+	"c282": [
+		"Kæledyr med nissehue",
+		"Sæt en nissehue på dit kæledyr.",
+		""
+	],
+	"c283": [
+		"Falsk gave",
+		"Pak noget fjollet ind, og giv det som gave.",
+		""
+	],
+	"c284": [
+		"Menneskelig juletræ",
+		"Pynt en som et juletræ.",
+		""
+	],
+	"c285": [
+		"ASMR Tapping",
+		"Tap så blidt, du kan, med neglene på noget omkring dig. Hvem laver den mest tilfredsstillende tappelyd?",
+		""
+	],
+	"c286": [
+		"ASMR Whisper",
+		"Hvisk tre komplimenter til kameraet.",
+		""
+	],
+	"c287": [
+		"ASMR Eating",
+		"Spis noget sprødt så tæt på mikrofonen, du kan.",
+		""
+	],
+	"c288": [
+		"ASMR Brush",
+		"Børst langsomt hen over din telefons mikrofon med en blød børste. Hvem laver den mest afslappende børstelyd?",
+		""
+	],
+	"c289": [
+		"Kram din svoger",
+		"Giv din svoger et kram ud af det blå.",
+		""
+	],
+	"c290": [
+		"Efterlign aben",
+		"Kast en tøjabe op i luften. Alle skal lægge sig præcis, som den lander.",
+		""
+	],
+	"c291": [
+		"Tal med øjnene",
+		"Sig noget uden ord, kun med øjnene. Seerne gætter, hvad du mener.",
+		""
+	],
+	"c292": [
+		"Jingle Bell Rock Brazil",
+		"Lav Jingle Bell Rock Brazil-juledansen sammen.",
+		""
+	],
+	"c293": [
+		"Kiks i ansigtet",
+		"Læg en kiks på panden, og få den ind i munden uden at bruge hænderne.",
+		""
+	],
+	"c294": [
+		"Vatnæse",
+		"Smør lidt vaseline på næsen, og flyt så mange vatkugler som muligt over i en anden skål på et minut, uden hænder.",
+		""
+	],
+	"c295": [
+		"Send appelsinen videre",
+		"Send en appelsin fra hage til hage uden hænder. Falder den, starter I forfra.",
+		""
+	],
+	"c296": [
+		"Bean Boozled",
+		"Spis en vingummibønne fra Bean Boozled. Fik du den lækre smag eller den ulækre?",
+		""
+	],
+	"c297": [
+		"Accent-udfordringen",
+		"Sig den samme sætning med fem forskellige accenter. Hvilken mestrer du bedst?",
+		""
+	],
+	"c298": [
+		"Skoleg",
+		"Sid ryg mod ryg med én af jeres egne sko og én af den andens. Ved hvert spørgsmål løfter I skoen fra den, det passer på.",
+		""
+	],
+	"c299": [
+		"Cup Song",
+		"Lav kop-rytmen fra Cup Song med en kop på bordet.",
+		""
+	],
+	"c300": [
+		"Slik eller ægte?",
+		"Nogen lægger to ting foran dig: den ene er rigtig mad, den anden er vingummi. Vælg én, og tag en bid.",
+		""
+	],
+	"c301": [
+		"Running Man",
+		"Lav Running Man: løb på stedet, men som dans.",
+		""
+	],
+	"c302": [
+		"Hårtørreransigt",
+		"Lad nogen rette en hårtørrer eller løvblæser mod dit ansigt, og film det i slowmotion.",
+		""
+	],
+	"c303": [
+		"Æggeløb",
+		"Løb i mål med et æg på en ske. Falder det, skal du tilbage til start.",
+		""
+	],
+	"c304": [
+		"Treben-løb",
+		"Bind dit ben sammen med en andens, og løb sammen i mål.",
+		""
+	],
+	"c305": [
+		"Flossen",
+		"Lav flossen: sving armene frem og tilbage forbi hofterne, så hurtigt du kan.",
+		""
+	],
+	"c306": [
+		"Den usynlige kasse",
+		"Træd op på en kasse, der ikke findes: sæt foden i luften, og hop over med det andet ben.",
+		""
+	],
+	"c307": [
+		"Pringles-ring",
+		"Byg en ring af Pringles, der kan stå selv, uden lim.",
+		""
+	],
+	"c308": [
+		"Yoga for to",
+		"Lav en yogastilling for to, som at holde nogen oppe i luften på dine fødder.",
+		""
+	],
+	"c309": [
+		"Makeup med bind for øjnene",
+		"Lad nogen lægge din makeup, mens de har bind for øjnene.",
+		""
+	],
+	"c310": [
+		"Pude-outfit",
+		"Lav et outfit af en pude med et bælte om, og pos som på catwalken.",
+		""
+	],
+	"c311": [
+		"Pandekagekunst",
+		"Bag en pandekage formet som et ansigt, dyr eller en figur. Seerne gætter, hvad det er.",
+		""
+	],
+	"c312": [
+		"Stopdans",
+		"Dans til musikken. Når den stopper, fryser du helt. Den, der bevæger sig, er ude.",
+		""
+	],
+	"c313": [
+		"Honningkagehus",
+		"Byg et honningkagehus sammen, men hver med kun én hånd.",
+		""
+	],
+	"c314": [
+		"Hvem kender mig bedst?",
+		"Lad to personer, som din mor og din bedste ven, svare på de samme spørgsmål om dig. Hvem får flest rigtige?",
+		""
+	],
+	"c315": [
+		"Hvem ville helst…?",
+		"Stil to eller flere spørgsmål som ”Hvem ville helst fare vild?”, og peg alle på samme tid på personen.",
+		""
+	],
+	"c316": [
+		"Trillebørsløb",
+		"Den ene går på hænderne, den anden holder benene. Sådan løber I i mål.",
+		""
+	],
+	"c317": [
+		"Tommelfingerkrig",
+		"Hægt dine fingre i en andens, og pres deres tommelfinger ned i tre sekunder.",
+		""
+	],
+	"c318": [
+		"Sneengel",
+		"Læg dig på ryggen i sneen, og lav en sneengel. Film det oppefra.",
+		""
+	],
+	"c319": [
+		"Jenga",
+		"Spil Jenga, og film øjeblikket, hvor tårnet vælter.",
+		""
+	],
+	"c320": [
+		"Ridderløb",
+		"Tag nogen på ryggen, og løb om kap med et andet par til mål.",
+		""
+	],
+	"c321": [
+		"Apple-dansen",
+		"Lav Apple-dansen til sangen af Charli XCX.",
+		""
+	],
+	"c322": [
+		"Tegn med bind for øjnene",
+		"Tegn noget med bind for øjnene. Seerne gætter, hvad det skulle forestille.",
+		""
+	],
+	"c323": [
+		"Hvem blinker først?",
+		"Kig nogen lige i øjnene. Den, der blinker eller griner først, har tabt.",
+		""
+	],
+	"c324": [
+		"Armlægning",
+		"Udfordr din far, morfar eller stærkeste ven til armlægning.",
+		""
+	],
+	"c325": [
+		"Scuba-dansen",
+		"Lav Scuba-dansen, den store dans fra årets VM.",
+		""
+	],
+	"c326": [
+		"Party at the Beach",
+		"Lav Party at the Beach-dansen, uanset hvor du er: i stuen, på gaden eller i sneen.",
+		""
+	],
+	"c327": [
+		"Fang tyven",
+		"Lad noget ligge fremme, og film, hvem af dine venner der tager det.",
+		""
+	],
+	"c329": [
+		"Falsk skrabelod",
+		"Giv nogen et falsk skrabelod, og film reaktionen.",
+		""
+	],
+	"c330": [
+		"Tv-prank",
+		"Lav en prank med tv'et: en falsk smadret skærm, skift kanal i smug eller noget andet.",
+		""
+	],
+	"c332": [
+		"Prank",
+		"Prank en, du kender, og film det.",
+		""
+	],
+	"c333": [
+		"Ragebait",
+		"Gør en, du kender, sur over en lille ting, og film det.",
+		""
+	],
+	"c334": [
+		"Syng sangen færdig",
+		"Syng et stykke af en sang for en anden, som skal synge videre.",
+		""
+	],
+	"c335": [
+		"Karaoke uden tekst",
+		"Syng en kendt sang uden at se teksten.",
+		""
+	],
+	"c336": [
+		"Syng på gaden",
+		"Syng udenfor, og film, hvordan folk reagerer.",
+		""
+	],
+	"c337": [
+		"Klaver på gaden",
+		"Spil på et offentligt klaver, og film, hvem der er med.",
+		""
+	],
+	"c338": [
+		"Telefonfis",
+		"Ring til en ven eller en i familien, og lav sjov med dem.",
+		"Spørg bagefter, om du må lægge det op."
+	],
+	"c339": [
+		"Ring og sig godnat",
+		"Ring til en ven, bare for at sige godnat.",
+		"Spørg bagefter, om du må lægge det op."
+	],
+	"c340": [
+		"Passing the Phone",
+		"Sig noget sjovt eller ondt om en person uden at sige navnet. Giv så telefonen til den person.",
+		""
+	],
+	"c341": [
+		"Whipped Cream Challenge",
+		"Sprøjt flødeskum på hånden, slå på armen med den anden hånd, og grib flødeskummet med munden.",
+		""
+	],
+	"c342": [
+		"Bottle Kick Challenge",
+		"Stil to vandflasker oven på hinanden, lav en kung fu-positur, og spark dem ned.",
 		""
 	],
 	"d001": [
